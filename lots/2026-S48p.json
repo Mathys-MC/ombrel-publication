@@ -683,11 +683,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Clés, téléphone, Carbone. Rien d'autre.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070717079583480"
+          },
+          "published": {
+            "id": "18102673829428455"
+          },
+          "permalink": "https://www.instagram.com/reel/DgSzkDfhorg/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aes3_hsfJjianqjLiedWAiyRggrWboeRlI-VoVmag4jzhiApmwUyNsV1eQHPvN_SxKdNVFUzOVQDyUrP5tBEd54nID8gF-Qt8OLAauUT1tssR0KSY-Far8VLgCZdScYo4eD7XCl2rpPMV9MswZc2kz_Ma5SykzWv6HOvK-oKOe67_fCfnpzrIzhu4Sa951rDhfHRc"
+        }
+      },
+      "publie_le": "2026-11-28T18:36"
     },
     {
       "id": "SP-2026-11-28-2",
