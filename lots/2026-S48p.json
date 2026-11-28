@@ -717,11 +717,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "promo",
       "accroche": "Story : Le moment de te faire plaisir.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070721696583480"
+          },
+          "published": {
+            "id": "18108543443640751"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4040530518990029631"
+        }
+      },
+      "publie_le": "2026-11-28T19:00"
     },
     {
       "id": "RV249-promo",
