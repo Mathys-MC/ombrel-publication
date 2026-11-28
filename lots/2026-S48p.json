@@ -877,11 +877,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Le portefeuille que tu oublies avoir.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070741190583480"
+          },
+          "published": {
+            "id": "18419970799082987"
+          },
+          "permalink": "https://www.instagram.com/reel/DgTIzQSMHlR/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetXWrLAB6HcUioiQ_xH0nkAmggNSZlteKansmI7EKO1Ucz0heu36ASbBDnZR3epkCEbGLLzZZa7C-4FnDj-i5s-6IFVZ5HnsAX4hudd9yr4l6hLUvI3cy3vZgVC_UrwJt12UoCIEMYvKKu_bB9ePJnHNehHw37__qszLeCNjO2qC_zhIg5hMxv0gB-NMHdppGjfh"
+        }
+      },
+      "publie_le": "2026-11-28T21:42"
     },
     {
       "id": "RV001-promo",
