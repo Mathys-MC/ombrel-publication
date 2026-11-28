@@ -785,12 +785,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins dans les poches, plus dans la tête.",
       "vague": "promo-novembre",
-      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)"
+      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)",
+      "resultats": {
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeucwesK2DhCyEqLLCdRBMOGmxAePzTz1IRVbdOGCwdz8DQTP1yH5psNqSGc9kSsSFECMNnCZh8BOH7VR0R5vWfZR4GdLaTzzw0lNX0bMOL8Mr5tMSkBWzb6nUvkNFJJxIEbv4eIdkFbK6X0RVNCXAFJ9e2wTE5rjU-5aDsPLdKt_uFt2OWCudQ7IwELhVfYdJFWv"
+        }
+      },
+      "publie_le": "2026-11-28T20:09"
     },
     {
       "id": "SF01",
