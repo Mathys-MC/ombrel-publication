@@ -940,11 +940,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton petit sac va enfin respirer.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070746104583480"
+          },
+          "published": {
+            "id": "17945079387391183"
+          },
+          "permalink": "https://www.instagram.com/reel/DgTODcNhiVH/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aeu6TLtq9t2dqjNlgFYnYv5LnM-6bfOBSQAfeZI-IgJP43IFczmHpfWISCWyinp49bp9PXtHjcJMD0nzLscIoZ3RHTrUHXJCGWhyxZ7Nwz7SM4Tz6gDg9rGFJfMyxIZLRRtHqUCQNgmZty_n8BJW1wEufZKEztSl2cvenv0THj8_gAavUopGb0Ndp48wZYurSS4en"
+        }
+      },
+      "publie_le": "2026-11-28T22:28"
     },
     {
       "id": "RV004-promo",
