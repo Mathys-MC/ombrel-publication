@@ -620,11 +620,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "promo",
       "accroche": "-15 % sur le Croco, jusqu'au 30 novembre.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070710944583480"
+          },
+          "published": {
+            "id": "17893358952620724"
+          },
+          "permalink": "https://www.instagram.com/reel/DgSuUZYIQVR/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aevo2j0LdMEtddhQHkaJFob-vKVfgg3Qj3o_jGlDz1u4ZvTTw6O40Sew-IAwPNRfRbDpILvUcswo9svvucQqsZRxeOE7XsbhVBIWlnLdBxsCL32dRDXDUBlW-oIuHpCuyj-H7YsmgOhMMXjm8PzbKxjFGzIxq9v1jJ2k4wJRqJPQFPpGQUaYHsCRiwmmboTYyEYzc"
+        }
+      },
+      "publie_le": "2026-11-28T17:50"
     },
     {
       "id": "RV234-promo",
