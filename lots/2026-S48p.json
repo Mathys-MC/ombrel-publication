@@ -1111,11 +1111,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Change de sac, pas de portefeuille.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070833737583480"
+          },
+          "published": {
+            "id": "18161720668512195"
+          },
+          "permalink": "https://www.instagram.com/p/DgUjn6blk_S/"
+        },
+        "facebook": {
+          "id": "122126716611486810",
+          "post_id": "1346239391904480_122126716635486810"
+        }
+      },
+      "publie_le": "2026-11-29T10:55"
     },
     {
       "id": "SP-2026-11-29-1",
