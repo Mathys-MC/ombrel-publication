@@ -1476,12 +1476,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
       "vague": "promo-novembre",
-      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)"
+      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)",
+      "resultats": {
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesvJLztTqax5L63P0-ioJA0l2xvugGcUBJD6SCxp9YAa_323fap6EtJUZyO481vSKK0L1Ro0aI8uSFDihMdm8P3YW9aw0OwykNB3YB31Gyr342dpRpm4IoJFfzlTgIW-B8tU7OenBEX4azgYgJ8vBrHBEd8Cv3qMnnYaIaTTH8Qs4TWuCIz1BRF7aTA-qwc20iSz"
+        }
+      },
+      "publie_le": "2026-11-29T16:18"
     },
     {
       "id": "RV006-promo",
