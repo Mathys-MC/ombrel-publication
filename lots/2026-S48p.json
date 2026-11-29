@@ -1404,11 +1404,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Gros portefeuille vs Carbone.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070869935583480"
+          },
+          "published": {
+            "id": "18135689087510423"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVAtnshmzI/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuQFd8T0VW9I2ATveBefwd7B2BJpnvuwdA70uelGiYIH30CX3ezz_YgPeYb9HbZhsCqRkVGusjO8TT1gA3pFkZdL-6Rsv9ge5TvBfIqJDJib_pB1ePp3p7PBf54IaeeGt_EWww6orACz-fi-RV1cMr23DMV_2dHkdwhzaiRXEPaI1kZJVQg5Io-pcbLVWa2ow4h2"
+        }
+      },
+      "publie_le": "2026-11-29T15:10"
     },
     {
       "id": "SF09",
