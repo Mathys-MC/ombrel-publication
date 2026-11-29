@@ -1733,11 +1733,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Il ne fait pas tout. Et c'est voulu.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070945511583480"
+          },
+          "published": {
+            "id": "17979993690170235"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVjEIkNeOQ/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesZ0Y0PjhQZuzbTDVvXCLIIR5y98vcEwAIikgkobLlHorK2e2kNWDSWUquk4y9dkUnsh7LUPfllUfs-zaR9UnzXi4adcrK5GypbdGjVaG1FxSAhGoLLzjcKW1QoqV6GDe8JV12tDFpKUMgGgQX4R-5kFU35E46J1LROYb6mt4k7ZDvthIjLjwzfP5ysD2L_ae8O9"
+        }
+      },
+      "publie_le": "2026-11-29T20:10"
     },
     {
       "id": "SF06",
