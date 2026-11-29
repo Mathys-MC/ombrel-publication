@@ -1504,11 +1504,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La file derrière toi te remerciera.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070889129583480"
+          },
+          "published": {
+            "id": "18645245134020266"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVLSMwzPqL/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetL8Vzr0rNjeyzRxsSGrRLLFOJ72asTN7I-x7ZJdq0E3dARWoF0XbwlkGtYclBJ09C3WBaEWJAUEX419tGx6xu5ng4OhpaV6j9zV6Qsf6sthgppWBFGnC2bTrfC9Ssrqf4O7jleMObnS1Rfycw7v35dmK-_T9IqloIfUH6dArBAx2kbWlI4BFIHz-3x74yZv1tiP"
+        }
+      },
+      "publie_le": "2026-11-29T16:42"
     },
     {
       "id": "RV009-promo",
