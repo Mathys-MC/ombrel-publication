@@ -1697,11 +1697,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins dans les poches, plus dans la tête.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070939286583480"
+          },
+          "published": {
+            "id": "18105159062556801"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVdtjUqQt1/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuHz7m6akVrdnh35tQ-pggou0IswfFypjxMRH2J_APwpDZZ3ndYlNGolGG_GHARNuYW7OVypnz33O8QIuBQ0VoPzKkkIhKECncCXJLh-dPrYV_bSXN-zmsJSC9jP_W2LIlbxoYIQ4h8sY6uLZ1yblxvQaChIoQTBevQ7Q_VQoPHg5POHpZnksrbc02K9EiYvr6UL"
+        }
+      },
+      "publie_le": "2026-11-29T19:23"
     },
     {
       "id": "RV020-promo",
