@@ -1242,11 +1242,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ta carte sans contact, elle est protégée ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070849007583480"
+          },
+          "published": {
+            "id": "18649183153033906"
+          },
+          "permalink": "https://www.instagram.com/reel/DgUw-CHhI7J/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuNjL6mSrpSsy5W8Teyv85oUMsYdZnFI3rz4h_6Ostk0dc9jxuW389hK2ujmZNMlClvN3HOI5rtMB7jOWdaT7ZIy76w4NtWzhOTl2LuzdyA-sDMBEMHRVYR9MKXxS0WTWmaApueEe0GRSktgD7CrRw0iJJqX2pv5obb0kYIpGUuI-e70zDJ5m1pAyVi1m7N6GJr2"
+        }
+      },
+      "publie_le": "2026-11-29T12:52"
     },
     {
       "id": "RW004",
