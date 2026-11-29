@@ -1039,11 +1039,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Pourquoi payer 90 € pour un porte-cartes ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070825952583480"
+          },
+          "published": {
+            "id": "17915799405580212"
+          },
+          "permalink": "https://www.instagram.com/reel/DgUbsYQTLeX/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuvKfkGiSLK_ORrWUxYVuNlPnbtKZ_6TzOf1jmZhb_1gEgNNAnM7OVZYce0s8T252e1vLdklJqTv_PFkMo1zvloKPmRVlbVGoF-yhhcRNVwsjBwzUh0pVsJpcHl3nhv5ZgZlIO_OXKqH4GE-TgNfKRYXeIsugbaaQocNgijxmS7biAaE2NSfJ-xLY-I0mI-MVfND"
+        }
+      },
+      "publie_le": "2026-11-29T09:46"
     },
     {
       "id": "RV013-promo",
