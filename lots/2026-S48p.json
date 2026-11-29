@@ -1540,11 +1540,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le cadeau qu'il ne s'achètera jamais lui-même.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070892192583480"
+          },
+          "published": {
+            "id": "18194696593409646"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVN4TTuIt_/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aet8mz2hFwmPP4iLNzvOfkZbXcab3PTaSL9CAdVsQGIcUYTDgFhVNjfqr7zJeM-n5KVwABSyZ9Ct7-ky8aLpy1KPA4LSInFa-nCKWgBjdcXYceJAZIFAk59P_8yjfLIkpVwIJtIUYAkOY58rTCbQyChuXek0-EU4bZhX-xe_shbZ52FkUbrfhOSllGiENXQkhfs4-"
+        }
+      },
+      "publie_le": "2026-11-29T17:05"
     },
     {
       "id": "RW005",
