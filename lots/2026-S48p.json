@@ -1305,11 +1305,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Les hommes organisés ont tous ce détail.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070856045583480"
+          },
+          "published": {
+            "id": "18221374666357504"
+          },
+          "permalink": "https://www.instagram.com/reel/DgU2NKMBhOj/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuydBgUdFrq1F5hGrwNQczLKOgbMN-j2Go9MAgw1iPKIJxUV3L9b_A_mWdoC34EhG9KzX6HVL_NJxErPay0ryLxb0s6q3XMlnpAP0657KQnAmnivQK4jcP7xwY3NrD6HLSH5QGbuCzEHfhzFzDmuhKV203RZV0nJRFEP4H1xHpiZ2GHRW3D5jI1uslRot5uXzXLq"
+        }
+      },
+      "publie_le": "2026-11-29T13:38"
     },
     {
       "id": "RV043-promo",
