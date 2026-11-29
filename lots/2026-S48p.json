@@ -1603,11 +1603,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Le même principe, pas le même prix.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070917458583480"
+          },
+          "published": {
+            "id": "17908901328349937"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVVwrpMvw-/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesjeDMyaMhjrkvid3elHqbAnittTyDjKDWtKXa9rIwmwv1mgx2rkd2jzrJxZ70PhAH7_oLm3K0hT43oIZZA4WtfOUrcMpKoorE3w2JwL63mzjispipYIdY_Y8o9OElbqVAjcz8kpR72712mWgh1JASNnWGCTZQkhxjLMwokRSxuNi02xln-y0SXsYYaXVlWD6VHG"
+        }
+      },
+      "publie_le": "2026-11-29T18:13"
     },
     {
       "id": "RV014-promo",
