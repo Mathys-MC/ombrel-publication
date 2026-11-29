@@ -1440,11 +1440,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Pour ta mère qui a « tout ».",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070874000583480"
+          },
+          "published": {
+            "id": "18120986807044659"
+          },
+          "permalink": "https://www.instagram.com/p/DgVDTqbFp3n/"
+        },
+        "facebook": {
+          "id": "122126757513486810",
+          "post_id": "1346239391904480_122126757537486810"
+        }
+      },
+      "publie_le": "2026-11-29T15:32"
     },
     {
       "id": "RV003-promo",
