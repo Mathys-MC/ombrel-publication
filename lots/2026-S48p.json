@@ -1769,11 +1769,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Chacun sa place.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070948313583480"
+          },
+          "published": {
+            "id": "18110528906263824"
+          },
+          "permalink": "https://www.instagram.com/p/DgVlqKbm2TL/"
+        },
+        "facebook": {
+          "id": "122126826261486810",
+          "post_id": "1346239391904480_122126826285486810"
+        }
+      },
+      "publie_le": "2026-11-29T20:32"
     },
     {
       "id": "RV023-promo",
