@@ -1664,11 +1664,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Story : « Mais j'ai trop de cartes. »",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070933859583480"
+          },
+          "published": {
+            "id": "18139582582570714"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4041254981033953846"
+        }
+      },
+      "publie_le": "2026-11-29T18:59"
     },
     {
       "id": "RV017-promo",
