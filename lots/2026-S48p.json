@@ -1575,12 +1575,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Le soir, tu prends juste lui.",
       "vague": "promo-novembre",
-      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)"
+      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)",
+      "resultats": {
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AevQat_aFgQc_TYVfyYZpBNdfdDLBDp8unQF4eJ6kb87U6OQEPUdeEdqf4psW8Cq-AgVNTOWqZXGzliNzKp4EyEX9_WFdYbUXkIsMz_Az-piG8FfJrFC-JxGw-DSMFcYTWf4oPhjUVm6SiC2vo-MHTOkRVDdvdz6wrZzmfGFg9KirhFrybSFtr8wUZ6M7_AC_lohP"
+        }
+      },
+      "publie_le": "2026-11-29T17:50"
     },
     {
       "id": "RV011-promo",
