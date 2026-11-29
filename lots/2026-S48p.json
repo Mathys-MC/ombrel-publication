@@ -1206,11 +1206,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "« Mais j'ai trop de cartes. »",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070842821583480"
+          },
+          "published": {
+            "id": "18103364057550614"
+          },
+          "permalink": "https://www.instagram.com/reel/DgUrhAINoUd/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetPmwAGt99fAqFrMYGhTawV9zbWuybdhwuGJ2Q30-rliFGCayRXAFfKRjW08Wknb0C-0-dlUB-HAoWMraWvhAI1VZVCjIR_2QyeOxrcMu-80Lg9p2IxhqYDWKvnMSGCbJnrIZU0UyEwl-6dAxQGWupY-1XYQi9Kr8Gi5SqbwCRn1JoGccT2pLtisGPhHxNnsae5q"
+        }
+      },
+      "publie_le": "2026-11-29T12:04"
     },
     {
       "id": "RV022-promo",
