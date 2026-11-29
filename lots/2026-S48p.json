@@ -1277,12 +1277,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Le cadeau pour ta mère qui a « tout ».",
       "vague": "promo-novembre",
-      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)"
+      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)",
+      "resultats": {
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetinWqc63BmhdKP-D2P6PqJpNFlG2MHGxmxA47Ux00brK0Imrbg3wTudwrx5sZGotEa-DnJJ9bHYbZK_4UfeTJBfYLoQqgRRvinAfF_wkDllHvTLnpAe8Tx_SDRO6r1l7lKx866mz2GT0am7Upyw5S80swaGzDqtb2Ohhh2Pc0OO-p8Iz5V4C6aSjr_7JkwPd3DD"
+        }
+      },
+      "publie_le": "2026-11-29T13:14"
     },
     {
       "id": "RV028-promo",
