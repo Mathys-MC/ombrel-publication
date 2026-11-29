@@ -976,11 +976,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070819106583480"
+          },
+          "published": {
+            "id": "18112763834105944"
+          },
+          "permalink": "https://www.instagram.com/reel/DgUWbtbBWaj/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AevWzWy5CC3TFiGb2OKurWXpvqoVFrB4OpMePOBM_uan7j5AKymAu6A6ZhODrODUDhBjNERXTMWJNcSvczbEgPbEtP2ac63Nz_TVI6uqqZ15-t5bbrO44uU2G5KxsZnqPEB4m6eAMUv6GfeLtjCh_H3SFD7dfJZILaXDjTkt-oRqX28WNp90Xh6PQZK7KD4Q8MP73"
+        }
+      },
+      "publie_le": "2026-11-29T09:00"
     },
     {
       "id": "RV007-promo",
