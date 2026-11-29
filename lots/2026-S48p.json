@@ -1833,11 +1833,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "On remarque ça chez un homme.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070957736583480"
+          },
+          "published": {
+            "id": "18138136111809406"
+          },
+          "permalink": "https://www.instagram.com/reel/DgVtjBusKPg/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aeuol8uGeQz_EUWlXO5s173PxZcCXLXDmtZ8xrkg6p4uXBfCUiYLLOegJPwP8wvyuyrz1aEc57Y9z5QUCqFtjttuav_yihGtl5n2NtPcG7OphcsTLHp3QrbR-CB43bdB2f6vLLWqvkqCivCiagjOH9yNSW25ko3-uUcGUyCwTDfRNbiGZD7uP63Isptz7Exniabj2"
+        }
+      },
+      "publie_le": "2026-11-29T21:41"
     },
     {
       "id": "RV044-promo",
