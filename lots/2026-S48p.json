@@ -1368,11 +1368,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "9 coloris. Tu prends lequel ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18070865162583480"
+          },
+          "published": {
+            "id": "17914039011573495"
+          },
+          "permalink": "https://www.instagram.com/reel/DgU-Eu_B39C/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuqjL4OLxg7tHYXXLoShoMChb4TR1x28Ow0NVjlPV1B_hj6eNyYVjBYMaYRnD4GrsZ8J_3Gud54Do_6ugn_mAjvn-X8Gy_AeQTxU8u-G0PJNqOpS_qkr8uzKZZTsGPWEXkQX-3DSnvk4Dchk6UbWQ2NVUUlznv7gvf2frNtvdAhXN85fedu1JWjF1QRE-4mGok-o"
+        }
+      },
+      "publie_le": "2026-11-29T14:47"
     },
     {
       "id": "RV196-promo",
