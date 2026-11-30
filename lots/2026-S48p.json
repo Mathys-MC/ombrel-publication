@@ -2252,11 +2252,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "couleurs",
       "accroche": "6 coloris. Lequel te ressemble ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071069345583480"
+          },
+          "published": {
+            "id": "18506884867098614"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXYUl3OYX-/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aev0ZIE-XHcTv80mQ2XFO2AIpqppCz9VTm6bjJ63gnMfFN2I07uFC1YB_zUT8T2amAhlk2cR3MFqB3kMRmqyo9Hnd-LC0PNKGEmD6EZww4VseEpxvM6YnP4rkSJzkhLU2duwaUlPDd8hPNeJNT0Wfa6DpAtUvGZZfAcWG2ypjxVvh-BOMp0nvcN-hsLNOBbp2EKNp"
+        }
+      },
+      "publie_le": "2026-11-30T13:14"
     },
     {
       "id": "RV018-promo",
