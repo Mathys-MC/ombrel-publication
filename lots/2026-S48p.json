@@ -2496,11 +2496,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Tu dépenses plus en cafés chaque mois.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071109677583480"
+          },
+          "published": {
+            "id": "18108494330456527"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXwCZEh8Bl/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AevrWfT34hodBYPq7ZQCqnhER9gYFz_Mp0oTafzAvEBW34dqdzkv7fBMxFcLkfzKBbiGzBFEVN-hYkPiM47B_ALleLzzG8HliJy6HBJNvOsLLuK26UPHA-bbofUrZhXetbfULRCMMkN-07gpVE8_xiquCAiUQcnJKHnFNZTSkU85yBke5eLphfV4g0wUAraCMSe5b"
+        }
+      },
+      "publie_le": "2026-11-30T16:42"
     },
     {
       "id": "RV034-promo",
