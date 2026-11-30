@@ -2602,11 +2602,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Story : 49,90 € pour des années de poches légères.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071132921583480"
+          },
+          "published": {
+            "id": "18135795571794398"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4041979775554015096"
+        }
+      },
+      "publie_le": "2026-11-30T18:59"
     }
   ]
 }
