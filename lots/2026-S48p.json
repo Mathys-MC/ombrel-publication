@@ -1932,11 +1932,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Le coloris dit tout de toi.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071039966583480"
+          },
+          "published": {
+            "id": "18121700909586129"
+          },
+          "permalink": "https://www.instagram.com/reel/DgW7Q-shC90/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesnUXyvRhB61wS6ebI5r-dqkxVmhKmR3APvofqgZh95wB0djP2YcbQcBLdUL1jF99xn4e-Wu-fT_xBenT3LyLKeJSGAO3iyGQI_Zx2PWmp1zUY5efMUrstdgI4-wpopPH811OlAH-yCszbzZYGvkEfjSsYzlIzbbTLQhRC8mZH6nUvQ6GtcC39OX0rKRwXxw-s6t"
+        }
+      },
+      "publie_le": "2026-11-30T09:00"
     },
     {
       "id": "RV221-promo",
