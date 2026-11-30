@@ -2387,11 +2387,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Ton portefeuille parle avant toi.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071093090583480"
+          },
+          "published": {
+            "id": "17902127985393373"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXlkd1tgcg/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuZK0w_KyvvuS8zd4-18CGG5xX45hY0uIuhnYye7rsd55UJndmelZkp8CKr0YnmFgQF9Rx-pmf8D3V9tU1BrnXaAzurIeB9Io69Ec4cXSoJ6Jd3LIndljbsVqwkfkVdFlh7YpTsUWmMiH7XOjfF0zzBai9woticjE9pVLX8ySZA7nqy3yxiR77onBxXimhYv-mS-"
+        }
+      },
+      "publie_le": "2026-11-30T15:10"
     },
     {
       "id": "SF15",
