@@ -2040,11 +2040,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fouilles encore pour ta carte ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071046860583480"
+          },
+          "published": {
+            "id": "18133074907841337"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXDMiBhb5X/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesBZaEK7FEQVna1IEcmMiIgtbI-GAOreAcGmgOvzhS0tcEhMv5j3eMy5sW9an8SKiN18TFBR_Pta494eOrrNv6NYT_5Q-qzgskCSjrkpwYep3MqKk2jWEMscggTMskPYI71zfFzQ_sB9GZsJGIfb_uBeRD0IHa7Nh9kk01nHSXfKb0tcKXhVzId0lgHT4VQSpVKP"
+        }
+      },
+      "publie_le": "2026-11-30T10:10"
     },
     {
       "id": "SF10",
