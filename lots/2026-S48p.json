@@ -1968,11 +1968,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Avant / après : la poche avant.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071042612583480"
+          },
+          "published": {
+            "id": "18155781157561199"
+          },
+          "permalink": "https://www.instagram.com/reel/DgW94sWK5Uw/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesWZG6ikqIncQz-W6IVKp0AA3gEfwB6ses1KdH0KRbKdkv26MS7xOqtT9HVQNNbuo980WaBRTi1TP86gdXuJTll_2lAX73rjl2ob4RvDBzD98L6oCYFPOCph75tP0ncFoJcRfr4WqPGNFcDUPxtNOPWElCuYKrxuF1HIcTFrSOaHZwYNvyB2y67oY7bGAHldtLZ7"
+        }
+      },
+      "publie_le": "2026-11-30T09:23"
     },
     {
       "id": "RV025-promo",
