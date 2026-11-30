@@ -2076,11 +2076,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "promo",
       "accroche": "Le moment de te faire plaisir.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071051573583480"
+          },
+          "published": {
+            "id": "18235319947327338"
+          },
+          "permalink": "https://www.instagram.com/p/DgXIbxiFsx1/"
+        },
+        "facebook": {
+          "id": "122126933829486810",
+          "post_id": "1346239391904480_122126933871486810"
+        }
+      },
+      "publie_le": "2026-11-30T10:55"
     },
     {
       "id": "SP-2026-11-30-1",
