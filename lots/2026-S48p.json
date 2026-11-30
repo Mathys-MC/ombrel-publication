@@ -2315,11 +2315,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Et les billets, alors ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071076299583480"
+          },
+          "published": {
+            "id": "17963711838042716"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXdpiANeUg/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aet_5Dki317sxUXR0HoaSVgn_74WLr_3dgFlaTpZUrE2Fx6NX993mEDOU6DbcpqSTqSTj8hjsslspSYNBTy-8f3HkeKNcxExU39XoWJPbvo4_9KKYys1wn_NNv2AdmbNEM1hrp2HwdjF5KTx56EhGiYQah9kHfbVmLiTgWAc1oMK0fhMZfxo-nMIy4PT4mR2PsTic"
+        }
+      },
+      "publie_le": "2026-11-30T14:01"
     },
     {
       "id": "RV024-promo",
