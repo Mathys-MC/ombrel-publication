@@ -2351,11 +2351,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Protégé sans y penser.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071087789583480"
+          },
+          "published": {
+            "id": "18102663710653862"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXi5hghFF1/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AevDRgnstYylV5sM8RV41AehYp-G88IUNU6Xd-GXu7EA7kzscawRL59uyBAanVOGB79_BqFgHYe9l5ci4yXbyahxfN_sB6kgfSVWiYKt0LDnbnY3JDmgzvNXFKWqqzWJTsmzDtEfEyyCrUbqh1E52GulxX5tBbSQA-0Ssn2UQhqBR6DBm10br_r6WlPqyivVz00w3"
+        }
+      },
+      "publie_le": "2026-11-30T14:47"
     },
     {
       "id": "RV030-promo",
