@@ -2144,11 +2144,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071055908583480"
+          },
+          "published": {
+            "id": "18121499110806535"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXNqQEzSoa/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesXrq0uAV5Abz-Qbgs4jXN7mvMbrX_kDo7HMPAWP8BvEQuisE0yJPaJkb97Y_hmoyD2whR9wcf-uu9dckarmLuTU0-VbS8fdP4ABkS0rCuemtHillshg3SIkBOwZ2rXg2LzjcCBF4sOpotxqGq73hCxuku9gwctC_vBiodZZaXuDmRtWXQSY8pxELT-M9OCOveDR"
+        }
+      },
+      "publie_le": "2026-11-30T11:41"
     },
     {
       "id": "RV012-promo",
