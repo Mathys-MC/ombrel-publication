@@ -2568,11 +2568,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "croco",
       "theme": "promo",
       "accroche": "Tu attendais le bon moment ? Le voilà.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071119979583480"
+          },
+          "published": {
+            "id": "18085920764354417"
+          },
+          "permalink": "https://www.instagram.com/reel/DgX35xGBbf7/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesKUD0JOa6Z5HMJTWiJZ4yQvRRKcRhta2qQvP0UtL5j8GyUOTqT8ZF53TLZr5SSqwb2Yy8mp9F2ZA2UNxfscr-OeGT9jjpfxRc6Dkul9fmEkWhmjqo623pp5-a0sRhwZAa8ye3qMo4FpViXKACsShu3SCzpAx9JRMssZe5DlwA1V5k1FBdH0zocTf0NpF-aaxPOX"
+        }
+      },
+      "publie_le": "2026-11-30T17:50"
     },
     {
       "id": "SP-2026-11-30-2",
