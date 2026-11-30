@@ -2287,12 +2287,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Le portefeuille que tu oublies avoir.",
       "vague": "promo-novembre",
-      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)"
+      "instagram_limite": "volume Instagram limité à 15 Reels/jour (blocage 2207051)",
+      "resultats": {
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetK16kyy7d4JyiDPtE3nL1utPv0C2BuG0V1WS3t6MrcnkcxOcVyQkTVzRO8Gkdk8eISKQ1G7rX4YptHHge0J6Q3LFjLKEVBwjRmkzs0Y7A-b9dsgZGOpVSNseL8-Ybb4ytg7oo1A5FJSjDV1-D1z20NVHaURQKx3zpznkPwWrKuILtglaioYHg6gCWyh_kgWzPX-"
+        }
+      },
+      "publie_le": "2026-11-30T13:37"
     },
     {
       "id": "RV046-promo",
