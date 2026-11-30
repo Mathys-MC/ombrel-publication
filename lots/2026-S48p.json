@@ -2423,11 +2423,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "promo",
       "accroche": "OMBREL15 : -15 % jusqu'au 30/11.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071096333583480"
+          },
+          "published": {
+            "id": "18040220069850356"
+          },
+          "permalink": "https://www.instagram.com/p/DgXoKkhFVWW/"
+        },
+        "facebook": {
+          "id": "122126975157486810",
+          "post_id": "1346239391904480_122126975181486810"
+        }
+      },
+      "publie_le": "2026-11-30T15:33"
     },
     {
       "id": "RV045-promo",
