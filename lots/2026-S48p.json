@@ -2216,11 +2216,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ouvre ton portefeuille. Maintenant.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071064635583480"
+          },
+          "published": {
+            "id": "17914972251663687"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXVugjN7hT/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuL1TU6XhphzjScGxey4hjxwFyQKb1G741e--1KR99F-5ojY6cIzdKKP_bV3X_hz3PYuM3K4jFR3VIDBhTRMkC4_RjJBUS6icO5rfprzO4sD5pqwBHi0Rz_sZ3YbmwldxpBrmTueOmRUI6KfL3wqbczSw5m6bNniR9bamsUzSdmxrOFwylwKHcCB8liy-vWY8Wak"
+        }
+      },
+      "publie_le": "2026-11-30T12:52"
     },
     {
       "id": "RW008",
