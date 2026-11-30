@@ -2532,11 +2532,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Tout ce qu'il te faut tient en 9,5 cm.",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071113238583480"
+          },
+          "published": {
+            "id": "17885979219535062"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXypTKIgLD/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aets_LCyySAkAs03Yr5t7tlchVxEDgeLPHFwb6DOUXqDV6L8xVSi-FvS6T71cj-uTrQyjq3muOCx3K9QKNAhj_KmMo7yVWIqcb1_dTg1fFGu3jX4NRJkJYrKVdjWG5_Mt3MGr2BaZ7kRRMPYY4lO01Z-TlJitSdKsw7dc0FX7MgGZzlkX_Jxutkt5VMAgl4ixJCc7"
+        }
+      },
+      "publie_le": "2026-11-30T17:04"
     },
     {
       "id": "RW009",
