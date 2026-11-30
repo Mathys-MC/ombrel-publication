@@ -2004,11 +2004,26 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Tu le sens encore quand tu t'assois ?",
-      "vague": "promo-novembre"
+      "vague": "promo-novembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071044979583480"
+          },
+          "published": {
+            "id": "18132872687487758"
+          },
+          "permalink": "https://www.instagram.com/reel/DgXAe1XBTIb/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AetJkTI4sxq1VVDXakwjkRF5yh7OAvfrUxE1H0DRB4_QFRwCEJzgyUbNSYA5-jH4-KE_1U3T2JauhOe6_Zq9Q7kuvMEAMhUcGk9mQgnf7uuGSnMDkLi_7xq9aa_W6d30iXu6I1AfohUF6Mk5QIwYNl3XPs6UxoeX0XbiiTeJr6YkBVLoZPOaNSDlaTtpoJ94dmHKq"
+        }
+      },
+      "publie_le": "2026-11-30T09:46"
     },
     {
       "id": "RV031-promo",
