@@ -460,13 +460,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Le détail qui fait la différence à table.",
       "vague": "promo-decembre",
       "source": "RV056-promo",
-      "deja_sur_instagram_le": "2026-11-15T14:00"
+      "deja_sur_instagram_le": "2026-11-15T14:00",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071353049583480"
+          },
+          "published": {
+            "id": "18345012469257150"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbKcUKBN05/"
+        }
+      },
+      "publie_le": "2026-12-02T00:30"
     },
     {
       "id": "RV130-promo-dec",
