@@ -313,11 +313,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Story : Elle dit qu'elle n'a besoin de rien ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C044",
@@ -333,11 +334,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "L'idée cadeau qu'il utilisera vraiment.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3F001",
@@ -353,11 +355,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Idée Cadeau pour elle.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F019",
@@ -373,11 +376,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Elle dit qu'elle n'a besoin de rien ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C045",
@@ -393,11 +397,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Noël arrive plus vite que tu crois.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "N02",
@@ -413,11 +418,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau-noel",
       "accroche": "Pour le père qui garde le même portefeuille depuis 15 ans.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C046",
@@ -433,11 +439,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Une montre, un parfum ? Non.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C047",
@@ -453,11 +460,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le cadeau pour ton père, c'est réglé.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C005",
@@ -474,11 +482,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le Cadeau qui sert.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F020",
@@ -494,11 +503,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Le cadeau pour ta mère, c'est réglé.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C048",
@@ -514,11 +524,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Qu'est-ce qu'on offre à un homme ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-02-1",
@@ -533,11 +544,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Story : Le cadeau pour ton père, c'est réglé.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C049",
@@ -553,11 +565,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le cadeau qu'il sortira cinq fois par jour.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "N03",
@@ -574,11 +587,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau-noel",
       "accroche": "Le cadeau de papa, c'est réglé.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C050",
@@ -594,11 +608,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour ton frère, ton père ou ton chéri.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F021",
@@ -614,11 +629,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Pour ta sœur, ta mère ou ta meilleure amie.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C051",
@@ -634,11 +650,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le cadeau qu'il ne s'achètera jamais lui-même.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "N41",
@@ -655,11 +672,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau-noel",
       "accroche": "Ta mère dit qu'elle n'a besoin de rien.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F022",
@@ -675,11 +693,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Noël arrive plus vite que tu crois.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F023",
@@ -695,11 +714,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "L'idée cadeau qu'elle utilisera vraiment.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F024",
@@ -715,11 +735,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Un petit cadeau qui fait vraiment plaisir.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C008",
@@ -735,11 +756,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Idée cadeau",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F025",
@@ -755,11 +777,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Tu ne sais pas quoi lui offrir ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-02-2",
@@ -774,11 +797,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Story : Noël arrive plus vite que tu crois.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C001",
@@ -794,11 +818,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Voilà ce qui rend ce portefeuille si spécial.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C014",
@@ -814,11 +839,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Il faut qu'on te dise un truc sur ce portefeuille.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "N04",
@@ -834,11 +860,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau-noel",
       "accroche": "Pour : Papa. De : toi.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C026",
@@ -854,11 +881,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu t'es déjà vu de dos ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F001",
@@ -874,11 +902,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Tout rentre dedans ? Regarde.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C052",
@@ -894,11 +923,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C002",
@@ -915,11 +945,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Poche Avant. plus de bosse.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C064",
@@ -935,11 +966,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Trois raisons de ne pas acheter ce portefeuille.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C002",
@@ -955,11 +987,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Un portefeuille fin, c'est nul ? Regarde.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-03-1",
@@ -974,11 +1007,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Story : Le moment le plus gênant à la caisse.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F010",
@@ -994,11 +1028,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Fini de fouiller au fond du sac.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C003",
@@ -1015,11 +1050,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "1 Pression. 9 cartes.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C015",
@@ -1035,11 +1071,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "On préfère te prévenir avant que tu l'achètes.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C027",
@@ -1055,11 +1092,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Cette bosse, tout le monde la voit, sauf toi.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C053",
@@ -1075,11 +1113,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Regarde combien de temps il met à payer.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C006",
@@ -1096,11 +1135,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Pas Obligé d'être noir.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F002",
@@ -1116,11 +1156,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Le petit portefeuille qui range tout.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C065",
@@ -1136,11 +1177,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ne l'achète surtout pas si tu te reconnais.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C003",
@@ -1156,11 +1198,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3F002",
@@ -1176,11 +1219,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini. mais tout rentre.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C016",
@@ -1196,11 +1240,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Voilà la vérité sur ce portefeuille.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-03-2",
@@ -1215,11 +1260,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Story : Le petit portefeuille qui range tout.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F011",
@@ -1235,11 +1281,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Tu cherches encore tes clés ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C028",
@@ -1255,11 +1302,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C007",
@@ -1275,11 +1323,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Sobre. fin. rangé.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C054",
@@ -1295,11 +1344,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fouilles encore pour trouver ta carte ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C066",
@@ -1315,11 +1365,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ce portefeuille n'est pas pour tout le monde.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F003",
@@ -1335,11 +1386,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Ton petit sac va enfin respirer.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C014",
@@ -1356,11 +1408,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "À la caisse",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C004",
@@ -1376,11 +1429,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Il y a un geste qui change tout.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C017",
@@ -1396,11 +1450,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "On ne va pas te mentir.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-04-1",
@@ -1415,11 +1470,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Story : Ton petit sac va enfin respirer.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C029",
@@ -1435,11 +1491,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu sais pourquoi ta poche arrière est déformée ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C015",
@@ -1456,11 +1513,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Une Mise Au Point s'impose.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F012",
@@ -1476,11 +1534,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Les pièces entre les cartes, c'est fini.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C055",
@@ -1496,11 +1555,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Payer en trois secondes, c'est possible.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C067",
@@ -1516,11 +1576,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "On va essayer de te dissuader de l'acheter.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3F003",
@@ -1537,11 +1598,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton Petit Sac va respirer.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C005",
@@ -1557,11 +1619,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Tu connais ce mécanisme ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F004",
@@ -1577,11 +1640,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Les mini sacs, c'est enfin possible.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C018",
@@ -1597,11 +1661,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Ce qu'on ne te dit jamais avant d'acheter un porte-cartes.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C017",
@@ -1617,11 +1682,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "À Celui Qui Dit : « il est encore bien »",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C030",
@@ -1637,11 +1703,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Il y a un détail qui gâche toute ta tenue.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "SD-2026-12-04-2",
@@ -1656,11 +1723,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Story : Tu connais ce mécanisme ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C056",
@@ -1676,11 +1744,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La file derrière toi va te remercier.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3F013",
@@ -1696,11 +1765,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton sac est un vrai bazar ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "P3C033",
@@ -1716,11 +1786,12 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Les portefeuilles, classés",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C068",
@@ -1736,11 +1807,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Fais ce test avant d'acheter.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     },
     {
       "id": "W3C006",
@@ -1756,11 +1828,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Une pression, neuf cartes.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "annule_pourquoi": "remplacé par les créatives promo OMBREL15 (demande du fondateur, 01/12 18h)"
     }
   ]
 }
