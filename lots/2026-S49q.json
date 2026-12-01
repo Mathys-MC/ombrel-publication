@@ -51,13 +51,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Il n'est pas obligé d'être noir.",
       "vague": "promo-decembre",
       "source": "RV064-promo",
-      "deja_sur_instagram_le": "2026-11-14T17:04"
+      "deja_sur_instagram_le": "2026-11-14T17:04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071319968583480"
+          },
+          "published": {
+            "id": "18005226059812071"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaobvUBhlU/"
+        }
+      },
+      "publie_le": "2026-12-01T19:33"
     },
     {
       "id": "RW007-dec",
