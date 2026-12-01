@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "RV001-promo-dec",
-      "date": "2026-12-01T18:40",
+      "date": "2026-12-01T18:52",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV001-promo-dec.mp4"
@@ -18,26 +18,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "erreur",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre",
       "source": "RV001-promo",
       "deja_sur_instagram_le": null,
-      "resultats": {
-        "instagram": {
-          "erreur": "{\"message\": \"Error validating access token: Session has expired on Tuesday, 01-Dec-26 08:53:14 PST. The current time is Tuesday, 01-Dec-26 09:40:43 PST.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"AqEvQteRjTFXzxaSmNSD-u2\"}"
-        },
-        "facebook": {
-          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AeuEr9yXkCyONIYoIc7PDNvmrfhpJRVg54c5GQZCsiHB7Hdqs8H1SJZY7PIMAQGeTmEg6zU-8KsXAajRYrlE5G5hRZLaxnBy7RX8R3GK-97xTzmBYBiNmTuU2-OP7D7bX3FLnWceZDTXxPL73jyWolUquzkPgkcNxcUN5qxH1Qzy9OheocwLI2qs46vmLDM9dFeZv"
-        }
-      },
-      "publie_le": "2026-12-01T18:40"
+      "reprise": "jeton Instagram expiré le 01/12 17:53, renouvelé à 18:45"
     },
     {
       "id": "SPD-2026-12-01-1",
-      "date": "2026-12-01T18:52",
+      "date": "2026-12-01T19:04",
       "type": "story",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV001-promo-dec.mp4"
@@ -56,7 +48,7 @@
     },
     {
       "id": "RV007-promo-dec",
-      "date": "2026-12-01T19:04",
+      "date": "2026-12-01T19:16",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV007-promo-dec.mp4"
@@ -78,7 +70,7 @@
     },
     {
       "id": "RV014-promo-dec",
-      "date": "2026-12-01T19:16",
+      "date": "2026-12-01T19:28",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV014-promo-dec.mp4"
@@ -100,7 +92,7 @@
     },
     {
       "id": "RW005-dec",
-      "date": "2026-12-01T19:28",
+      "date": "2026-12-01T19:40",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW005-dec.mp4"
@@ -122,7 +114,7 @@
     },
     {
       "id": "RV016-promo-dec",
-      "date": "2026-12-01T19:40",
+      "date": "2026-12-01T19:52",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV016-promo-dec.mp4"
@@ -144,7 +136,7 @@
     },
     {
       "id": "RV023-promo-dec",
-      "date": "2026-12-01T19:52",
+      "date": "2026-12-01T20:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV023-promo-dec.mp4"
@@ -167,7 +159,7 @@
     },
     {
       "id": "RV033-promo-dec",
-      "date": "2026-12-01T20:04",
+      "date": "2026-12-01T20:16",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV033-promo-dec.mp4"
@@ -189,7 +181,7 @@
     },
     {
       "id": "RW012-dec",
-      "date": "2026-12-01T20:16",
+      "date": "2026-12-01T20:28",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW012-dec.mp4"
@@ -211,7 +203,7 @@
     },
     {
       "id": "RV043-promo-dec",
-      "date": "2026-12-01T20:28",
+      "date": "2026-12-01T20:40",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV043-promo-dec.mp4"
@@ -233,7 +225,7 @@
     },
     {
       "id": "SPD-2026-12-01-2",
-      "date": "2026-12-01T20:40",
+      "date": "2026-12-01T20:52",
       "type": "story",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW012-dec.mp4"
@@ -252,7 +244,7 @@
     },
     {
       "id": "RV079-promo-dec",
-      "date": "2026-12-01T20:52",
+      "date": "2026-12-01T21:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV079-promo-dec.mp4"
