@@ -426,13 +426,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Pourquoi payer 90 € pour un porte-cartes ?",
       "vague": "promo-decembre",
       "source": "RV051-promo",
-      "deja_sur_instagram_le": "2026-11-15T13:37"
+      "deja_sur_instagram_le": "2026-11-15T13:37",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071350322583480"
+          },
+          "published": {
+            "id": "18134060128696178"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbHKB5B9FZ/"
+        }
+      },
+      "publie_le": "2026-12-02T00:01"
     },
     {
       "id": "RV056-promo-dec",
