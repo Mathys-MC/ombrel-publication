@@ -357,13 +357,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Avant d'acheter un porte-cartes, regarde ça.",
       "vague": "promo-decembre",
       "source": "RV047-promo",
-      "deja_sur_instagram_le": "2026-11-15T11:41"
+      "deja_sur_instagram_le": "2026-11-15T11:41",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071346194583480"
+          },
+          "published": {
+            "id": "18349641331255777"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbAO7oqA2U/"
+        }
+      },
+      "publie_le": "2026-12-01T23:01"
     },
     {
       "id": "RV036-promo-dec",
