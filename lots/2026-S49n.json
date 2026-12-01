@@ -288,11 +288,17 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Son portefeuille a quinze ans, et tu l'as remarqué.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "erreur": "{\"message\": \"Error validating access token: Session has expired on Tuesday, 01-Dec-26 08:53:14 PST. The current time is Tuesday, 01-Dec-26 09:13:31 PST.\", \"type\": \"OAuthException\", \"code\": 190, \"error_subcode\": 0, \"fbtrace_id\": \"AVuzli8o7A1_kdo53UMHVxs\"}"
+        }
+      },
+      "publie_le": "2026-12-01T18:13"
     },
     {
       "id": "SD-2026-12-01-2",
