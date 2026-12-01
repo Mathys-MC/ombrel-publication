@@ -362,11 +362,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Story : Elle le sortira tous les jours.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071333528583480"
+          },
+          "published": {
+            "id": "18018374346004684"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4042769582418335482"
+        }
+      },
+      "publie_le": "2026-12-01T21:09"
     },
     {
       "id": "RV079-promo-dec",
