@@ -323,13 +323,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Le ticket de 2019 est toujours là, avoue.",
       "vague": "promo-decembre",
       "source": "RV041-promo",
-      "deja_sur_instagram_le": "2026-11-15T09:46"
+      "deja_sur_instagram_le": "2026-11-15T09:46",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071343089583480"
+          },
+          "published": {
+            "id": "18126571337062593"
+          },
+          "permalink": "https://www.instagram.com/reel/Dga8tlnBuzu/"
+        }
+      },
+      "publie_le": "2026-12-01T22:30"
     },
     {
       "id": "RV047-promo-dec",
