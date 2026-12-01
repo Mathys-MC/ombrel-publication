@@ -86,11 +86,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Il dit qu'il n'a besoin de rien.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071277278583480"
+          },
+          "published": {
+            "id": "18125501131944480"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaHnTLBD2k/"
+        }
+      },
+      "publie_le": "2026-12-01T14:46"
     },
     {
       "id": "W3C041",
