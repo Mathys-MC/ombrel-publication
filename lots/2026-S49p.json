@@ -261,13 +261,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le geste qui change ta caisse.",
       "vague": "promo-decembre",
       "source": "RV033-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071327759583480"
+          },
+          "published": {
+            "id": "18113902427241780"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgat5Hmo2ap/"
+        }
+      },
+      "publie_le": "2026-12-01T20:21"
     },
     {
       "id": "RW012-dec",
