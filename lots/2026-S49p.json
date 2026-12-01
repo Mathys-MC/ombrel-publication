@@ -329,13 +329,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre",
       "source": "RV043-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071331590583480"
+          },
+          "published": {
+            "id": "18109415669568799"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaxoPptUvQ/"
+        }
+      },
+      "publie_le": "2026-12-01T20:53"
     },
     {
       "id": "SPD-2026-12-01-2",
