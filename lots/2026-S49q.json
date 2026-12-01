@@ -85,13 +85,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Chaque chose à sa place.",
       "vague": "promo-decembre",
       "source": "RW007",
-      "deja_sur_instagram_le": "2026-11-14T17:50"
+      "deja_sur_instagram_le": "2026-11-14T17:50",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071323109583480"
+          },
+          "published": {
+            "id": "18065132438798866"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaqLKIvMwL/"
+        }
+      },
+      "publie_le": "2026-12-01T19:48"
     },
     {
       "id": "RV070-promo-dec",
