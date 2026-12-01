@@ -289,13 +289,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Son portefeuille a 15 ans. Toi aussi tu l'as remarqué ?",
       "vague": "promo-decembre",
       "source": "RV038-promo",
-      "deja_sur_instagram_le": "2026-11-15T09:23"
+      "deja_sur_instagram_le": "2026-11-15T09:23",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071339246583480"
+          },
+          "published": {
+            "id": "18082296290481092"
+          },
+          "permalink": "https://www.instagram.com/reel/Dga5UqytrYA/"
+        }
+      },
+      "publie_le": "2026-12-01T22:00"
     },
     {
       "id": "RV041-promo-dec",
