@@ -394,13 +394,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "« Mais j'ai trop de cartes. »",
       "vague": "promo-decembre",
       "source": "RV079-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071334428583480"
+          },
+          "published": {
+            "id": "18221588101358545"
+          },
+          "permalink": "https://www.instagram.com/reel/Dga0QLRMnfF/"
+        }
+      },
+      "publie_le": "2026-12-01T21:16"
     },
     {
       "id": "RV086-promo-dec",
