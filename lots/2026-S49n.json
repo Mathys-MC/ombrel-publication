@@ -50,11 +50,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Idée Cadeau trouvée.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071270144583480"
+          },
+          "published": {
+            "id": "18394084273226550"
+          },
+          "permalink": "https://www.instagram.com/p/DgaCY6kkT2I/"
+        },
+        "facebook": {
+          "id": "122127168159486810",
+          "post_id": "1346239391904480_122127168183486810"
+        }
+      },
+      "publie_le": "2026-12-01T14:00"
     },
     {
       "id": "W3C040",
