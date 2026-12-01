@@ -221,13 +221,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Payer en 3 secondes, c'est possible.",
       "vague": "promo-decembre",
       "source": "RV032-promo",
-      "deja_sur_instagram_le": "2026-11-14T22:04"
+      "deja_sur_instagram_le": "2026-11-14T22:04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071332754583480"
+          },
+          "published": {
+            "id": "18407900530207624"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgayf6_i9jY/"
+        }
+      },
+      "publie_le": "2026-12-01T21:01"
     },
     {
       "id": "RW010-dec",
