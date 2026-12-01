@@ -151,11 +151,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau-noel",
       "accroche": "Ton père dit qu'il n'a besoin de rien.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071288084583480"
+          },
+          "published": {
+            "id": "17901828480681730"
+          },
+          "permalink": "https://www.instagram.com/p/DgaPlUdkR2M/"
+        },
+        "facebook": {
+          "id": "122127182931486810",
+          "post_id": "1346239391904480_122127182955486810"
+        }
+      },
+      "publie_le": "2026-12-01T15:56"
     },
     {
       "id": "W3F018",
