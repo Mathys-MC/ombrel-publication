@@ -153,13 +153,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Le mécanisme, vu de près.",
       "vague": "promo-decembre",
       "source": "RV073-promo",
-      "deja_sur_instagram_le": "2026-11-14T19:22"
+      "deja_sur_instagram_le": "2026-11-14T19:22",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071328566583480"
+          },
+          "published": {
+            "id": "18111026423305555"
+          },
+          "permalink": "https://www.instagram.com/reel/DgauwtFO4yi/"
+        }
+      },
+      "publie_le": "2026-12-01T20:28"
     },
     {
       "id": "RV195-promo-dec",
