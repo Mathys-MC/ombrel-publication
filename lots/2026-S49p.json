@@ -224,13 +224,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Tu caches ton code au distributeur. Et ta carte ?",
       "vague": "promo-decembre",
       "source": "RV023-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071327288583480"
+          },
+          "published": {
+            "id": "18019909889971264"
+          },
+          "permalink": "https://www.instagram.com/reel/DgatA2YuQJG/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AesSbgNjvWNhnO42Kf8_US84vA1PdHiE39-3gEevok8G9n9t5EcVgMztIt9xbVd-XdoN2xTOS_Xk7jSIVN8jTwxAZRhha5qJrRj7Uw4W5HRuKQznBDVk1UBnp0giaoG2GL6WM23GxYmEZsxN1BdnLhPs2b7Cne_qL_WpSr8omV5MAN5HQyKofB-JXFptcEeZoqLnf"
+        }
+      },
+      "publie_le": "2026-12-01T20:13"
     },
     {
       "id": "RV033-promo-dec",
