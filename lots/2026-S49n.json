@@ -17,11 +17,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Un cadeau pour lui ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071266028583480"
+          },
+          "published": {
+            "id": "18115746710217396"
+          },
+          "permalink": "https://www.instagram.com/reel/DgZ_ygmhZ4t/"
+        }
+      },
+      "publie_le": "2026-12-01T13:38"
     },
     {
       "id": "P3C001",
