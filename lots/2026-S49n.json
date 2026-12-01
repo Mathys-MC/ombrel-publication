@@ -187,11 +187,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau_f",
       "accroche": "Un cadeau pour elle ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071294687583480"
+          },
+          "published": {
+            "id": "17965625469080057"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaUzmDPW0F/"
+        }
+      },
+      "publie_le": "2026-12-01T16:41"
     },
     {
       "id": "W3C042",
