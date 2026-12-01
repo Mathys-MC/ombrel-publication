@@ -4,27 +4,8 @@
   "validation": "Promo OMBREL15 01→04/12 demandée par le fondateur le 2026-12-01 (« remettre des créatives avec le code promo »), date de fin affichée = 31/12 (fin réelle du code dans Shopify).",
   "items": [
     {
-      "id": "SPD-2026-12-01-2",
-      "date": "2026-12-01T18:59",
-      "type": "story",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RW005-dec.mp4"
-      ],
-      "legende": "",
-      "ia": "non",
-      "plateformes": [
-        "instagram"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "croco",
-      "theme": "soiree",
-      "accroche": "Story : Le soir, tu prends juste lui.",
-      "vague": "promo-decembre"
-    },
-    {
       "id": "RV001-promo-dec",
-      "date": "2026-12-01T19:22",
+      "date": "2026-12-01T18:40",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV001-promo-dec.mp4"
@@ -46,8 +27,27 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "SPD-2026-12-01-1",
+      "date": "2026-12-01T18:52",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV001-promo-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "assis",
+      "accroche": "Story : Arrête de t'asseoir sur ton portefeuille.",
+      "vague": "promo-decembre"
+    },
+    {
       "id": "RV007-promo-dec",
-      "date": "2026-12-01T20:09",
+      "date": "2026-12-01T19:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV007-promo-dec.mp4"
@@ -68,31 +68,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC03-promo-dec",
-      "date": "2026-12-01T20:55",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC03-promo-dec.jpg"
-      ],
-      "legende": "Il ne le remplacera jamais lui-même.\n\nUn portefeuille, c'est l'objet qu'on garde 10 ans sans jamais le remplacer soi-même. C'est justement pour ça qu'on l'offre. 9 coloris pour viser juste.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#ideecadeauhomme #cadeauhomme #portefeuillehomme #maisonombrel",
-      "legende_facebook": "Il ne le remplacera jamais lui-même.\n\nUn portefeuille, c'est l'objet qu'on garde 10 ans sans jamais le remplacer soi-même. C'est justement pour ça qu'on l'offre. 9 coloris pour viser juste.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC03-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "cadeau",
-      "accroche": "Il ne le remplacera jamais lui-même.",
-      "vague": "promo-decembre",
-      "source": "KC03-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RV014-promo-dec",
-      "date": "2026-12-01T21:41",
+      "date": "2026-12-01T19:16",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV014-promo-dec.mp4"
@@ -114,7 +91,7 @@
     },
     {
       "id": "RW005-dec",
-      "date": "2026-12-01T22:27",
+      "date": "2026-12-01T19:28",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW005-dec.mp4"
@@ -136,7 +113,7 @@
     },
     {
       "id": "RV016-promo-dec",
-      "date": "2026-12-02T09:00",
+      "date": "2026-12-01T19:40",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV016-promo-dec.mp4"
@@ -145,8 +122,7 @@
       "legende_facebook": "Clés, téléphone, Carbone. Rien d'autre.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV016-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -159,7 +135,7 @@
     },
     {
       "id": "RV023-promo-dec",
-      "date": "2026-12-02T09:23",
+      "date": "2026-12-01T19:52",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV023-promo-dec.mp4"
@@ -168,7 +144,8 @@
       "legende_facebook": "Tu caches ton code au distributeur. Et ta carte ?\n\nProtection RFID intégrée, vérifiée sur cette référence. Tu n'as rien à faire de plus : elle est dans le portefeuille.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV023-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -180,31 +157,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC04-promo-dec",
-      "date": "2026-12-02T10:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC04-promo-dec.jpg"
-      ],
-      "legende": "Le principe des porte-cartes à 90 €. À 49,90 €.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Le principe des porte-cartes à 90 €. À 49,90 €.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC04-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "prix",
-      "accroche": "Le principe des porte-cartes à 90 €. À 49,90 €.",
-      "vague": "promo-decembre",
-      "source": "KC04-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RV033-promo-dec",
-      "date": "2026-12-02T10:55",
+      "date": "2026-12-01T20:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV033-promo-dec.mp4"
@@ -225,27 +179,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-02-1",
-      "date": "2026-12-02T11:18",
-      "type": "story",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RV016-promo-dec.mp4"
-      ],
-      "legende": "",
-      "ia": "non",
-      "plateformes": [
-        "instagram"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "minimal",
-      "accroche": "Story : Clés, téléphone, Carbone. Rien d'autre.",
-      "vague": "promo-decembre"
-    },
-    {
       "id": "RW012-dec",
-      "date": "2026-12-02T12:04",
+      "date": "2026-12-01T20:16",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW012-dec.mp4"
@@ -267,7 +202,7 @@
     },
     {
       "id": "RV043-promo-dec",
-      "date": "2026-12-02T12:51",
+      "date": "2026-12-01T20:28",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV043-promo-dec.mp4"
@@ -288,8 +223,27 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "SPD-2026-12-01-2",
+      "date": "2026-12-01T20:40",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RW012-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "croco",
+      "theme": "cadeau",
+      "accroche": "Story : Elle le sortira tous les jours.",
+      "vague": "promo-decembre"
+    },
+    {
       "id": "RV079-promo-dec",
-      "date": "2026-12-02T13:37",
+      "date": "2026-12-01T20:52",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV079-promo-dec.mp4"
@@ -311,7 +265,7 @@
     },
     {
       "id": "RV086-promo-dec",
-      "date": "2026-12-02T14:23",
+      "date": "2026-12-02T09:00",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV086-promo-dec.mp4"
@@ -320,7 +274,8 @@
       "legende_facebook": "Ton portefeuille parle avant toi.\n\nIl y a ceux qui fouillent à la caisse. Et ceux qui appuient. Le Carbone, 9 coloris, du plus sobre au plus osé.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV086-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -332,31 +287,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC05-promo-dec",
-      "date": "2026-12-02T15:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC05-promo-dec.jpg"
-      ],
-      "legende": "Combien de fois as-tu fouillé pour ta carte cette semaine ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Combien de fois as-tu fouillé pour ta carte cette semaine ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC05-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "perte",
-      "accroche": "Combien de fois as-tu fouillé pour ta carte cette semaine ?",
-      "vague": "promo-decembre",
-      "source": "KC05-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RW013-dec",
-      "date": "2026-12-02T15:55",
+      "date": "2026-12-02T09:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW013-dec.mp4"
@@ -377,8 +309,31 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "KC03-promo-dec",
+      "date": "2026-12-02T10:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KC03-promo-dec.jpg"
+      ],
+      "legende": "Il ne le remplacera jamais lui-même.\n\nUn portefeuille, c'est l'objet qu'on garde 10 ans sans jamais le remplacer soi-même. C'est justement pour ça qu'on l'offre. 9 coloris pour viser juste.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#ideecadeauhomme #cadeauhomme #portefeuillehomme #maisonombrel",
+      "legende_facebook": "Il ne le remplacera jamais lui-même.\n\nUn portefeuille, c'est l'objet qu'on garde 10 ans sans jamais le remplacer soi-même. C'est justement pour ça qu'on l'offre. 9 coloris pour viser juste.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC03-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "cadeau",
+      "accroche": "Il ne le remplacera jamais lui-même.",
+      "vague": "promo-decembre",
+      "source": "KC03-promo",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RV003-promo-dec",
-      "date": "2026-12-02T16:41",
+      "date": "2026-12-02T10:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV003-promo-dec.mp4"
@@ -387,8 +342,7 @@
       "legende_facebook": "Pourquoi ta poche arrière est déformée ?\n\nLe portefeuille dans la poche arrière, c'est une bosse, un dos de travers et des cartes qui finissent par plier. Le Carbone fait 9,5 × 6,5 cm : il passe devant, et on l'oublie.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV003-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -400,8 +354,27 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "SPD-2026-12-02-1",
+      "date": "2026-12-02T11:18",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV086-promo-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "identite",
+      "accroche": "Story : Ton portefeuille parle avant toi.",
+      "vague": "promo-decembre"
+    },
+    {
       "id": "RV089-promo-dec",
-      "date": "2026-12-02T17:27",
+      "date": "2026-12-02T12:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV089-promo-dec.mp4"
@@ -423,7 +396,7 @@
     },
     {
       "id": "RV206-promo-dec",
-      "date": "2026-12-02T18:13",
+      "date": "2026-12-02T12:51",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV206-promo-dec.mp4"
@@ -444,27 +417,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-02-2",
-      "date": "2026-12-02T18:59",
-      "type": "story",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RW013-dec.mp4"
-      ],
-      "legende": "",
-      "ia": "non",
-      "plateformes": [
-        "instagram"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "croco",
-      "theme": "organisation",
-      "accroche": "Story : Ce qu'il y a dans mon mini portefeuille.",
-      "vague": "promo-decembre"
-    },
-    {
       "id": "RW016-dec",
-      "date": "2026-12-02T19:22",
+      "date": "2026-12-02T13:37",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW016-dec.mp4"
@@ -485,31 +439,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KF02-dec",
-      "date": "2026-12-02T20:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KF02-promo-dec.jpg"
-      ],
-      "legende": "Ton petit sac n'a jamais été aussi rangé.\n\nGrand cabas, pochette, mini sac : le Croco passe de l'un à l'autre en deux secondes. Cartes, billets à plat, monnaie zippée, clés : tout suit.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillefemme #petitportefeuille #accessoiresfemme #maisonombrel",
-      "legende_facebook": "Ton petit sac n'a jamais été aussi rangé.\n\nGrand cabas, pochette, mini sac : le Croco passe de l'un à l'autre en deux secondes. Cartes, billets à plat, monnaie zippée, clés : tout suit.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KF02-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "croco",
-      "theme": "sac",
-      "accroche": "Ton petit sac n'a jamais été aussi rangé.",
-      "vague": "promo-decembre",
-      "source": "KF02",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RV018-promo-dec",
-      "date": "2026-12-02T20:55",
+      "date": "2026-12-02T14:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV018-promo-dec.mp4"
@@ -530,8 +461,31 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "KC04-promo-dec",
+      "date": "2026-12-02T15:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KC04-promo-dec.jpg"
+      ],
+      "legende": "Le principe des porte-cartes à 90 €. À 49,90 €.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Le principe des porte-cartes à 90 €. À 49,90 €.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC04-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "prix",
+      "accroche": "Le principe des porte-cartes à 90 €. À 49,90 €.",
+      "vague": "promo-decembre",
+      "source": "KC04-promo",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RV152-promo-dec",
-      "date": "2026-12-02T21:41",
+      "date": "2026-12-02T15:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV152-promo-dec.mp4"
@@ -553,7 +507,7 @@
     },
     {
       "id": "RV105-promo-dec",
-      "date": "2026-12-02T22:27",
+      "date": "2026-12-02T16:41",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV105-promo-dec.mp4"
@@ -562,7 +516,8 @@
       "legende_facebook": "Le mécanisme, vu de près.\n\nLe levier pousse la cartouche aluminium, tes cartes sortent en éventail. Tu prends la bonne, tu refermes. Derrière, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV105-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -575,7 +530,7 @@
     },
     {
       "id": "RW025-dec",
-      "date": "2026-12-03T09:00",
+      "date": "2026-12-02T17:27",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW025-dec.mp4"
@@ -584,8 +539,7 @@
       "legende_facebook": "Le portefeuille qui passe d'un sac à l'autre.\n\nLes petits sacs, c'est enfin possible : le Croco est mini, et tout ce qu'il te faut tient dedans.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RW025-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -598,7 +552,7 @@
     },
     {
       "id": "RV141-promo-dec",
-      "date": "2026-12-03T09:23",
+      "date": "2026-12-02T18:13",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV141-promo-dec.mp4"
@@ -619,31 +573,27 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC06-promo-dec",
-      "date": "2026-12-03T10:09",
-      "type": "photo",
+      "id": "SPD-2026-12-02-2",
+      "date": "2026-12-02T18:59",
+      "type": "story",
       "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC06-promo-dec.jpg"
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV152-promo-dec.mp4"
       ],
-      "legende": "Clés. Téléphone. Carbone. C'est tout.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Clés. Téléphone. Carbone. C'est tout.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC06-promo-dec",
+      "legende": "",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
       "produit": "carbone",
-      "theme": "minimal",
-      "accroche": "Clés. Téléphone. Carbone. C'est tout.",
-      "vague": "promo-decembre",
-      "source": "KC06-promo",
-      "deja_sur_instagram_le": null
+      "theme": "caisse",
+      "accroche": "Story : Payer en 3 secondes, c'est possible.",
+      "vague": "promo-decembre"
     },
     {
       "id": "RV169-promo-dec",
-      "date": "2026-12-03T10:55",
+      "date": "2026-12-02T19:22",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV169-promo-dec.mp4"
@@ -664,27 +614,31 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-03-1",
-      "date": "2026-12-03T11:18",
-      "type": "story",
+      "id": "KC05-promo-dec",
+      "date": "2026-12-02T20:09",
+      "type": "photo",
       "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RW025-dec.mp4"
+        "https://mathys-mc.github.io/ombrel-medias/images/KC05-promo-dec.jpg"
       ],
-      "legende": "",
+      "legende": "Combien de fois as-tu fouillé pour ta carte cette semaine ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Combien de fois as-tu fouillé pour ta carte cette semaine ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC05-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
-      "produit": "croco",
-      "theme": "sac",
-      "accroche": "Story : Le portefeuille qui passe d'un sac à l'autre.",
-      "vague": "promo-decembre"
+      "produit": "carbone",
+      "theme": "perte",
+      "accroche": "Combien de fois as-tu fouillé pour ta carte cette semaine ?",
+      "vague": "promo-decembre",
+      "source": "KC05-promo",
+      "deja_sur_instagram_le": null
     },
     {
       "id": "RV026-promo-dec",
-      "date": "2026-12-03T12:04",
+      "date": "2026-12-02T20:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV026-promo-dec.mp4"
@@ -706,7 +660,7 @@
     },
     {
       "id": "RW042-dec",
-      "date": "2026-12-03T12:51",
+      "date": "2026-12-02T21:41",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW042-dec.mp4"
@@ -728,7 +682,7 @@
     },
     {
       "id": "RV144-promo-dec",
-      "date": "2026-12-03T13:37",
+      "date": "2026-12-02T22:27",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV144-promo-dec.mp4"
@@ -750,7 +704,7 @@
     },
     {
       "id": "RV035-promo-dec",
-      "date": "2026-12-03T14:23",
+      "date": "2026-12-03T09:00",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV035-promo-dec.mp4"
@@ -759,7 +713,8 @@
       "legende_facebook": "Les hommes qui voyagent léger font ça.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV035-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -771,31 +726,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC07-promo-dec",
-      "date": "2026-12-03T15:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC07-promo-dec.jpg"
-      ],
-      "legende": "Et les billets ? Quelques-uns, pliés.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Et les billets ? Quelques-uns, pliés.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC07-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "objection",
-      "accroche": "Et les billets ? Quelques-uns, pliés.",
-      "vague": "promo-decembre",
-      "source": "KC07-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RV236-promo-dec",
-      "date": "2026-12-03T15:55",
+      "date": "2026-12-03T09:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV236-promo-dec.mp4"
@@ -816,8 +748,31 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "KF02-dec",
+      "date": "2026-12-03T10:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KF02-promo-dec.jpg"
+      ],
+      "legende": "Ton petit sac n'a jamais été aussi rangé.\n\nGrand cabas, pochette, mini sac : le Croco passe de l'un à l'autre en deux secondes. Cartes, billets à plat, monnaie zippée, clés : tout suit.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillefemme #petitportefeuille #accessoiresfemme #maisonombrel",
+      "legende_facebook": "Ton petit sac n'a jamais été aussi rangé.\n\nGrand cabas, pochette, mini sac : le Croco passe de l'un à l'autre en deux secondes. Cartes, billets à plat, monnaie zippée, clés : tout suit.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KF02-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "croco",
+      "theme": "sac",
+      "accroche": "Ton petit sac n'a jamais été aussi rangé.",
+      "vague": "promo-decembre",
+      "source": "KF02",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RW049-dec",
-      "date": "2026-12-03T16:41",
+      "date": "2026-12-03T10:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW049-dec.mp4"
@@ -826,8 +781,7 @@
       "legende_facebook": "6 coloris. Lequel te ressemble ?\n\nRose, violet, vert, bleu, rouge, noir : 6 coloris, le même mini. Lequel te ressemble ?\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RW049-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -839,8 +793,27 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "SPD-2026-12-03-1",
+      "date": "2026-12-03T11:18",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV035-promo-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "minimal",
+      "accroche": "Story : Les hommes qui voyagent léger font ça.",
+      "vague": "promo-decembre"
+    },
+    {
       "id": "RV155-promo-dec",
-      "date": "2026-12-03T17:27",
+      "date": "2026-12-03T12:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV155-promo-dec.mp4"
@@ -862,7 +835,7 @@
     },
     {
       "id": "RV166-promo-dec",
-      "date": "2026-12-03T18:13",
+      "date": "2026-12-03T12:51",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV166-promo-dec.mp4"
@@ -883,27 +856,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-03-2",
-      "date": "2026-12-03T18:59",
-      "type": "story",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RV236-promo-dec.mp4"
-      ],
-      "legende": "",
-      "ia": "non",
-      "plateformes": [
-        "instagram"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "caisse",
-      "accroche": "Story : Le moment le plus gênant à la caisse.",
-      "vague": "promo-decembre"
-    },
-    {
       "id": "RV202-promo-dec",
-      "date": "2026-12-03T19:22",
+      "date": "2026-12-03T13:37",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV202-promo-dec.mp4"
@@ -924,31 +878,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC10-promo-dec",
-      "date": "2026-12-03T20:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC10-promo-dec.jpg"
-      ],
-      "legende": "Les hommes organisés n'ont pas de bosse.\n\nUn portefeuille rangé, ça se remarque au moment de payer. Le Carbone est sobre, fin, et la bonne carte sort la première.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Les hommes organisés n'ont pas de bosse.\n\nUn portefeuille rangé, ça se remarque au moment de payer. Le Carbone est sobre, fin, et la bonne carte sort la première.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC10-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "identite",
-      "accroche": "Les hommes organisés n'ont pas de bosse.",
-      "vague": "promo-decembre",
-      "source": "KC10-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RW022-dec",
-      "date": "2026-12-03T20:55",
+      "date": "2026-12-03T14:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW022-dec.mp4"
@@ -969,8 +900,31 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "KC06-promo-dec",
+      "date": "2026-12-03T15:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KC06-promo-dec.jpg"
+      ],
+      "legende": "Clés. Téléphone. Carbone. C'est tout.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Clés. Téléphone. Carbone. C'est tout.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC06-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "minimal",
+      "accroche": "Clés. Téléphone. Carbone. C'est tout.",
+      "vague": "promo-decembre",
+      "source": "KC06-promo",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RV124-promo-dec",
-      "date": "2026-12-03T21:41",
+      "date": "2026-12-03T15:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV124-promo-dec.mp4"
@@ -992,7 +946,7 @@
     },
     {
       "id": "RV174-promo-dec",
-      "date": "2026-12-03T22:27",
+      "date": "2026-12-03T16:41",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV174-promo-dec.mp4"
@@ -1001,7 +955,8 @@
       "legende_facebook": "Regarde ce qui se passe quand j'appuie.\n\n9 cartes confortablement, 15 au maximum, quelques billets pliés, ta carte de transport. C'est tout. Et c'est assez.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV174-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -1014,7 +969,7 @@
     },
     {
       "id": "RV233-promo-dec",
-      "date": "2026-12-04T09:00",
+      "date": "2026-12-03T17:27",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV233-promo-dec.mp4"
@@ -1023,8 +978,7 @@
       "legende_facebook": "Tu ne sais jamais quoi lui offrir ?\n\nUn portefeuille, c'est l'objet qu'on garde 10 ans sans jamais le remplacer soi-même. C'est justement pour ça qu'on l'offre. 9 coloris pour viser juste.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV233-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -1037,7 +991,7 @@
     },
     {
       "id": "RW039-dec",
-      "date": "2026-12-04T09:23",
+      "date": "2026-12-03T18:13",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW039-dec.mp4"
@@ -1058,31 +1012,27 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KF03-dec",
-      "date": "2026-12-04T10:09",
-      "type": "photo",
+      "id": "SPD-2026-12-03-2",
+      "date": "2026-12-03T18:59",
+      "type": "story",
       "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KF03-promo-dec.jpg"
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV124-promo-dec.mp4"
       ],
-      "legende": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillefemme #petitportefeuille #accessoiresfemme #maisonombrel",
-      "legende_facebook": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KF03-dec",
+      "legende": "",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
-      "produit": "croco",
-      "theme": "fouille",
-      "accroche": "Fini de fouiller au fond du sac.",
-      "vague": "promo-decembre",
-      "source": "KF03",
-      "deja_sur_instagram_le": null
+      "produit": "carbone",
+      "theme": "minimal",
+      "accroche": "Story : Clés, téléphone, Carbone. Rien d'autre.",
+      "vague": "promo-decembre"
     },
     {
       "id": "RV154-promo-dec",
-      "date": "2026-12-04T10:55",
+      "date": "2026-12-03T19:22",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV154-promo-dec.mp4"
@@ -1103,27 +1053,31 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-04-1",
-      "date": "2026-12-04T11:18",
-      "type": "story",
+      "id": "KC07-promo-dec",
+      "date": "2026-12-03T20:09",
+      "type": "photo",
       "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RV233-promo-dec.mp4"
+        "https://mathys-mc.github.io/ombrel-medias/images/KC07-promo-dec.jpg"
       ],
-      "legende": "",
+      "legende": "Et les billets ? Quelques-uns, pliés.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Et les billets ? Quelques-uns, pliés.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC07-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
       "produit": "carbone",
-      "theme": "cadeau",
-      "accroche": "Story : Tu ne sais jamais quoi lui offrir ?",
-      "vague": "promo-decembre"
+      "theme": "objection",
+      "accroche": "Et les billets ? Quelques-uns, pliés.",
+      "vague": "promo-decembre",
+      "source": "KC07-promo",
+      "deja_sur_instagram_le": null
     },
     {
       "id": "RV212-promo-dec",
-      "date": "2026-12-04T12:04",
+      "date": "2026-12-03T20:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV212-promo-dec.mp4"
@@ -1145,7 +1099,7 @@
     },
     {
       "id": "RV234-promo-dec",
-      "date": "2026-12-04T12:51",
+      "date": "2026-12-03T21:41",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV234-promo-dec.mp4"
@@ -1167,7 +1121,7 @@
     },
     {
       "id": "RW027-dec",
-      "date": "2026-12-04T13:37",
+      "date": "2026-12-03T22:27",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW027-dec.mp4"
@@ -1189,7 +1143,7 @@
     },
     {
       "id": "RV186-promo-dec",
-      "date": "2026-12-04T14:23",
+      "date": "2026-12-04T09:00",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV186-promo-dec.mp4"
@@ -1198,7 +1152,8 @@
       "legende_facebook": "Le portefeuille que tu oublies avoir.\n\nClés, téléphone, Carbone. Tout ce dont tu as besoin, sans rien qui déborde. 9 cartes, quelques billets pliés, 100 g.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV186-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -1210,31 +1165,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC11-promo-dec",
-      "date": "2026-12-04T15:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC11-promo-dec.jpg"
-      ],
-      "legende": "Le moment gênant à la caisse, c'est fini.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Le moment gênant à la caisse, c'est fini.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC11-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "caisse",
-      "accroche": "Le moment gênant à la caisse, c'est fini.",
-      "vague": "promo-decembre",
-      "source": "KC11-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RV217-promo-dec",
-      "date": "2026-12-04T15:55",
+      "date": "2026-12-04T09:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV217-promo-dec.mp4"
@@ -1255,8 +1187,31 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "KC10-promo-dec",
+      "date": "2026-12-04T10:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KC10-promo-dec.jpg"
+      ],
+      "legende": "Les hommes organisés n'ont pas de bosse.\n\nUn portefeuille rangé, ça se remarque au moment de payer. Le Carbone est sobre, fin, et la bonne carte sort la première.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Les hommes organisés n'ont pas de bosse.\n\nUn portefeuille rangé, ça se remarque au moment de payer. Le Carbone est sobre, fin, et la bonne carte sort la première.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC10-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "identite",
+      "accroche": "Les hommes organisés n'ont pas de bosse.",
+      "vague": "promo-decembre",
+      "source": "KC10-promo",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RV237-promo-dec",
-      "date": "2026-12-04T16:41",
+      "date": "2026-12-04T10:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV237-promo-dec.mp4"
@@ -1265,8 +1220,7 @@
       "legende_facebook": "Moins dans les poches, plus dans la tête.\n\nMoins d'objets dans les poches, c'est moins de choses à chercher. Le Carbone fait 9,5 × 6,5 cm.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV237-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram",
-        "facebook"
+        "instagram"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -1278,8 +1232,27 @@
       "deja_sur_instagram_le": null
     },
     {
+      "id": "SPD-2026-12-04-1",
+      "date": "2026-12-04T11:18",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV186-promo-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "minimal",
+      "accroche": "Story : Le portefeuille que tu oublies avoir.",
+      "vague": "promo-decembre"
+    },
+    {
       "id": "RW048-dec",
-      "date": "2026-12-04T17:27",
+      "date": "2026-12-04T12:04",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW048-dec.mp4"
@@ -1301,7 +1274,7 @@
     },
     {
       "id": "RW040-dec",
-      "date": "2026-12-04T18:13",
+      "date": "2026-12-04T12:51",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW040-dec.mp4"
@@ -1322,27 +1295,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "SPD-2026-12-04-2",
-      "date": "2026-12-04T18:59",
-      "type": "story",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/reels/RV217-promo-dec.mp4"
-      ],
-      "legende": "",
-      "ia": "non",
-      "plateformes": [
-        "instagram"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "minimal",
-      "accroche": "Story : Tout ce qu'il te faut tient en 9,5 cm.",
-      "vague": "promo-decembre"
-    },
-    {
       "id": "RW044-dec",
-      "date": "2026-12-04T19:22",
+      "date": "2026-12-04T13:37",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW044-dec.mp4"
@@ -1363,31 +1317,8 @@
       "deja_sur_instagram_le": null
     },
     {
-      "id": "KC20-promo-dec",
-      "date": "2026-12-04T20:09",
-      "type": "photo",
-      "medias": [
-        "https://mathys-mc.github.io/ombrel-medias/images/KC20-promo-dec.jpg"
-      ],
-      "legende": "Poche arrière : interdit.\n\nLe portefeuille dans la poche arrière, c'est une bosse, un dos de travers et des cartes qui finissent par plier. Le Carbone fait 9,5 × 6,5 cm : il passe devant, et on l'oublie.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
-      "legende_facebook": "Poche arrière : interdit.\n\nLe portefeuille dans la poche arrière, c'est une bosse, un dos de travers et des cartes qui finissent par plier. Le Carbone fait 9,5 × 6,5 cm : il passe devant, et on l'oublie.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC20-promo-dec",
-      "ia": "non",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "trial": false,
-      "statut": "a_publier",
-      "produit": "carbone",
-      "theme": "assis",
-      "accroche": "Poche arrière : interdit.",
-      "vague": "promo-decembre",
-      "source": "KC20-promo",
-      "deja_sur_instagram_le": null
-    },
-    {
       "id": "RW004-dec",
-      "date": "2026-12-04T20:55",
+      "date": "2026-12-04T14:23",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW004-dec.mp4"
@@ -1408,8 +1339,31 @@
       "deja_sur_instagram_le": "2026-10-14T09:23"
     },
     {
+      "id": "KF03-dec",
+      "date": "2026-12-04T15:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KF03-promo-dec.jpg"
+      ],
+      "legende": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillefemme #petitportefeuille #accessoiresfemme #maisonombrel",
+      "legende_facebook": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KF03-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "croco",
+      "theme": "fouille",
+      "accroche": "Fini de fouiller au fond du sac.",
+      "vague": "promo-decembre",
+      "source": "KF03",
+      "deja_sur_instagram_le": null
+    },
+    {
       "id": "RW006-dec",
-      "date": "2026-12-04T21:41",
+      "date": "2026-12-04T15:55",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RW006-dec.mp4"
@@ -1431,7 +1385,7 @@
     },
     {
       "id": "RV002-promo-dec",
-      "date": "2026-12-04T22:27",
+      "date": "2026-12-04T16:41",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV002-promo-dec.mp4"
@@ -1440,7 +1394,8 @@
       "legende_facebook": "Ton dos te remercie déjà.\n\nAssis au bureau, au volant, en terrasse : tu le sens. Avec le Carbone, plus rien ne dépasse de ta poche arrière.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV002-promo-dec",
       "ia": "non",
       "plateformes": [
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "trial": false,
       "statut": "a_publier",
@@ -1450,6 +1405,180 @@
       "vague": "promo-decembre",
       "source": "RV002-promo",
       "deja_sur_instagram_le": "2026-11-14T09:23"
+    },
+    {
+      "id": "RV005-promo-dec",
+      "date": "2026-12-04T17:27",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV005-promo-dec.mp4"
+      ],
+      "legende": "Regarde combien de temps il met à payer.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Regarde combien de temps il met à payer.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV005-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "caisse",
+      "accroche": "Regarde combien de temps il met à payer.",
+      "vague": "promo-decembre",
+      "source": "RV005-promo",
+      "deja_sur_instagram_le": "2026-11-14T09:46"
+    },
+    {
+      "id": "RV008-promo-dec",
+      "date": "2026-12-04T18:13",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV008-promo-dec.mp4"
+      ],
+      "legende": "Il dit qu'il n'a besoin de rien.\n\nIl dit qu'il n'a besoin de rien. Mais il sort son portefeuille plusieurs fois par jour. Le Carbone, c'est le cadeau qu'il utilisera vraiment.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#ideecadeauhomme #cadeauhomme #portefeuillehomme #maisonombrel",
+      "legende_facebook": "Il dit qu'il n'a besoin de rien.\n\nIl dit qu'il n'a besoin de rien. Mais il sort son portefeuille plusieurs fois par jour. Le Carbone, c'est le cadeau qu'il utilisera vraiment.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV008-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "cadeau",
+      "accroche": "Il dit qu'il n'a besoin de rien.",
+      "vague": "promo-decembre",
+      "source": "RV008-promo",
+      "deja_sur_instagram_le": "2026-11-14T11:41"
+    },
+    {
+      "id": "SPD-2026-12-04-2",
+      "date": "2026-12-04T18:59",
+      "type": "story",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RW006-dec.mp4"
+      ],
+      "legende": "",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "croco",
+      "theme": "monnaie",
+      "accroche": "Story : Tes pièces restent à part.",
+      "vague": "promo-decembre"
+    },
+    {
+      "id": "RV015-promo-dec",
+      "date": "2026-12-04T19:22",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV015-promo-dec.mp4"
+      ],
+      "legende": "Combien de temps tu vas encore le supporter ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Combien de temps tu vas encore le supporter ?\n\nTickets oubliés, cartes pliées, bosse dans la poche : un vieux portefeuille, ça finit par coûter cher en confort. Le Carbone garde l'essentiel, et rien d'autre.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV015-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "perte",
+      "accroche": "Combien de temps tu vas encore le supporter ?",
+      "vague": "promo-decembre",
+      "source": "RV015-promo",
+      "deja_sur_instagram_le": "2026-11-14T12:04"
+    },
+    {
+      "id": "KC11-promo-dec",
+      "date": "2026-12-04T20:09",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/KC11-promo-dec.jpg"
+      ],
+      "legende": "Le moment gênant à la caisse, c'est fini.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Le moment gênant à la caisse, c'est fini.\n\nPlus besoin de fouiller entre les tickets et les vieilles cartes. Une pression, et la bonne carte est devant toi.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=KC11-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "caisse",
+      "accroche": "Le moment gênant à la caisse, c'est fini.",
+      "vague": "promo-decembre",
+      "source": "KC11-promo",
+      "deja_sur_instagram_le": null
+    },
+    {
+      "id": "RW003-dec",
+      "date": "2026-12-04T20:55",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RW003-dec.mp4"
+      ],
+      "legende": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillefemme #petitportefeuille #accessoiresfemme #maisonombrel",
+      "legende_facebook": "Fini de fouiller au fond du sac.\n\nPlus de pièces au fond du sac, plus de clés introuvables : chaque chose a sa place dans le Croco.\n\nLe Croco · format mini · cartes, billets à plat, monnaie zippée, porte-clés intérieur · 6 coloris · 49,90 €\n-15 % sur le Croco avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-femme-croco-mini?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RW003-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "croco",
+      "theme": "fouille",
+      "accroche": "Fini de fouiller au fond du sac.",
+      "vague": "promo-decembre",
+      "source": "RW003",
+      "deja_sur_instagram_le": "2026-11-14T13:14"
+    },
+    {
+      "id": "RV021-promo-dec",
+      "date": "2026-12-04T21:41",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV021-promo-dec.mp4"
+      ],
+      "legende": "On doit te dire ce qu'il ne fait pas.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "On doit te dire ce qu'il ne fait pas.\n\nIl ne fait pas tout : pas de poche monnaie, pas de liasse de billets, pas 25 cartes. Ce qu'il fait, il le fait bien : 9 cartes en éventail d'une pression, quelques billets pliés.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV021-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "objection",
+      "accroche": "On doit te dire ce qu'il ne fait pas.",
+      "vague": "promo-decembre",
+      "source": "RV021-promo",
+      "deja_sur_instagram_le": "2026-11-14T13:37"
+    },
+    {
+      "id": "RV050-promo-dec",
+      "date": "2026-12-04T22:27",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/RV050-promo-dec.mp4"
+      ],
+      "legende": "Ce que tu paies vraiment pour un porte-cartes de marque.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Ce que tu paies vraiment pour un porte-cartes de marque.\n\nCartouche aluminium, cartes en éventail d'une pression, protection RFID intégrée : le principe des porte-cartes de marque, sans leur prix.\n\nLe Carbone · 9,5 × 6,5 cm · 1,7 cm à vide · 9 cartes confortablement · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 €\n-15 % sur le Carbone avec le code OMBREL15, jusqu'au 31 décembre 23h59.\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nC'est par ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=promo-decembre&utm_content=RV050-promo-dec",
+      "ia": "non",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "prix",
+      "accroche": "Ce que tu paies vraiment pour un porte-cartes de marque.",
+      "vague": "promo-decembre",
+      "source": "RV050-promo",
+      "deja_sur_instagram_le": "2026-11-14T15:09"
     }
   ]
 }
