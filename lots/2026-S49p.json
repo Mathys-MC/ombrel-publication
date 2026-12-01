@@ -55,11 +55,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Story : Arrête de t'asseoir sur ton portefeuille.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071316032583480"
+          },
+          "published": {
+            "id": "18098330396692003"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4042704935438342001"
+        }
+      },
+      "publie_le": "2026-12-01T19:00"
     },
     {
       "id": "RV007-promo-dec",
