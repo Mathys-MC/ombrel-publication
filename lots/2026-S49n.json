@@ -219,11 +219,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071300219583480"
+          },
+          "published": {
+            "id": "17905755750605561"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaXab1uJZd/"
+        }
+      },
+      "publie_le": "2026-12-01T17:04"
     },
     {
       "id": "P3C004",
