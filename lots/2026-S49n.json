@@ -118,11 +118,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Tu ne sais jamais quoi lui offrir ?",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071281142583480"
+          },
+          "published": {
+            "id": "18096986765690857"
+          },
+          "permalink": "https://www.instagram.com/reel/DgaKVVRCf-F/"
+        }
+      },
+      "publie_le": "2026-12-01T15:10"
     },
     {
       "id": "N01",
