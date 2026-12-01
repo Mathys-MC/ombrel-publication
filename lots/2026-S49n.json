@@ -252,11 +252,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour Noël avant le 3/12",
-      "vague": "relance-decembre"
+      "vague": "relance-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071307185583480"
+          },
+          "published": {
+            "id": "17923919847241919"
+          },
+          "permalink": "https://www.instagram.com/p/DgacqqTEbVr/"
+        },
+        "facebook": {
+          "id": "122127198117486810",
+          "post_id": "1346239391904480_122127198147486810"
+        }
+      },
+      "publie_le": "2026-12-01T17:50"
     },
     {
       "id": "W3C043",
