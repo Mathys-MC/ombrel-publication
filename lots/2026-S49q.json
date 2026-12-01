@@ -17,13 +17,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Il y a ceux qui fouillent. Et les autres.",
       "vague": "promo-decembre",
       "source": "RV055-promo",
-      "deja_sur_instagram_le": "2026-11-14T16:18"
+      "deja_sur_instagram_le": "2026-11-14T16:18",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071317190583480"
+          },
+          "published": {
+            "id": "18175641865474628"
+          },
+          "permalink": "https://www.instagram.com/reel/DgalqLUKQSG/"
+        }
+      },
+      "publie_le": "2026-12-01T19:09"
     },
     {
       "id": "RV064-promo-dec",
