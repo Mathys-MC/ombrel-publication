@@ -187,13 +187,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Portefeuille classique ou porte-cartes ?",
       "vague": "promo-decembre",
       "source": "RV195-promo",
-      "deja_sur_instagram_le": "2026-11-14T20:09"
+      "deja_sur_instagram_le": "2026-11-14T20:09",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071330687583480"
+          },
+          "published": {
+            "id": "18083933282546617"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgawpo3MMOd/"
+        }
+      },
+      "publie_le": "2026-12-01T20:45"
     },
     {
       "id": "RV032-promo-dec",
