@@ -397,7 +397,13 @@
       "accroche": "Moins. Mais mieux.",
       "vague": "promo-decembre",
       "source": "RV036-promo",
-      "deja_sur_instagram_le": "2026-11-15T12:04"
+      "deja_sur_instagram_le": "2026-11-15T12:04",
+      "resultats": {
+        "instagram": {
+          "erreur": "Conteneur Instagram 18071348645583480 : {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18071348645583480'}"
+        }
+      },
+      "tentatives_reseau": 1
     },
     {
       "id": "RV051-promo-dec",
