@@ -391,7 +391,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins. Mais mieux.",
@@ -400,10 +400,17 @@
       "deja_sur_instagram_le": "2026-11-15T12:04",
       "resultats": {
         "instagram": {
-          "erreur": "Conteneur Instagram 18071348666583480 : {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18071348666583480'}"
+          "container": {
+            "id": "18071348825583480"
+          },
+          "published": {
+            "id": "18140968093634827"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbEaLKSk4B/"
         }
       },
-      "tentatives_reseau": 2
+      "tentatives_reseau": 2,
+      "publie_le": "2026-12-01T23:37"
     },
     {
       "id": "RV051-promo-dec",
