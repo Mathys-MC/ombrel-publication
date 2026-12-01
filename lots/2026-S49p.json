@@ -155,13 +155,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Le soir, tu prends juste lui.",
       "vague": "promo-decembre",
       "source": "RW005",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071321717583480"
+          },
+          "published": {
+            "id": "17992821924087537"
+          },
+          "permalink": "https://www.instagram.com/reel/DgapTKlhwWl/"
+        }
+      },
+      "publie_le": "2026-12-01T19:40"
     },
     {
       "id": "RV016-promo-dec",
