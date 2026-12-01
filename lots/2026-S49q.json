@@ -255,13 +255,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Change de sac, pas de portefeuille.",
       "vague": "promo-decembre",
       "source": "RW010",
-      "deja_sur_instagram_le": "2026-11-14T22:27"
+      "deja_sur_instagram_le": "2026-11-14T22:27",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071335340583480"
+          },
+          "published": {
+            "id": "18099586085680786"
+          },
+          "permalink": "https://www.instagram.com/reel/Dga1OsLPY-H/"
+        }
+      },
+      "publie_le": "2026-12-01T21:25"
     },
     {
       "id": "RV038-promo-dec",
