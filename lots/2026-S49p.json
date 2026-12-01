@@ -18,14 +18,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre",
       "source": "RV001-promo",
       "deja_sur_instagram_le": null,
-      "reprise": "jeton Instagram expiré le 01/12 17:53, renouvelé à 18:45"
+      "reprise": "jeton Instagram expiré le 01/12 17:53, renouvelé à 18:45",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071315522583480"
+          },
+          "published": {
+            "id": "18658791676001905"
+          },
+          "permalink": "https://www.instagram.com/reel/DgakCkiRoSA/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"Aete1oYgqs1EzAT0XSJnGVcs4bOTuDe0OfUk77jRFljpYyh6N42_zD7kqpRrKWJ0u0ra7uuXrpGg1PQgkql1-W8ZjRBXRuU39dvjjw4-vWLsejz6HwBH99IMf45jqpmvS_HaBy27p2BDqOZ1yJcUGKzeOBmKYT-IqRD8XPCo_p-y-m-7msMLLHeCEvTYef1viwDcs"
+        }
+      },
+      "publie_le": "2026-12-01T18:55"
     },
     {
       "id": "SPD-2026-12-01-1",
