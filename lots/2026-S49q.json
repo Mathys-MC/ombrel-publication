@@ -494,13 +494,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Orange ou noir ? Dis-le en commentaire.",
       "vague": "promo-decembre",
       "source": "RV130-promo",
-      "deja_sur_instagram_le": "2026-11-15T15:09"
+      "deja_sur_instagram_le": "2026-11-15T15:09",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071359325583480"
+          },
+          "published": {
+            "id": "18102687263388848"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbQiHohCHA/"
+        }
+      },
+      "publie_le": "2026-12-02T01:23"
     },
     {
       "id": "RV071-promo-dec",
