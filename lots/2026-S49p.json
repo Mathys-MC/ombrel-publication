@@ -527,7 +527,7 @@
     },
     {
       "id": "RV003-promo-dec",
-      "date": "2026-12-02T10:55",
+      "date": "2026-12-02T20:56",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV003-promo-dec.mp4"
@@ -539,23 +539,18 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "erreur",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre",
       "source": "RV003-promo",
       "deja_sur_instagram_le": null,
-      "resultats": {
-        "instagram": {
-          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"Asb2irekgSl_Qf0MkFzx68T\"}"
-        }
-      },
-      "publie_le": "2026-12-02T10:55"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
     },
     {
       "id": "SPD-2026-12-02-1",
-      "date": "2026-12-02T11:18",
+      "date": "2026-12-02T21:08",
       "type": "story",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV086-promo-dec.mp4"
@@ -566,21 +561,16 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "erreur",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Story : Ton portefeuille parle avant toi.",
       "vague": "promo-decembre",
-      "resultats": {
-        "instagram": {
-          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"AXCFUHTKXDm5T2dxkWuEFhe\"}"
-        }
-      },
-      "publie_le": "2026-12-02T11:19"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
     },
     {
       "id": "RV089-promo-dec",
-      "date": "2026-12-02T12:04",
+      "date": "2026-12-02T21:20",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV089-promo-dec.mp4"
@@ -592,23 +582,18 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "erreur",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
       "vague": "promo-decembre",
       "source": "RV089-promo",
       "deja_sur_instagram_le": null,
-      "resultats": {
-        "instagram": {
-          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"A9MJ6POg_wgReHfOeQw6vK7\"}"
-        }
-      },
-      "publie_le": "2026-12-02T12:05"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
     },
     {
       "id": "RV206-promo-dec",
-      "date": "2026-12-02T12:51",
+      "date": "2026-12-02T21:32",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV206-promo-dec.mp4"
@@ -620,19 +605,14 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "erreur",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ouvre ton portefeuille. Maintenant.",
       "vague": "promo-decembre",
       "source": "RV206-promo",
       "deja_sur_instagram_le": null,
-      "resultats": {
-        "instagram": {
-          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"AnsQaHCo6Vis51zRmhjq2PX\"}"
-        }
-      },
-      "publie_le": "2026-12-02T12:51"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
     },
     {
       "id": "RW016-dec",
