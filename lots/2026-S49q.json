@@ -800,13 +800,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Clés, téléphone, Carbone. Rien d'autre.",
       "vague": "promo-decembre",
       "source": "RV076-promo",
-      "deja_sur_instagram_le": "2026-11-16T09:46"
+      "deja_sur_instagram_le": "2026-11-16T09:46",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071391251583480"
+          },
+          "published": {
+            "id": "18115264628611757"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgbs10xqR4m/"
+        }
+      },
+      "publie_le": "2026-12-02T05:31"
     },
     {
       "id": "RV094-promo-dec",
