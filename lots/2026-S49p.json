@@ -697,13 +697,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Le principe des porte-cartes à 90 €. À 49,90 €.",
       "vague": "promo-decembre",
       "source": "KC04-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071520587583480"
+          },
+          "published": {
+            "id": "17971879539206144"
+          },
+          "permalink": "https://www.instagram.com/p/DgdHqz5CcyH/"
+        },
+        "facebook": {
+          "id": "122127402369486810",
+          "post_id": "1346239391904480_122127402393486810"
+        }
+      },
+      "publie_le": "2026-12-02T18:44"
     },
     {
       "id": "RV152-promo-dec",
