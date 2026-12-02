@@ -566,11 +566,17 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Story : Ton portefeuille parle avant toi.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"AXCFUHTKXDm5T2dxkWuEFhe\"}"
+        }
+      },
+      "publie_le": "2026-12-02T11:19"
     },
     {
       "id": "RV089-promo-dec",
