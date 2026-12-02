@@ -539,7 +539,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
@@ -561,12 +561,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Story : Ton portefeuille parle avant toi.",
       "vague": "promo-decembre",
-      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071554442583480"
+          },
+          "published": {
+            "id": "18122400236084179"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4043552369783705975"
+        }
+      },
+      "publie_le": "2026-12-02T23:04"
     },
     {
       "id": "RV089-promo-dec",
@@ -582,14 +594,26 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
       "vague": "promo-decembre",
       "source": "RV089-promo",
       "deja_sur_instagram_le": null,
-      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071554640583480"
+          },
+          "published": {
+            "id": "18393182773227081"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdlbZ_vQvc/"
+        }
+      },
+      "publie_le": "2026-12-02T23:04"
     },
     {
       "id": "RV206-promo-dec",
@@ -605,14 +629,26 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ouvre ton portefeuille. Maintenant.",
       "vague": "promo-decembre",
       "source": "RV206-promo",
       "deja_sur_instagram_le": null,
-      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file"
+      "reprise": "quota Instagram 50/24 h atteint le 02/12 à 10h55, remis en file",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071554649583480"
+          },
+          "published": {
+            "id": "18124083385988845"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdlftuBVHn/"
+        }
+      },
+      "publie_le": "2026-12-02T23:05"
     },
     {
       "id": "RW016-dec",
@@ -946,7 +982,7 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Combien de fois as-tu fouillé pour ta carte cette semaine ?",
@@ -968,7 +1004,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Le geste que font tous les hommes… et qu'ils regrettent.",
@@ -990,7 +1026,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "croco",
       "theme": "fouille",
       "accroche": "Fini de fouiller au fond du sac.",
@@ -1012,7 +1048,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
