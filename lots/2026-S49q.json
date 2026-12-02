@@ -766,13 +766,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Pas de poche monnaie. Voilà pourquoi.",
       "vague": "promo-decembre",
       "source": "RV048-promo",
-      "deja_sur_instagram_le": "2026-11-16T09:23"
+      "deja_sur_instagram_le": "2026-11-16T09:23",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071387726583480"
+          },
+          "published": {
+            "id": "18578226283077548"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbpYTVCbsF/"
+        }
+      },
+      "publie_le": "2026-12-02T05:00"
     },
     {
       "id": "RV076-promo-dec",
