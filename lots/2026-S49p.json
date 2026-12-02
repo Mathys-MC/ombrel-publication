@@ -879,11 +879,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Story : Payer en 3 secondes, c'est possible.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071529992583480"
+          },
+          "published": {
+            "id": "17994550757867322"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4043452061485227680"
+        }
+      },
+      "publie_le": "2026-12-02T19:45"
     },
     {
       "id": "RV169-promo-dec",
