@@ -812,13 +812,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Le portefeuille qui passe d'un sac à l'autre.",
       "vague": "promo-decembre",
       "source": "RW025",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071525459583480"
+          },
+          "published": {
+            "id": "17877867549639202"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdL0zYRDah/"
+        }
+      },
+      "publie_le": "2026-12-02T19:21"
     },
     {
       "id": "RV141-promo-dec",
