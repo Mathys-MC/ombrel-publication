@@ -732,13 +732,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ce que ton vieux portefeuille dit de toi.",
       "vague": "promo-decembre",
       "source": "RV042-promo",
-      "deja_sur_instagram_le": "2026-11-15T22:04"
+      "deja_sur_instagram_le": "2026-11-15T22:04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071384933583480"
+          },
+          "published": {
+            "id": "18155971216476691"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgbl-pRBltY/"
+        }
+      },
+      "publie_le": "2026-12-02T04:31"
     },
     {
       "id": "RV048-promo-dec",
