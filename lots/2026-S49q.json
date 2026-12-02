@@ -630,13 +630,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Lequel tu as dans ta poche en ce moment ?",
       "vague": "promo-decembre",
       "source": "RV222-promo",
-      "deja_sur_instagram_le": "2026-11-15T18:13"
+      "deja_sur_instagram_le": "2026-11-15T18:13",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071372441583480"
+          },
+          "published": {
+            "id": "18115422656286475"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbbuDyyMG3/"
+        }
+      },
+      "publie_le": "2026-12-02T03:01"
     },
     {
       "id": "RV027-promo-dec",
