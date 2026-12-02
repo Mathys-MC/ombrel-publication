@@ -539,13 +539,19 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre",
       "source": "RV003-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "erreur": "{\"message\": \"User is performing too many actions\", \"type\": \"OAuthException\", \"is_transient\": false, \"code\": 9, \"error_subcode\": 2207042, \"error_user_title\": \"Media Publish Limit Exceeded\", \"error_user_msg\": \"You reached maximum number of posts that is allowed to be published by Content Publishing API.\", \"fbtrace_id\": \"Asb2irekgSl_Qf0MkFzx68T\"}"
+        }
+      },
+      "publie_le": "2026-12-02T10:55"
     },
     {
       "id": "SPD-2026-12-02-1",
