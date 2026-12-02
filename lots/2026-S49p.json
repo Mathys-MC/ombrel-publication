@@ -770,13 +770,33 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Le mécanisme, vu de près.",
       "vague": "promo-decembre",
       "source": "RV105-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071523524583480"
+          },
+          "published": {
+            "id": "18084024140724070"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdKfWPBlJj/"
+        },
+        "facebook": {
+          "video_id": "2032443554112442",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122127406827486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-02T19:09"
     },
     {
       "id": "RW025-dec",
