@@ -936,13 +936,14 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Tu caches ton code au distributeur. Et ta carte ?",
       "vague": "promo-decembre",
       "source": "RV072-promo",
-      "deja_sur_instagram_le": "2026-11-16T14:00"
+      "deja_sur_instagram_le": "2026-11-16T14:00",
+      "annule_pourquoi": "retour à la cadence d'avant (demande du fondateur, 02/12 matin)"
     },
     {
       "id": "RV075-promo-dec",
@@ -958,13 +959,14 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre",
       "source": "RV075-promo",
-      "deja_sur_instagram_le": "2026-11-16T15:09"
+      "deja_sur_instagram_le": "2026-11-16T15:09",
+      "annule_pourquoi": "retour à la cadence d'avant (demande du fondateur, 02/12 matin)"
     },
     {
       "id": "RV058-promo-dec",
@@ -980,13 +982,14 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre",
       "source": "RV058-promo",
-      "deja_sur_instagram_le": "2026-11-16T16:18"
+      "deja_sur_instagram_le": "2026-11-16T16:18",
+      "annule_pourquoi": "retour à la cadence d'avant (demande du fondateur, 02/12 matin)"
     }
   ]
 }
