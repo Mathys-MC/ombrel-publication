@@ -429,13 +429,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "erreur",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Ton portefeuille parle avant toi.",
       "vague": "promo-decembre",
       "source": "RV086-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071416721583480"
+          },
+          "published": {
+            "id": "17875891497644922"
+          },
+          "permalink": "https://www.instagram.com/reel/DgcE3gfT5Qd/"
+        },
+        "facebook": {
+          "erreur": "{\"message\": \"Nous limitons le nombre de fois que vous pouvez publier, commenter ou faire autre chose dans un laps de temps donné afin de protéger la communauté contre le spam. Vous pouvez réessayer plus tard.  En savoir plus\", \"type\": \"OAuthException\", \"code\": 368, \"error_data\": {\"sentry_block_data\": \"AevGIt8ygJbMkUGyvxOfGEqIQ64KBdLhVcWURuqJmXqpWPlv4WAvXHo0h2TeGGTei_QbIAAdXMk-BQwUfdPQ1DeoF9bOMQJzHHhI0tTpDPsBjCYXrFG3qsoFrG0PbYu3VUh08WYmx9Ci5uTxNnf1nLRB9GrM8u8p6Zt4hUfFAQ5B7Lu0ZWDpdovZ_iBkK2_cD65zn"
+        }
+      },
+      "publie_le": "2026-12-02T09:01"
     },
     {
       "id": "RW013-dec",
