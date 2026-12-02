@@ -466,13 +466,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Ce qu'il y a dans mon mini portefeuille.",
       "vague": "promo-decembre",
       "source": "RW013",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071420048583480"
+          },
+          "published": {
+            "id": "18038355875670511"
+          },
+          "permalink": "https://www.instagram.com/reel/DgcHiJChlEE/"
+        }
+      },
+      "publie_le": "2026-12-02T09:24"
     },
     {
       "id": "KC03-promo-dec",
