@@ -834,13 +834,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Le même principe, pas le même prix.",
       "vague": "promo-decembre",
       "source": "RV094-promo",
-      "deja_sur_instagram_le": "2026-11-16T11:41"
+      "deja_sur_instagram_le": "2026-11-16T11:41",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071394470583480"
+          },
+          "published": {
+            "id": "18018519707960541"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbwPvJJeU8/"
+        }
+      },
+      "publie_le": "2026-12-02T06:00"
     },
     {
       "id": "RV057-promo-dec",
