@@ -596,13 +596,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Il tient dans ta pochette de soirée.",
       "vague": "promo-decembre",
       "source": "RW014",
-      "deja_sur_instagram_le": "2026-11-15T17:50"
+      "deja_sur_instagram_le": "2026-11-15T17:50",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071367443583480"
+          },
+          "published": {
+            "id": "18082592237725585"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbYMUevYm-/"
+        }
+      },
+      "publie_le": "2026-12-02T02:30"
     },
     {
       "id": "RV222-promo-dec",
