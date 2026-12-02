@@ -911,13 +911,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Les hommes organisés ont tous ce détail.",
       "vague": "promo-decembre",
       "source": "RV169-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071530886583480"
+          },
+          "published": {
+            "id": "18118228474862436"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdP426tMaU/"
+        }
+      },
+      "publie_le": "2026-12-02T19:56"
     },
     {
       "id": "KC05-promo-dec",
