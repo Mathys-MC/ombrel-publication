@@ -528,13 +528,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ta carte sans contact, elle est protégée ?",
       "vague": "promo-decembre",
       "source": "RV071-promo",
-      "deja_sur_instagram_le": "2026-11-15T16:18"
+      "deja_sur_instagram_le": "2026-11-15T16:18",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071360126583480"
+          },
+          "published": {
+            "id": "17914269987572178"
+          },
+          "permalink": "https://www.instagram.com/reel/DgbRX_xMkgt/"
+        }
+      },
+      "publie_le": "2026-12-02T01:31"
     },
     {
       "id": "RV074-promo-dec",
