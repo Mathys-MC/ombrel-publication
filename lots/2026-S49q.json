@@ -698,13 +698,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "L'idée cadeau qu'il utilisera vraiment.",
       "vague": "promo-decembre",
       "source": "RV039-promo",
-      "deja_sur_instagram_le": "2026-11-15T21:41"
+      "deja_sur_instagram_le": "2026-11-15T21:41",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071381237583480"
+          },
+          "published": {
+            "id": "18128306356928671"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgbig4VBRIZ/"
+        }
+      },
+      "publie_le": "2026-12-02T04:00"
     },
     {
       "id": "RV042-promo-dec",
