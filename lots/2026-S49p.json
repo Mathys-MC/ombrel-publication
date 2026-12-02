@@ -662,13 +662,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Le portefeuille que tu oublies avoir.",
       "vague": "promo-decembre",
       "source": "RV018-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071518511583480"
+          },
+          "published": {
+            "id": "18384214588208177"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdGdsUxXL5/"
+        }
+      },
+      "publie_le": "2026-12-02T18:34"
     },
     {
       "id": "KC04-promo-dec",
