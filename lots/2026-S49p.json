@@ -501,13 +501,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Il ne le remplacera jamais lui-même.",
       "vague": "promo-decembre",
       "source": "KC03-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071426441583480"
+          },
+          "published": {
+            "id": "17961281829315314"
+          },
+          "permalink": "https://www.instagram.com/p/DgcMxkzoG2q/"
+        },
+        "facebook": {
+          "id": "122127322509486810",
+          "post_id": "1346239391904480_122127322533486810"
+        }
+      },
+      "publie_le": "2026-12-02T10:09"
     },
     {
       "id": "RV003-promo-dec",
