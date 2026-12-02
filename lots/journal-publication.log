@@ -1030,3 +1030,4 @@
 2026-12-02T12:51:42 2026-S49p.json RV206-promo-dec {'instagram': 'erreur : {"message": "User is performing too many actions", "type": "OAuthException", "is_transient": false, "code": 9, "error_subcode": 2207042, "error_user_title": "Media Publish Limit Exceeded", "error_user'}
 2026-12-02T12:51:42 PAUSE AUTOMATIQUE : 4 erreurs d'affilée, plus rien n'est publié
 2026-12-02T18:16:12 PAUSE AUTOMATIQUE : 4 erreurs d'affilée, plus rien n'est publié
+2026-12-02T18:20:53 2026-S49p.json RW016-dec {'instagram': 'https://www.instagram.com/reel/DgdE7PECLH2/'}

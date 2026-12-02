@@ -628,13 +628,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "monnaie",
       "accroche": "Les pièces entre les cartes, c'est terminé.",
       "vague": "promo-decembre",
       "source": "RW016",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071517164583480"
+          },
+          "published": {
+            "id": "18083035289775123"
+          },
+          "permalink": "https://www.instagram.com/reel/DgdE7PECLH2/"
+        }
+      },
+      "publie_le": "2026-12-02T18:20"
     },
     {
       "id": "RV018-promo-dec",
