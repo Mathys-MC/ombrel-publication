@@ -1664,13 +1664,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Il dit qu'il n'a besoin de rien.",
       "vague": "promo-decembre",
       "source": "RV234-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071736590583480"
+          },
+          "published": {
+            "id": "18292381279292730"
+          },
+          "permalink": "https://www.instagram.com/reel/DggAv2DhzLl/"
+        }
+      },
+      "publie_le": "2026-12-03T21:42"
     },
     {
       "id": "RW027-dec",
