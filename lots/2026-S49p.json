@@ -1071,7 +1071,7 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Les hommes qui voyagent léger font ça.",
@@ -1093,7 +1093,7 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
@@ -1116,7 +1116,7 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "en_retard",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton petit sac n'a jamais été aussi rangé.",
@@ -1138,13 +1138,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "couleurs",
       "accroche": "6 coloris. Lequel te ressemble ?",
       "vague": "promo-decembre",
       "source": "RW049",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071650907583480"
+          },
+          "published": {
+            "id": "18132419038894605"
+          },
+          "permalink": "https://www.instagram.com/reel/DgfByILy2-H/"
+        }
+      },
+      "publie_le": "2026-12-03T12:31"
     },
     {
       "id": "SPD-2026-12-03-1",
@@ -1159,11 +1171,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Story : Les hommes qui voyagent léger font ça.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071651042583480"
+          },
+          "published": {
+            "id": "18117148172188069"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4043959419246126542"
+        }
+      },
+      "publie_le": "2026-12-03T12:33"
     },
     {
       "id": "RV155-promo-dec",
@@ -1179,13 +1203,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Satisfaisant, non ?",
       "vague": "promo-decembre",
       "source": "RV155-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071651264583480"
+          },
+          "published": {
+            "id": "17947536063394955"
+          },
+          "permalink": "https://www.instagram.com/reel/DgfB-tZRwuy/"
+        }
+      },
+      "publie_le": "2026-12-03T12:33"
     },
     {
       "id": "RV166-promo-dec",
