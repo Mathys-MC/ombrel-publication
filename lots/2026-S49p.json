@@ -1630,13 +1630,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Satisfaisant, non ?",
       "vague": "promo-decembre",
       "source": "RV212-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071731214583480"
+          },
+          "published": {
+            "id": "18027921293714311"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgf7gdxpyFX/"
+        }
+      },
+      "publie_le": "2026-12-03T20:56"
     },
     {
       "id": "RV234-promo-dec",
