@@ -1492,13 +1492,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Elle le sortira tous les jours.",
       "vague": "promo-decembre",
       "source": "RW039",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071709692583480"
+          },
+          "published": {
+            "id": "17938257657143783"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgfo88HAPBQ/"
+        }
+      },
+      "publie_le": "2026-12-03T18:14"
     },
     {
       "id": "SPD-2026-12-03-2",
