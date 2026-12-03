@@ -1592,13 +1592,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Et les billets ? Quelques-uns, pliés.",
       "vague": "promo-decembre",
       "source": "KC07-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071726039583480"
+          },
+          "published": {
+            "id": "18150023329602993"
+          },
+          "permalink": "https://www.instagram.com/p/Dgf2Lapm-fZ/"
+        },
+        "facebook": {
+          "id": "122127606303486810",
+          "post_id": "1346239391904480_122127606327486810"
+        }
+      },
+      "publie_le": "2026-12-03T20:09"
     },
     {
       "id": "RV212-promo-dec",
