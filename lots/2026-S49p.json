@@ -1071,14 +1071,14 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Les hommes qui voyagent léger font ça.",
       "vague": "promo-decembre",
       "source": "RV035-promo",
       "deja_sur_instagram_le": null,
-      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
+      "annule_pourquoi": "pas de rattrapage : le fondateur veut reprendre le rythme normal (03/12)"
     },
     {
       "id": "RV236-promo-dec",
@@ -1094,14 +1094,14 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
       "vague": "promo-decembre",
       "source": "RV236-promo",
       "deja_sur_instagram_le": null,
-      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
+      "annule_pourquoi": "pas de rattrapage : le fondateur veut reprendre le rythme normal (03/12)"
     },
     {
       "id": "KF02-dec",
@@ -1118,14 +1118,14 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton petit sac n'a jamais été aussi rangé.",
       "vague": "promo-decembre",
       "source": "KF02",
       "deja_sur_instagram_le": null,
-      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
+      "annule_pourquoi": "pas de rattrapage : le fondateur veut reprendre le rythme normal (03/12)"
     },
     {
       "id": "RW049-dec",
