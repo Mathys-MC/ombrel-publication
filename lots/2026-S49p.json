@@ -1416,13 +1416,33 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre",
       "source": "RV174-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071693651583480"
+          },
+          "published": {
+            "id": "18111415319192223"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgfeb_Yi8qW/"
+        },
+        "facebook": {
+          "video_id": "2335492043961960",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122127572079486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-03T16:42"
     },
     {
       "id": "RV233-promo-dec",
