@@ -1343,13 +1343,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Clés. Téléphone. Carbone. C'est tout.",
       "vague": "promo-decembre",
       "source": "KC06-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071676725583480"
+          },
+          "published": {
+            "id": "18252244906313289"
+          },
+          "permalink": "https://www.instagram.com/p/DgfT2zmltJW/"
+        },
+        "facebook": {
+          "id": "122127558963486810",
+          "post_id": "1346239391904480_122127558987486810"
+        }
+      },
+      "publie_le": "2026-12-03T15:09"
     },
     {
       "id": "RV124-promo-dec",
