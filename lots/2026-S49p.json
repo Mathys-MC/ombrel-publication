@@ -1525,11 +1525,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Story : Clés, téléphone, Carbone. Rien d'autre.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071715596583480"
+          },
+          "published": {
+            "id": "18363405559216058"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4044154321460639327"
+        }
+      },
+      "publie_le": "2026-12-03T19:00"
     },
     {
       "id": "RV154-promo-dec",
