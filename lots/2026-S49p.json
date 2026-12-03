@@ -1557,13 +1557,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Les hommes qui voyagent léger font ça.",
       "vague": "promo-decembre",
       "source": "RV154-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071718173583480"
+          },
+          "published": {
+            "id": "18031051580700662"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgfw0yLBJAM/"
+        }
+      },
+      "publie_le": "2026-12-03T19:22"
     },
     {
       "id": "KC07-promo-dec",
