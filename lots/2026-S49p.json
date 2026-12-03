@@ -1058,7 +1058,7 @@
     },
     {
       "id": "RV035-promo-dec",
-      "date": "2026-12-03T09:00",
+      "date": "2026-12-03T13:14",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV035-promo-dec.mp4"
@@ -1071,17 +1071,18 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "en_retard",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Les hommes qui voyagent léger font ça.",
       "vague": "promo-decembre",
       "source": "RV035-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
     },
     {
       "id": "RV236-promo-dec",
-      "date": "2026-12-03T09:23",
+      "date": "2026-12-03T14:46",
       "type": "reel",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/reels/RV236-promo-dec.mp4"
@@ -1093,17 +1094,18 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "en_retard",
+      "statut": "a_publier",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
       "vague": "promo-decembre",
       "source": "RV236-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
     },
     {
       "id": "KF02-dec",
-      "date": "2026-12-03T10:09",
+      "date": "2026-12-03T16:18",
       "type": "photo",
       "medias": [
         "https://mathys-mc.github.io/ombrel-medias/images/KF02-promo-dec.jpg"
@@ -1116,13 +1118,14 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "en_retard",
+      "statut": "a_publier",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton petit sac n'a jamais été aussi rangé.",
       "vague": "promo-decembre",
       "source": "KF02",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "reprise": "manqué le matin du 03/12 (GitHub n'a pas lancé le robot entre 4h48 et 12h31)"
     },
     {
       "id": "RW049-dec",
