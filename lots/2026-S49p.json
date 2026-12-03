@@ -1308,13 +1308,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Téléphone, rouge à lèvres, Croco. C'est tout.",
       "vague": "promo-decembre",
       "source": "RW022",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071670212583480"
+          },
+          "published": {
+            "id": "18219658351362509"
+          },
+          "permalink": "https://www.instagram.com/reel/DgfOnBYIG7t/"
+        }
+      },
+      "publie_le": "2026-12-03T14:23"
     },
     {
       "id": "KC06-promo-dec",
