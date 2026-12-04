@@ -2123,13 +2123,33 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Ton dos te remercie déjà.",
       "vague": "promo-decembre",
       "source": "RV002-promo",
-      "deja_sur_instagram_le": "2026-11-14T09:23"
+      "deja_sur_instagram_le": "2026-11-14T09:23",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071887772583480"
+          },
+          "published": {
+            "id": "18114835301231270"
+          },
+          "permalink": "https://www.instagram.com/reel/DgiDPOGtQD-/"
+        },
+        "facebook": {
+          "video_id": "1131690496364182",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122127779445486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-04T16:42"
     },
     {
       "id": "RV005-promo-dec",
