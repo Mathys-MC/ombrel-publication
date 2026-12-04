@@ -2015,13 +2015,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Le cadeau pour ta mère qui a « tout ».",
       "vague": "promo-decembre",
       "source": "RW004",
-      "deja_sur_instagram_le": "2026-10-14T09:23"
+      "deja_sur_instagram_le": "2026-10-14T09:23",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071860667583480"
+          },
+          "published": {
+            "id": "17887383411527103"
+          },
+          "permalink": "https://www.instagram.com/reel/DghzbF7pczb/"
+        }
+      },
+      "publie_le": "2026-12-04T14:24"
     },
     {
       "id": "KF03-dec",
