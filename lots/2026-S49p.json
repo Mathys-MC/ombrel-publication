@@ -2088,13 +2088,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "monnaie",
       "accroche": "Tes pièces restent à part.",
       "vague": "promo-decembre",
       "source": "RW006",
-      "deja_sur_instagram_le": "2026-10-14T17:04"
+      "deja_sur_instagram_le": "2026-10-14T17:04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071879870583480"
+          },
+          "published": {
+            "id": "18078367520590358"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgh9_eWu8CQ/"
+        }
+      },
+      "publie_le": "2026-12-04T15:56"
     },
     {
       "id": "RV002-promo-dec",
