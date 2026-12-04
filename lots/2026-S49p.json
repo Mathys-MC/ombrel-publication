@@ -1913,13 +1913,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "fouille",
       "accroche": "Tu cherches encore tes clés ?",
       "vague": "promo-decembre",
       "source": "RW048",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071835608583480"
+          },
+          "published": {
+            "id": "18099513302144574"
+          },
+          "permalink": "https://www.instagram.com/reel/Dghjgh5tNkM/"
+        }
+      },
+      "publie_le": "2026-12-04T12:05"
     },
     {
       "id": "RW040-dec",
