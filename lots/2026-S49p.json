@@ -1810,13 +1810,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Les hommes organisés n'ont pas de bosse.",
       "vague": "promo-decembre",
       "source": "KC10-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071815220583480"
+          },
+          "published": {
+            "id": "18117358592601000"
+          },
+          "permalink": "https://www.instagram.com/p/DghWV_plrlZ/"
+        },
+        "facebook": {
+          "id": "122127717315486810",
+          "post_id": "1346239391904480_122127717339486810"
+        }
+      },
+      "publie_le": "2026-12-04T10:09"
     },
     {
       "id": "RV237-promo-dec",
