@@ -1733,13 +1733,33 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Le portefeuille que tu oublies avoir.",
       "vague": "promo-decembre",
       "source": "RV186-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071808491583480"
+          },
+          "published": {
+            "id": "17963866287256906"
+          },
+          "permalink": "https://www.instagram.com/reel/DghOdNbhaSN/"
+        },
+        "facebook": {
+          "video_id": "2179208259631058",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122127706383486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-04T09:01"
     },
     {
       "id": "RV217-promo-dec",
