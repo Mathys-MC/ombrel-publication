@@ -2299,13 +2299,29 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment gênant à la caisse, c'est fini.",
       "vague": "promo-decembre",
       "source": "KC11-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071918699583480"
+          },
+          "published": {
+            "id": "17984033085150965"
+          },
+          "permalink": "https://www.instagram.com/p/DgibDGKlot_/"
+        },
+        "facebook": {
+          "id": "122127833757486810",
+          "post_id": "1346239391904480_122127833781486810"
+        }
+      },
+      "publie_le": "2026-12-04T20:10"
     },
     {
       "id": "RW003-dec",
