@@ -2405,13 +2405,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Ce que tu paies vraiment pour un porte-cartes de marque.",
       "vague": "promo-decembre",
       "source": "RV050-promo",
-      "deja_sur_instagram_le": "2026-11-14T15:09"
+      "deja_sur_instagram_le": "2026-11-14T15:09",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071934896583480"
+          },
+          "published": {
+            "id": "18100295039668671"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgiq2aXu4ao/"
+        }
+      },
+      "publie_le": "2026-12-04T22:28"
     }
   ]
 }
