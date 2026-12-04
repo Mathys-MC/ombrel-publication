@@ -1775,13 +1775,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Tout ce qu'il te faut tient en 9,5 cm.",
       "vague": "promo-decembre",
       "source": "RV217-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071811665583480"
+          },
+          "published": {
+            "id": "18114152489214530"
+          },
+          "permalink": "https://www.instagram.com/reel/DghRHS5syyo/"
+        }
+      },
+      "publie_le": "2026-12-04T09:24"
     },
     {
       "id": "KC10-promo-dec",
