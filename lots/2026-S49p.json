@@ -2371,13 +2371,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "On doit te dire ce qu'il ne fait pas.",
       "vague": "promo-decembre",
       "source": "RV021-promo",
-      "deja_sur_instagram_le": "2026-11-14T13:37"
+      "deja_sur_instagram_le": "2026-11-14T13:37",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071928845583480"
+          },
+          "published": {
+            "id": "18144868996621040"
+          },
+          "permalink": "https://www.instagram.com/reel/DgilgCDBBk6/"
+        }
+      },
+      "publie_le": "2026-12-04T21:41"
     },
     {
       "id": "RV050-promo-dec",
