@@ -1981,13 +1981,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Idée cadeau pour ta sœur : trouvée.",
       "vague": "promo-decembre",
       "source": "RW044",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071851904583480"
+          },
+          "published": {
+            "id": "18086065298367177"
+          },
+          "permalink": "https://www.instagram.com/reel/DghuMFuNiUW/"
+        }
+      },
+      "publie_le": "2026-12-04T13:38"
     },
     {
       "id": "RW004-dec",
