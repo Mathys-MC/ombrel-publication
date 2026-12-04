@@ -1848,13 +1848,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins dans les poches, plus dans la tête.",
       "vague": "promo-decembre",
       "source": "RV237-promo",
-      "deja_sur_instagram_le": null
+      "deja_sur_instagram_le": null,
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071822978583480"
+          },
+          "published": {
+            "id": "18105008384381853"
+          },
+          "permalink": "https://www.instagram.com/reel/Dghbq9PB46u/"
+        }
+      },
+      "publie_le": "2026-12-04T10:56"
     },
     {
       "id": "SPD-2026-12-04-1",
