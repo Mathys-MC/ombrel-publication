@@ -2232,11 +2232,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "monnaie",
       "accroche": "Story : Tes pièces restent à part.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071909843583480"
+          },
+          "published": {
+            "id": "18112744301281589"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4044878980877497621"
+        }
+      },
+      "publie_le": "2026-12-04T18:59"
     },
     {
       "id": "RV015-promo-dec",
