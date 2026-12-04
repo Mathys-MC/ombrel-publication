@@ -1881,11 +1881,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Story : Le portefeuille que tu oublies avoir.",
-      "vague": "promo-decembre"
+      "vague": "promo-decembre",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071828960583480"
+          },
+          "published": {
+            "id": "18290653603290953"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4044647003235911635"
+        }
+      },
+      "publie_le": "2026-12-04T11:19"
     },
     {
       "id": "RW048-dec",
