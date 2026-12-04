@@ -2337,13 +2337,25 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "fouille",
       "accroche": "Fini de fouiller au fond du sac.",
       "vague": "promo-decembre",
       "source": "RW003",
-      "deja_sur_instagram_le": "2026-11-14T13:14"
+      "deja_sur_instagram_le": "2026-11-14T13:14",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18071923487583480"
+          },
+          "published": {
+            "id": "18242723746323588"
+          },
+          "permalink": "https://www.instagram.com/reel/DgigQTmODUi/"
+        }
+      },
+      "publie_le": "2026-12-04T20:55"
     },
     {
       "id": "RV021-promo-dec",
