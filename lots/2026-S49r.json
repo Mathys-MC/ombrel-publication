@@ -93,12 +93,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Poche Avant. plus de bosse.",
       "vague": "promo-decembre-mois",
-      "source": "P3C002"
+      "source": "P3C002",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072119120583480"
+          },
+          "published": {
+            "id": "18081940328483302"
+          },
+          "permalink": "https://www.instagram.com/p/DglFGlJFLnn/"
+        },
+        "facebook": {
+          "id": "122128072887486810",
+          "post_id": "1346239391904480_122128072911486810"
+        }
+      },
+      "publie_le": "2026-12-05T20:56"
     },
     {
       "id": "W3C014-dec@1205",
