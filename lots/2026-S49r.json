@@ -163,12 +163,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Le geste que font tous les hommes… et qu'ils regrettent.",
       "vague": "promo-decembre-mois",
-      "source": "RV026-promo"
+      "source": "RV026-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072133760583480"
+          },
+          "published": {
+            "id": "18137290966773811"
+          },
+          "permalink": "https://www.instagram.com/reel/DglPkRrhlES/"
+        }
+      },
+      "publie_le": "2026-12-05T22:27"
     },
     {
       "id": "W3C026-dec@1206",
