@@ -130,12 +130,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Il faut qu'on te dise un truc sur ce portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C014"
+      "source": "W3C014",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072126407583480"
+          },
+          "published": {
+            "id": "17942485752403242"
+          },
+          "permalink": "https://www.instagram.com/reel/DglKT4hpM64/"
+        }
+      },
+      "publie_le": "2026-12-05T21:41"
     },
     {
       "id": "RV026-promo-dec@1205",
