@@ -17,12 +17,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Le petit portefeuille qui range tout.",
       "vague": "promo-decembre-mois",
-      "source": "W3F002"
+      "source": "W3F002",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV058-promo-dec@1207",
@@ -39,12 +40,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "RV058-promo"
+      "source": "RV058-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C007-dec@1207",
@@ -61,12 +63,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Sobre. fin. rangé.",
       "vague": "promo-decembre-mois",
-      "source": "P3C007"
+      "source": "P3C007",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C065-dec@1207",
@@ -82,12 +85,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ne l'achète surtout pas si tu te reconnais.",
       "vague": "promo-decembre-mois",
-      "source": "W3C065"
+      "source": "W3C065",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-07-1",
@@ -102,11 +106,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Story : Le petit portefeuille qui range tout.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV001-promo-dec@1207",
@@ -123,12 +128,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "RV001-promo"
+      "source": "RV001-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C003-dec@1207",
@@ -144,12 +150,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre-mois",
-      "source": "W3C003"
+      "source": "W3C003",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV055-promo-dec@1207",
@@ -165,12 +172,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Il y a ceux qui fouillent. Et les autres.",
       "vague": "promo-decembre-mois",
-      "source": "RV055-promo"
+      "source": "RV055-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C016-dec@1207",
@@ -186,12 +194,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Voilà la vérité sur ce portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C016"
+      "source": "W3C016",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C014-dec@1207",
@@ -208,12 +217,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "À la caisse",
       "vague": "promo-decembre-mois",
-      "source": "P3C014"
+      "source": "P3C014",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV007-promo-dec@1207",
@@ -229,12 +239,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Tu ne sais jamais quoi lui offrir ?",
       "vague": "promo-decembre-mois",
-      "source": "RV007-promo"
+      "source": "RV007-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F011-dec@1207",
@@ -250,12 +261,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Tu cherches encore tes clés ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F011"
+      "source": "W3F011",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV014-promo-dec@1207",
@@ -271,12 +283,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "3 signes que ton portefeuille a fait son temps.",
       "vague": "promo-decembre-mois",
-      "source": "RV014-promo"
+      "source": "RV014-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C028-dec@1207",
@@ -292,12 +305,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C028"
+      "source": "W3C028",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-07-2",
@@ -312,11 +326,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Story : Tu ne sais jamais quoi lui offrir ?",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV064-promo-dec@1207",
@@ -332,12 +347,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Il n'est pas obligé d'être noir.",
       "vague": "promo-decembre-mois",
-      "source": "RV064-promo"
+      "source": "RV064-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C015-dec@1207",
@@ -354,12 +370,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Une Mise Au Point s'impose.",
       "vague": "promo-decembre-mois",
-      "source": "P3C015"
+      "source": "P3C015",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C054-dec@1207",
@@ -375,12 +392,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fouilles encore pour trouver ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C054"
+      "source": "W3C054",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C066-dec@1207",
@@ -396,12 +414,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ce portefeuille n'est pas pour tout le monde.",
       "vague": "promo-decembre-mois",
-      "source": "W3C066"
+      "source": "W3C066",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F003-dec@1207",
@@ -417,12 +436,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Ton petit sac va enfin respirer.",
       "vague": "promo-decembre-mois",
-      "source": "W3F003"
+      "source": "W3F003",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C004-dec@1208",
@@ -438,12 +458,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Il y a un geste qui change tout.",
       "vague": "promo-decembre-mois",
-      "source": "W3C004"
+      "source": "W3C004",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW005-dec@1208",
@@ -460,12 +481,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Le soir, tu prends juste lui.",
       "vague": "promo-decembre-mois",
-      "source": "RW005"
+      "source": "RW005",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3F003-dec@1208",
@@ -482,12 +504,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton Petit Sac va respirer.",
       "vague": "promo-decembre-mois",
-      "source": "P3F003"
+      "source": "P3F003",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C017-dec@1208",
@@ -503,12 +526,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "On ne va pas te mentir.",
       "vague": "promo-decembre-mois",
-      "source": "W3C017"
+      "source": "W3C017",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-08-1",
@@ -523,11 +547,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Story : Il y a un geste qui change tout.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW007-dec@1208",
@@ -544,12 +569,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Chaque chose à sa place.",
       "vague": "promo-decembre-mois",
-      "source": "RW007"
+      "source": "RW007",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C029-dec@1208",
@@ -565,12 +591,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu sais pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C029"
+      "source": "W3C029",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV016-promo-dec@1208",
@@ -586,12 +613,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Clés, téléphone, Carbone. Rien d'autre.",
       "vague": "promo-decembre-mois",
-      "source": "RV016-promo"
+      "source": "RV016-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F012-dec@1208",
@@ -607,12 +635,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Les pièces entre les cartes, c'est fini.",
       "vague": "promo-decembre-mois",
-      "source": "W3F012"
+      "source": "W3F012",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C017-dec@1208",
@@ -629,12 +658,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "À Celui Qui Dit : « il est encore bien »",
       "vague": "promo-decembre-mois",
-      "source": "P3C017"
+      "source": "P3C017",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV070-promo-dec@1208",
@@ -650,12 +680,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ce que ta poche ne protège pas.",
       "vague": "promo-decembre-mois",
-      "source": "RV070-promo"
+      "source": "RV070-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C055-dec@1208",
@@ -671,12 +702,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Payer en trois secondes, c'est possible.",
       "vague": "promo-decembre-mois",
-      "source": "W3C055"
+      "source": "W3C055",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV023-promo-dec@1208",
@@ -692,12 +724,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Tu caches ton code au distributeur. Et ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "RV023-promo"
+      "source": "RV023-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C067-dec@1208",
@@ -713,12 +746,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "On va essayer de te dissuader de l'acheter.",
       "vague": "promo-decembre-mois",
-      "source": "W3C067"
+      "source": "W3C067",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-08-2",
@@ -733,11 +767,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Story : Ce que ta poche ne protège pas.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV033-promo-dec@1208",
@@ -753,12 +788,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le geste qui change ta caisse.",
       "vague": "promo-decembre-mois",
-      "source": "RV033-promo"
+      "source": "RV033-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C033-dec@1208",
@@ -775,12 +811,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Les portefeuilles, classés",
       "vague": "promo-decembre-mois",
-      "source": "P3C033"
+      "source": "P3C033",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C005-dec@1208",
@@ -796,12 +833,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Tu connais ce mécanisme ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C005"
+      "source": "W3C005",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F004-dec@1208",
@@ -817,12 +855,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Les mini sacs, c'est enfin possible.",
       "vague": "promo-decembre-mois",
-      "source": "W3F004"
+      "source": "W3F004",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C018-dec@1208",
@@ -838,12 +877,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Ce qu'on ne te dit jamais avant d'acheter un porte-cartes.",
       "vague": "promo-decembre-mois",
-      "source": "W3C018"
+      "source": "W3C018",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C030-dec@1209",
@@ -859,12 +899,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Il y a un détail qui gâche toute ta tenue.",
       "vague": "promo-decembre-mois",
-      "source": "W3C030"
+      "source": "W3C030",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV073-promo-dec@1209",
@@ -881,12 +922,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Le mécanisme, vu de près.",
       "vague": "promo-decembre-mois",
-      "source": "RV073-promo"
+      "source": "RV073-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C010-dec@1209",
@@ -903,12 +945,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Poche avant",
       "vague": "promo-decembre-mois",
-      "source": "P3C010"
+      "source": "P3C010",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C056-dec@1209",
@@ -924,12 +967,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La file derrière toi va te remercier.",
       "vague": "promo-decembre-mois",
-      "source": "W3C056"
+      "source": "W3C056",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-09-1",
@@ -944,11 +988,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Story : Il y a un détail qui gâche toute ta tenue.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW012-dec@1209",
@@ -965,12 +1010,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Elle le sortira tous les jours.",
       "vague": "promo-decembre-mois",
-      "source": "RW012"
+      "source": "RW012",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F013-dec@1209",
@@ -986,12 +1032,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton sac est un vrai bazar ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F013"
+      "source": "W3F013",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV195-promo-dec@1209",
@@ -1007,12 +1054,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Portefeuille classique ou porte-cartes ?",
       "vague": "promo-decembre-mois",
-      "source": "RV195-promo"
+      "source": "RV195-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C068-dec@1209",
@@ -1028,12 +1076,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Fais ce test avant d'acheter.",
       "vague": "promo-decembre-mois",
-      "source": "W3C068"
+      "source": "W3C068",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3F005-dec@1209",
@@ -1050,12 +1099,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini !",
       "vague": "promo-decembre-mois",
-      "source": "P3F005"
+      "source": "P3F005",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV043-promo-dec@1209",
@@ -1071,12 +1121,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre-mois",
-      "source": "RV043-promo"
+      "source": "RV043-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C006-dec@1209",
@@ -1092,12 +1143,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Une pression, neuf cartes.",
       "vague": "promo-decembre-mois",
-      "source": "W3C006"
+      "source": "W3C006",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV032-promo-dec@1209",
@@ -1113,12 +1165,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Payer en 3 secondes, c'est possible.",
       "vague": "promo-decembre-mois",
-      "source": "RV032-promo"
+      "source": "RV032-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C019-dec@1209",
@@ -1134,12 +1187,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Soyons honnêtes deux secondes.",
       "vague": "promo-decembre-mois",
-      "source": "W3C019"
+      "source": "W3C019",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-09-2",
@@ -1154,11 +1208,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Story : Regarde ce qui se passe quand j'appuie.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV079-promo-dec@1209",
@@ -1174,12 +1229,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "« Mais j'ai trop de cartes. »",
       "vague": "promo-decembre-mois",
-      "source": "RV079-promo"
+      "source": "RV079-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C011-dec@1209",
@@ -1196,12 +1252,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Super pratique",
       "vague": "promo-decembre-mois",
-      "source": "P3C011"
+      "source": "P3C011",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F005-dec@1209",
@@ -1217,12 +1274,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Change de sac, pas de portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3F005"
+      "source": "W3F005",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C031-dec@1209",
@@ -1238,12 +1296,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Ton dos va te dire merci.",
       "vague": "promo-decembre-mois",
-      "source": "W3C031"
+      "source": "W3C031",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C057-dec@1209",
@@ -1259,12 +1318,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le geste qui change ton passage en caisse.",
       "vague": "promo-decembre-mois",
-      "source": "W3C057"
+      "source": "W3C057",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C069-dec@1210",
@@ -1280,12 +1340,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Tu le trouves trop petit ? Vérifie ça.",
       "vague": "promo-decembre-mois",
-      "source": "W3C069"
+      "source": "W3C069",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW010-dec@1210",
@@ -1302,12 +1363,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Change de sac, pas de portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "RW010"
+      "source": "RW010",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C013-dec@1210",
@@ -1324,12 +1386,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Il ose ?",
       "vague": "promo-decembre-mois",
-      "source": "P3C013"
+      "source": "P3C013",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F014-dec@1210",
@@ -1345,12 +1408,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Où est encore passée ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F014"
+      "source": "W3F014",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-10-1",
@@ -1365,11 +1429,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Story : Tu le trouves trop petit ? Vérifie ça.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV038-promo-dec@1210",
@@ -1386,12 +1451,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Son portefeuille a 15 ans. Toi aussi tu l'as remarqué ?",
       "vague": "promo-decembre-mois",
-      "source": "RV038-promo"
+      "source": "RV038-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C007-dec@1210",
@@ -1407,12 +1473,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Pourquoi autant d'hommes passent au porte-cartes ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C007"
+      "source": "W3C007",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV041-promo-dec@1210",
@@ -1428,12 +1495,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Le ticket de 2019 est toujours là, avoue.",
       "vague": "promo-decembre-mois",
-      "source": "RV041-promo"
+      "source": "RV041-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C020-dec@1210",
@@ -1449,12 +1517,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Ce portefeuille a un défaut.",
       "vague": "promo-decembre-mois",
-      "source": "W3C020"
+      "source": "W3C020",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C029-dec@1210",
@@ -1471,12 +1540,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Mes poches",
       "vague": "promo-decembre-mois",
-      "source": "P3C029"
+      "source": "P3C029",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV047-promo-dec@1210",
@@ -1492,12 +1562,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Avant d'acheter un porte-cartes, regarde ça.",
       "vague": "promo-decembre-mois",
-      "source": "RV047-promo"
+      "source": "RV047-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C032-dec@1210",
@@ -1513,12 +1584,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "La poche arrière, c'est la pire place pour un portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C032"
+      "source": "W3C032",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV036-promo-dec@1210",
@@ -1534,12 +1606,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins. Mais mieux.",
       "vague": "promo-decembre-mois",
-      "source": "RV036-promo"
+      "source": "RV036-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F006-dec@1210",
@@ -1555,12 +1628,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Il tient dans une pochette de soirée.",
       "vague": "promo-decembre-mois",
-      "source": "W3F006"
+      "source": "W3F006",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-10-2",
@@ -1575,11 +1649,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Story : Avant d'acheter un porte-cartes, regarde ça.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV051-promo-dec@1210",
@@ -1595,12 +1670,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Pourquoi payer 90 € pour un porte-cartes ?",
       "vague": "promo-decembre-mois",
-      "source": "RV051-promo"
+      "source": "RV051-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3F007-dec@1210",
@@ -1617,12 +1693,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Fini le bazar",
       "vague": "promo-decembre-mois",
-      "source": "P3F007"
+      "source": "P3F007",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C058-dec@1210",
@@ -1638,12 +1715,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Carte. Payé. Rangé.",
       "vague": "promo-decembre-mois",
-      "source": "W3C058"
+      "source": "W3C058",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C070-dec@1210",
@@ -1659,12 +1737,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Il n'est pas fait pour toi si…",
       "vague": "promo-decembre-mois",
-      "source": "W3C070"
+      "source": "W3C070",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C008-dec@1210",
@@ -1680,12 +1759,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avant d'acheter un portefeuille, regarde ça.",
       "vague": "promo-decembre-mois",
-      "source": "W3C008"
+      "source": "W3C008",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F015-dec@1211",
@@ -1701,12 +1781,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Le bazar au fond du sac, on connaît.",
       "vague": "promo-decembre-mois",
-      "source": "W3F015"
+      "source": "W3F015",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV056-promo-dec@1211",
@@ -1723,12 +1804,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Le détail qui fait la différence à table.",
       "vague": "promo-decembre-mois",
-      "source": "RV056-promo"
+      "source": "RV056-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C023-dec@1211",
@@ -1745,12 +1827,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Appel entrant : La caisse",
       "vague": "promo-decembre-mois",
-      "source": "P3C023"
+      "source": "P3C023",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C021-dec@1211",
@@ -1766,12 +1849,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Avant de commander, écoute ça.",
       "vague": "promo-decembre-mois",
-      "source": "W3C021"
+      "source": "W3C021",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-11-1",
@@ -1786,11 +1870,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Story : Le bazar au fond du sac, on connaît.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV130-promo-dec@1211",
@@ -1807,12 +1892,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Orange ou noir ? Dis-le en commentaire.",
       "vague": "promo-decembre-mois",
-      "source": "RV130-promo"
+      "source": "RV130-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C033-dec@1211",
@@ -1828,12 +1914,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu le sens quand tu t'assois ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C033"
+      "source": "W3C033",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV071-promo-dec@1211",
@@ -1849,12 +1936,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ta carte sans contact, elle est protégée ?",
       "vague": "promo-decembre-mois",
-      "source": "RV071-promo"
+      "source": "RV071-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C059-dec@1211",
@@ -1870,12 +1958,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le sans contact, sans chercher.",
       "vague": "promo-decembre-mois",
-      "source": "W3C059"
+      "source": "W3C059",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C016-dec@1211",
@@ -1892,12 +1981,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Pourquoi Pas De poche monnaie ?",
       "vague": "promo-decembre-mois",
-      "source": "P3C016"
+      "source": "P3C016",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV074-promo-dec@1211",
@@ -1913,12 +2003,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Ce qui rentre vraiment dedans.",
       "vague": "promo-decembre-mois",
-      "source": "RV074-promo"
+      "source": "RV074-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F007-dec@1211",
@@ -1934,12 +2025,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Regarde tout ce qui rentre dedans.",
       "vague": "promo-decembre-mois",
-      "source": "W3F007"
+      "source": "W3F007",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW014-dec@1211",
@@ -1955,12 +2047,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "soiree",
       "accroche": "Il tient dans ta pochette de soirée.",
       "vague": "promo-decembre-mois",
-      "source": "RW014"
+      "source": "RW014",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C071-dec@1211",
@@ -1976,12 +2069,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Attention avant de commander.",
       "vague": "promo-decembre-mois",
-      "source": "W3C071"
+      "source": "W3C071",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-11-2",
@@ -1996,11 +2090,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Story : Ce qui rentre vraiment dedans.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV222-promo-dec@1211",
@@ -2016,12 +2111,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "comparaison",
       "accroche": "Lequel tu as dans ta poche en ce moment ?",
       "vague": "promo-decembre-mois",
-      "source": "RV222-promo"
+      "source": "RV222-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C025-dec@1211",
@@ -2038,12 +2134,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Appel entrant : Ton vieux portefeuille",
       "vague": "promo-decembre-mois",
-      "source": "P3C025"
+      "source": "P3C025",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C009-dec@1211",
@@ -2059,12 +2156,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "C'est le portefeuille qu'on oublie dans sa poche.",
       "vague": "promo-decembre-mois",
-      "source": "W3C009"
+      "source": "W3C009",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C022-dec@1211",
@@ -2080,12 +2178,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "On a un aveu à faire.",
       "vague": "promo-decembre-mois",
-      "source": "W3C022"
+      "source": "W3C022",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F016-dec@1211",
@@ -2101,12 +2200,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Trois secondes pour trouver ta carte.",
       "vague": "promo-decembre-mois",
-      "source": "W3F016"
+      "source": "W3F016",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C034-dec@1212",
@@ -2122,12 +2222,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Pourquoi les hommes abandonnent leur gros portefeuille ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C034"
+      "source": "W3C034",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV027-promo-dec@1212",
@@ -2144,12 +2245,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Poche arrière : la pire place pour un portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "RV027-promo"
+      "source": "RV027-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3F011-dec@1212",
@@ -2166,12 +2268,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Dans mon mini sac",
       "vague": "promo-decembre-mois",
-      "source": "P3F011"
+      "source": "P3F011",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C060-dec@1212",
@@ -2187,12 +2290,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La carte du magasin ? Déjà sortie.",
       "vague": "promo-decembre-mois",
-      "source": "W3C060"
+      "source": "W3C060",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-12-1",
@@ -2207,11 +2311,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Story : Pourquoi les hommes abandonnent leur gros portefeuille ?",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV039-promo-dec@1212",
@@ -2228,12 +2333,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "L'idée cadeau qu'il utilisera vraiment.",
       "vague": "promo-decembre-mois",
-      "source": "RV039-promo"
+      "source": "RV039-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C072-dec@1212",
@@ -2249,12 +2355,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "On va sûrement perdre des ventes avec cette vidéo.",
       "vague": "promo-decembre-mois",
-      "source": "W3C072"
+      "source": "W3C072",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV042-promo-dec@1212",
@@ -2270,12 +2377,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ce que ton vieux portefeuille dit de toi.",
       "vague": "promo-decembre-mois",
-      "source": "RV042-promo"
+      "source": "RV042-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F008-dec@1212",
@@ -2291,12 +2399,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini, mais tout rentre.",
       "vague": "promo-decembre-mois",
-      "source": "W3F008"
+      "source": "W3F008",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C022-dec@1212",
@@ -2313,12 +2422,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Appel entrant : Ta poche arrière",
       "vague": "promo-decembre-mois",
-      "source": "P3C022"
+      "source": "P3C022",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV048-promo-dec@1212",
@@ -2334,12 +2444,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Pas de poche monnaie. Voilà pourquoi.",
       "vague": "promo-decembre-mois",
-      "source": "RV048-promo"
+      "source": "RV048-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C010-dec@1212",
@@ -2355,12 +2466,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avoue que c'est satisfaisant.",
       "vague": "promo-decembre-mois",
-      "source": "W3C010"
+      "source": "W3C010",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV076-promo-dec@1212",
@@ -2376,12 +2488,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Clés, téléphone, Carbone. Rien d'autre.",
       "vague": "promo-decembre-mois",
-      "source": "RV076-promo"
+      "source": "RV076-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C023-dec@1212",
@@ -2397,12 +2510,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Il n'est pas parfait. Mais écoute.",
       "vague": "promo-decembre-mois",
-      "source": "W3C023"
+      "source": "W3C023",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-12-2",
@@ -2417,11 +2531,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Story : Pas de poche monnaie. Voilà pourquoi.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV094-promo-dec@1212",
@@ -2437,12 +2552,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Le même principe, pas le même prix.",
       "vague": "promo-decembre-mois",
-      "source": "RV094-promo"
+      "source": "RV094-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C030-dec@1212",
@@ -2459,12 +2575,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avant de partir",
       "vague": "promo-decembre-mois",
-      "source": "P3C030"
+      "source": "P3C030",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C035-dec@1212",
@@ -2480,12 +2597,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Au volant, tu le sens encore ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C035"
+      "source": "W3C035",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F017-dec@1212",
@@ -2501,12 +2619,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ta carte de transport, du premier coup.",
       "vague": "promo-decembre-mois",
-      "source": "W3F017"
+      "source": "W3F017",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C061-dec@1212",
@@ -2522,12 +2641,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fais partie de quelle équipe ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C061"
+      "source": "W3C061",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C073-dec@1213",
@@ -2543,12 +2663,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Les trois cas où il ne te servira à rien.",
       "vague": "promo-decembre-mois",
-      "source": "W3C073"
+      "source": "W3C073",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV057-promo-dec@1213",
@@ -2565,12 +2686,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Les hommes organisés ont tous ce détail.",
       "vague": "promo-decembre-mois",
-      "source": "RV057-promo"
+      "source": "RV057-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C026-dec@1213",
@@ -2587,12 +2709,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Appel entrant : Ton style",
       "vague": "promo-decembre-mois",
-      "source": "P3C026"
+      "source": "P3C026",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C011-dec@1213",
@@ -2608,12 +2731,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "On nous demande souvent comment il marche.",
       "vague": "promo-decembre-mois",
-      "source": "W3C011"
+      "source": "W3C011",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-13-1",
@@ -2628,11 +2752,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Story : Les trois cas où il ne te servira à rien.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV131-promo-dec@1213",
@@ -2649,12 +2774,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Il n'est pas obligé d'être noir.",
       "vague": "promo-decembre-mois",
-      "source": "RV131-promo"
+      "source": "RV131-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3F009-dec@1213",
@@ -2670,12 +2796,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Le portefeuille des petits sacs.",
       "vague": "promo-decembre-mois",
-      "source": "W3F009"
+      "source": "W3F009",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV086-promo-dec@1213",
@@ -2691,12 +2818,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Ton portefeuille parle avant toi.",
       "vague": "promo-decembre-mois",
-      "source": "RV086-promo"
+      "source": "RV086-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C024-dec@1213",
@@ -2712,12 +2840,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "C'est la question qu'on nous pose tout le temps.",
       "vague": "promo-decembre-mois",
-      "source": "W3C024"
+      "source": "W3C024",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3F009-dec@1213",
@@ -2734,12 +2863,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Appel entrant : Ton sac",
       "vague": "promo-decembre-mois",
-      "source": "P3F009"
+      "source": "P3F009",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW013-dec@1213",
@@ -2755,12 +2885,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Ce qu'il y a dans mon mini portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "RW013"
+      "source": "RW013",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C036-dec@1213",
@@ -2776,12 +2907,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Ton portefeuille a fait son temps.",
       "vague": "promo-decembre-mois",
-      "source": "W3C036"
+      "source": "W3C036",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RW016-dec@1213",
@@ -2797,12 +2929,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "monnaie",
       "accroche": "Les pièces entre les cartes, c'est terminé.",
       "vague": "promo-decembre-mois",
-      "source": "RW016"
+      "source": "RW016",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C062-dec@1213",
@@ -2818,12 +2951,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le pire moment de ta journée, c'est celui-là.",
       "vague": "promo-decembre-mois",
-      "source": "W3C062"
+      "source": "W3C062",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "SM-2026-12-13-2",
@@ -2838,11 +2972,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "organisation",
       "accroche": "Story : Ce qu'il y a dans mon mini portefeuille.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "RV018-promo-dec@1213",
@@ -2858,12 +2993,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Le portefeuille que tu oublies avoir.",
       "vague": "promo-decembre-mois",
-      "source": "RV018-promo"
+      "source": "RV018-promo",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "P3C045-dec@1213",
@@ -2880,12 +3016,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Tout ce qu'il te faut",
       "vague": "promo-decembre-mois",
-      "source": "P3C045"
+      "source": "P3C045",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C074-dec@1213",
@@ -2901,12 +3038,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Tu vas le détester si…",
       "vague": "promo-decembre-mois",
-      "source": "W3C074"
+      "source": "W3C074",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C012-dec@1213",
@@ -2922,12 +3060,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Tout ce qu'il te faut tient en neuf centimètres et demi.",
       "vague": "promo-decembre-mois",
-      "source": "W3C012"
+      "source": "W3C012",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     },
     {
       "id": "W3C025-dec@1213",
@@ -2943,12 +3082,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Si tu paies surtout par carte, écoute bien.",
       "vague": "promo-decembre-mois",
-      "source": "W3C025"
+      "source": "W3C025",
+      "annule_pourquoi": "remplacé par le lot 's' (185 Reels de reposts au lieu de 85, 05/12)"
     }
   ]
 }
