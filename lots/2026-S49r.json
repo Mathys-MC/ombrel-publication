@@ -17,12 +17,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Voilà ce qui rend ce portefeuille si spécial.",
       "vague": "promo-decembre-mois",
-      "source": "W3C001"
+      "source": "W3C001",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072107711583480"
+          },
+          "published": {
+            "id": "18173217004467776"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgk6ZLUBaOX/"
+        }
+      },
+      "publie_le": "2026-12-05T19:22"
     },
     {
       "id": "RV003-promo-dec@1205",
