@@ -51,12 +51,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre-mois",
-      "source": "RV003-promo"
+      "source": "RV003-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072115220583480"
+          },
+          "published": {
+            "id": "18091765568299616"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgk_283hTIb/"
+        },
+        "facebook": {
+          "video_id": "1478873127760170",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128067007486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-05T20:10"
     },
     {
       "id": "P3C002-dec@1205",
