@@ -17,12 +17,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Un portefeuille fin, c'est nul ? Regarde.",
       "vague": "promo-decembre-mois",
-      "source": "W3C002"
+      "source": "W3C002",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072203183583480"
+          },
+          "published": {
+            "id": "18120242081584673"
+          },
+          "permalink": "https://www.instagram.com/reel/DgmYBv6Bt1d/"
+        }
+      },
+      "publie_le": "2026-12-06T09:00"
     },
     {
       "id": "RV003-promo-dec@1206",
