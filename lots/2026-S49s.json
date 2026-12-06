@@ -269,12 +269,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Les hommes qui voyagent léger font ça.",
       "vague": "promo-decembre-mois",
-      "source": "RV035-promo"
+      "source": "RV035-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072235898583480"
+          },
+          "published": {
+            "id": "18106190147530757"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgm3yucMSfu/"
+        }
+      },
+      "publie_le": "2026-12-06T13:38"
     },
     {
       "id": "W3F001-dec@1206",
