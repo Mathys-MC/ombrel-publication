@@ -472,12 +472,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Trois raisons de ne pas acheter ce portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C064"
+      "source": "W3C064",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072280319583480"
+          },
+          "published": {
+            "id": "18143908003745646"
+          },
+          "permalink": "https://www.instagram.com/reel/DgnXSVAiLoA/"
+        }
+      },
+      "publie_le": "2026-12-06T18:13"
     },
     {
       "id": "SM-2026-12-06-2",
