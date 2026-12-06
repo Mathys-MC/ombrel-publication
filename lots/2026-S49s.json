@@ -236,12 +236,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu t'es déjà vu de dos ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C026"
+      "source": "W3C026",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072230087583480"
+          },
+          "published": {
+            "id": "18000269145060962"
+          },
+          "permalink": "https://www.instagram.com/reel/DgmybG5BCYv/"
+        }
+      },
+      "publie_le": "2026-12-06T12:51"
     },
     {
       "id": "RV035-promo-dec@1206",
