@@ -673,12 +673,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Voilà la vérité sur ce portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C016"
+      "source": "W3C016",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072314504583480"
+          },
+          "published": {
+            "id": "18030585569867975"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgn0bGHKYPr/"
+        }
+      },
+      "publie_le": "2026-12-06T22:28"
     }
   ]
 }
