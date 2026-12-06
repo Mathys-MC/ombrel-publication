@@ -336,12 +336,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Pas Obligé d'être noir.",
       "vague": "promo-decembre-mois",
-      "source": "P3C006"
+      "source": "P3C006",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072248606583480"
+          },
+          "published": {
+            "id": "18031867556874677"
+          },
+          "permalink": "https://www.instagram.com/p/DgnCRliHLer/"
+        },
+        "facebook": {
+          "id": "122128194327486810",
+          "post_id": "1346239391904480_122128194351486810"
+        }
+      },
+      "publie_le": "2026-12-06T15:09"
     },
     {
       "id": "RV144-promo-dec@1206",
