@@ -607,12 +607,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Regarde ce qui se passe quand j'appuie.",
       "vague": "promo-decembre-mois",
-      "source": "W3C003"
+      "source": "W3C003",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072301898583480"
+          },
+          "published": {
+            "id": "17900454129418211"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgnp50qByDU/"
+        }
+      },
+      "publie_le": "2026-12-06T20:56"
     },
     {
       "id": "W3F010-dec@1206",
