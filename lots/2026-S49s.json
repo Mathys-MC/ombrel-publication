@@ -373,12 +373,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Pour l'homme qui a déjà tout.",
       "vague": "promo-decembre-mois",
-      "source": "RV144-promo"
+      "source": "RV144-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072257723583480"
+          },
+          "published": {
+            "id": "18100296887253705"
+          },
+          "permalink": "https://www.instagram.com/reel/DgnHhfkP1F0/"
+        }
+      },
+      "publie_le": "2026-12-06T15:55"
     },
     {
       "id": "W3C052-dec@1206",
