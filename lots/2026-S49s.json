@@ -162,11 +162,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Story : Un portefeuille fin, c'est nul ? Regarde.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072218624583480"
+          },
+          "published": {
+            "id": "18052708235633131"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4046096516023128738"
+        }
+      },
+      "publie_le": "2026-12-06T11:19"
     },
     {
       "id": "RV026-promo-dec@1206",
