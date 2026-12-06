@@ -302,12 +302,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Tout rentre dedans ? Regarde.",
       "vague": "promo-decembre-mois",
-      "source": "W3F001"
+      "source": "W3F001",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072241199583480"
+          },
+          "published": {
+            "id": "18097970048183539"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgm9B1SCjJe/"
+        }
+      },
+      "publie_le": "2026-12-06T14:24"
     },
     {
       "id": "P3C006-dec@1206",
