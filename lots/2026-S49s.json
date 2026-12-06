@@ -93,12 +93,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "1 Pression. 9 cartes.",
       "vague": "promo-decembre-mois",
-      "source": "P3C003"
+      "source": "P3C003",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072209966583480"
+          },
+          "published": {
+            "id": "18045199517691031"
+          },
+          "permalink": "https://www.instagram.com/p/Dgmf7ZbHHNE/"
+        },
+        "facebook": {
+          "id": "122128153851486810",
+          "post_id": "1346239391904480_122128153875486810"
+        }
+      },
+      "publie_le": "2026-12-06T10:09"
     },
     {
       "id": "W3C015-dec@1206",
