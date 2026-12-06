@@ -504,11 +504,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Story : Pour l'homme qui a déjà tout.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072287501583480"
+          },
+          "published": {
+            "id": "17935587633166717"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4046328371178956596"
+        }
+      },
+      "publie_le": "2026-12-06T18:59"
     },
     {
       "id": "RW042-dec@1206",
