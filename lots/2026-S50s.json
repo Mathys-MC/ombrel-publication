@@ -302,12 +302,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ne l'achète surtout pas si tu te reconnais.",
       "vague": "promo-decembre-mois",
-      "source": "W3C065"
+      "source": "W3C065",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072428873583480"
+          },
+          "published": {
+            "id": "18251834527313389"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgph4lHSFxf/"
+        }
+      },
+      "publie_le": "2026-12-07T14:24"
     },
     {
       "id": "P3C010-dec@1207",
