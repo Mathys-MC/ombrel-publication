@@ -51,12 +51,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Tu caches ton code au distributeur. Et ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "RV072-promo"
+      "source": "RV072-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072390935583480"
+          },
+          "published": {
+            "id": "18130979846316192"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgo_iTftEA-/"
+        },
+        "facebook": {
+          "video_id": "2245973225983785",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128393773486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-07T09:24"
     },
     {
       "id": "P3F002-dec@1207",
