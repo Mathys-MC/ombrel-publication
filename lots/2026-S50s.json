@@ -130,12 +130,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Regarde combien de temps il met à payer.",
       "vague": "promo-decembre-mois",
-      "source": "W3C053"
+      "source": "W3C053",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072403244583480"
+          },
+          "published": {
+            "id": "17953168698359992"
+          },
+          "permalink": "https://www.instagram.com/reel/DgpJ_IJqY7-/"
+        }
+      },
+      "publie_le": "2026-12-07T10:55"
     },
     {
       "id": "SM-2026-12-07-1",
