@@ -373,12 +373,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le moment le plus gênant à la caisse.",
       "vague": "promo-decembre-mois",
-      "source": "RV052-promo"
+      "source": "RV052-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072443354583480"
+          },
+          "published": {
+            "id": "18145418437620460"
+          },
+          "permalink": "https://www.instagram.com/reel/DgpsYPFuewE/"
+        }
+      },
+      "publie_le": "2026-12-07T15:56"
     },
     {
       "id": "W3C004-dec@1207",
