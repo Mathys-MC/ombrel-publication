@@ -162,11 +162,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Story : Cette bosse, tout le monde la voit, sauf toi.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072405797583480"
+          },
+          "published": {
+            "id": "18477589222136710"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4046821079031221101"
+        }
+      },
+      "publie_le": "2026-12-07T11:18"
     },
     {
       "id": "RV075-promo-dec@1207",
