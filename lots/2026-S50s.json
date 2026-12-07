@@ -607,12 +607,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Tu cherches encore tes clés ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F011"
+      "source": "W3F011",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072485069583480"
+          },
+          "published": {
+            "id": "18037216673906413"
+          },
+          "permalink": "https://www.instagram.com/reel/DgqOpSFifue/"
+        }
+      },
+      "publie_le": "2026-12-07T20:56"
     },
     {
       "id": "W3C028-dec@1207",
