@@ -439,12 +439,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "couleurs",
       "accroche": "Rose ou violet ? Dis-le en commentaire.",
       "vague": "promo-decembre-mois",
-      "source": "RW033"
+      "source": "RW033",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072457385583480"
+          },
+          "published": {
+            "id": "18018459974975207"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgp22jAgkSE/"
+        }
+      },
+      "publie_le": "2026-12-07T17:27"
     },
     {
       "id": "W3C017-dec@1207",
