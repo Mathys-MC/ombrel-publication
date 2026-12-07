@@ -17,12 +17,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Cette bosse, tout le monde la voit, sauf toi.",
       "vague": "promo-decembre-mois",
-      "source": "W3C027"
+      "source": "W3C027",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072388307583480"
+          },
+          "published": {
+            "id": "18103838981425041"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgo84-mOH25/"
+        }
+      },
+      "publie_le": "2026-12-07T09:01"
     },
     {
       "id": "RV072-promo-dec@1207",
