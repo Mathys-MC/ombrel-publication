@@ -640,12 +640,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Arrête de t'asseoir sur ton portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C028"
+      "source": "W3C028",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072491549583480"
+          },
+          "published": {
+            "id": "18206667631384772"
+          },
+          "permalink": "https://www.instagram.com/reel/DgqT7RSiz2r/"
+        }
+      },
+      "publie_le": "2026-12-07T21:41"
     },
     {
       "id": "W3C054-dec@1207",
