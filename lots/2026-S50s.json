@@ -570,12 +570,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "À la caisse",
       "vague": "promo-decembre-mois",
-      "source": "P3C014"
+      "source": "P3C014",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072480458583480"
+          },
+          "published": {
+            "id": "18103576328559312"
+          },
+          "permalink": "https://www.instagram.com/p/DgqJaCGmHXJ/"
+        },
+        "facebook": {
+          "id": "122128503291486810",
+          "post_id": "1346239391904480_122128503315486810"
+        }
+      },
+      "publie_le": "2026-12-07T20:09"
     },
     {
       "id": "W3F011-dec@1207",
