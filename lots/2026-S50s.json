@@ -93,12 +93,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini. mais tout rentre.",
       "vague": "promo-decembre-mois",
-      "source": "P3F002"
+      "source": "P3F002",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072396293583480"
+          },
+          "published": {
+            "id": "18014551190989731"
+          },
+          "permalink": "https://www.instagram.com/p/DgpExZSFmTq/"
+        },
+        "facebook": {
+          "id": "122128400379486810",
+          "post_id": "1346239391904480_122128400409486810"
+        }
+      },
+      "publie_le": "2026-12-07T10:10"
     },
     {
       "id": "W3C053-dec@1207",
