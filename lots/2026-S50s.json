@@ -673,12 +673,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fouilles encore pour trouver ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C054"
+      "source": "W3C054",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072497897583480"
+          },
+          "published": {
+            "id": "17920379025539947"
+          },
+          "permalink": "https://www.instagram.com/reel/DgqZKzuy101/"
+        }
+      },
+      "publie_le": "2026-12-07T22:27"
     },
     {
       "id": "W3C066-dec@1208",
