@@ -536,12 +536,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Noël arrive plus vite que tu crois.",
       "vague": "promo-decembre-mois",
-      "source": "RV061-promo"
+      "source": "RV061-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072475190583480"
+          },
+          "published": {
+            "id": "18111371083967886"
+          },
+          "permalink": "https://www.instagram.com/reel/DgqEDVMtG8H/"
+        }
+      },
+      "publie_le": "2026-12-07T19:23"
     },
     {
       "id": "P3C014-dec@1207",
