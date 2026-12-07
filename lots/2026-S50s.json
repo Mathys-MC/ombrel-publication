@@ -504,11 +504,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Story : Le moment le plus gênant à la caisse.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072471878583480"
+          },
+          "published": {
+            "id": "18458724187122176"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4047053138937961131"
+        }
+      },
+      "publie_le": "2026-12-07T18:59"
     },
     {
       "id": "RV061-promo-dec@1207",
