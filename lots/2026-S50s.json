@@ -406,12 +406,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Il y a un geste qui change tout.",
       "vague": "promo-decembre-mois",
-      "source": "W3C004"
+      "source": "W3C004",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072449420583480"
+          },
+          "published": {
+            "id": "17924272074531909"
+          },
+          "permalink": "https://www.instagram.com/reel/DgpyasupVxl/"
+        }
+      },
+      "publie_le": "2026-12-07T16:49"
     },
     {
       "id": "RW033-dec@1207",
