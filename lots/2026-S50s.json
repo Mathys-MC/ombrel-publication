@@ -236,12 +236,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Le petit portefeuille qui range tout.",
       "vague": "promo-decembre-mois",
-      "source": "W3F002"
+      "source": "W3F002",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072416591583480"
+          },
+          "published": {
+            "id": "18135383668772451"
+          },
+          "permalink": "https://www.instagram.com/reel/DgpXUwNtUPY/"
+        }
+      },
+      "publie_le": "2026-12-07T12:52"
     },
     {
       "id": "RV058-promo-dec@1207",
