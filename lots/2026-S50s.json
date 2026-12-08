@@ -1329,12 +1329,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "On va essayer de te dissuader de l'acheter.",
       "vague": "promo-decembre-mois",
-      "source": "W3C067"
+      "source": "W3C067",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072685646583480"
+          },
+          "published": {
+            "id": "18653621890059874"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgs4ufIsnvx/"
+        }
+      },
+      "publie_le": "2026-12-08T21:42"
     },
     {
       "id": "W3C006-dec@1208",
