@@ -1095,12 +1095,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu sais pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C029"
+      "source": "W3C029",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072644900583480"
+          },
+          "published": {
+            "id": "17998756932105470"
+          },
+          "permalink": "https://www.instagram.com/reel/DgsWbX9MRqC/"
+        }
+      },
+      "publie_le": "2026-12-08T16:42"
     },
     {
       "id": "RV085-promo-dec@1208",
