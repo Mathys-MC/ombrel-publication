@@ -1161,12 +1161,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Les pièces entre les cartes, c'est fini.",
       "vague": "promo-decembre-mois",
-      "source": "W3F012"
+      "source": "W3F012",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072657272583480"
+          },
+          "published": {
+            "id": "18024825833728068"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgsg96KhvhF/"
+        }
+      },
+      "publie_le": "2026-12-08T18:14"
     },
     {
       "id": "SM-2026-12-08-2",
