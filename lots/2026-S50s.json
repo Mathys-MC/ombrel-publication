@@ -819,12 +819,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Ton petit sac va enfin respirer.",
       "vague": "promo-decembre-mois",
-      "source": "W3F003"
+      "source": "W3F003",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072591908583480"
+          },
+          "published": {
+            "id": "18120101210174685"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgru1Clud-R/"
+        }
+      },
+      "publie_le": "2026-12-08T10:56"
     },
     {
       "id": "SM-2026-12-08-1",
