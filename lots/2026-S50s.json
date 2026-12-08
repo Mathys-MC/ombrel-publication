@@ -1259,12 +1259,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "À Celui Qui Dit : « il est encore bien »",
       "vague": "promo-decembre-mois",
-      "source": "P3C017"
+      "source": "P3C017",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072675539583480"
+          },
+          "published": {
+            "id": "17969692782211590"
+          },
+          "permalink": "https://www.instagram.com/p/DgsuMaiGhLm/"
+        },
+        "facebook": {
+          "id": "122128706859486810",
+          "post_id": "1346239391904480_122128706883486810"
+        }
+      },
+      "publie_le": "2026-12-08T20:09"
     },
     {
       "id": "W3C055-dec@1208",
