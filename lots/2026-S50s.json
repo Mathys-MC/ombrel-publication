@@ -991,12 +991,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Ce qu'on ne te dit jamais avant d'acheter un porte-cartes.",
       "vague": "promo-decembre-mois",
-      "source": "W3C018"
+      "source": "W3C018",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072621806583480"
+          },
+          "published": {
+            "id": "18172315471468166"
+          },
+          "permalink": "https://www.instagram.com/reel/DgsGn5xhy2Y/"
+        }
+      },
+      "publie_le": "2026-12-08T14:24"
     },
     {
       "id": "P3F003-dec@1208",
