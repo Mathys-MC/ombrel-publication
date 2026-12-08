@@ -1193,11 +1193,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "fouille",
       "accroche": "Story : Tu cherches encore tes clés ?",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072665063583480"
+          },
+          "published": {
+            "id": "18031846091921368"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4047778264121412390"
+        }
+      },
+      "publie_le": "2026-12-08T19:00"
     },
     {
       "id": "RV132-promo-dec@1208",
