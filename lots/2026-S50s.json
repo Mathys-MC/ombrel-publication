@@ -740,12 +740,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ton portefeuille te coûte plus que tu crois.",
       "vague": "promo-decembre-mois",
-      "source": "RV067-promo"
+      "source": "RV067-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072580964583480"
+          },
+          "published": {
+            "id": "18003739427823618"
+          },
+          "permalink": "https://www.instagram.com/reel/DgrkPXMv_iK/"
+        },
+        "facebook": {
+          "video_id": "1019719851203321",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128590909486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-08T09:23"
     },
     {
       "id": "P3C015-dec@1208",
