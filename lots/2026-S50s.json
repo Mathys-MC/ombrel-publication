@@ -851,11 +851,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Story : Ce portefeuille n'est pas pour tout le monde.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072595505583480"
+          },
+          "published": {
+            "id": "17985095226130872"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4047546090055712822"
+        }
+      },
+      "publie_le": "2026-12-08T11:19"
     },
     {
       "id": "RV077-promo-dec@1208",
