@@ -782,12 +782,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Une Mise Au Point s'impose.",
       "vague": "promo-decembre-mois",
-      "source": "P3C015"
+      "source": "P3C015",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072586973583480"
+          },
+          "published": {
+            "id": "18122259391807101"
+          },
+          "permalink": "https://www.instagram.com/p/DgrpfoTlW-b/"
+        },
+        "facebook": {
+          "id": "122128596771486810",
+          "post_id": "1346239391904480_122128596795486810"
+        }
+      },
+      "publie_le": "2026-12-08T10:09"
     },
     {
       "id": "W3F003-dec@1208",
