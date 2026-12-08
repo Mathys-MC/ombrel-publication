@@ -958,12 +958,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "49,90 € pour des années de poches légères.",
       "vague": "promo-decembre-mois",
-      "source": "RV095-promo"
+      "source": "RV095-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072613136583480"
+          },
+          "published": {
+            "id": "18111880607244879"
+          },
+          "permalink": "https://www.instagram.com/reel/DgsBVBaqDiF/"
+        }
+      },
+      "publie_le": "2026-12-08T13:37"
     },
     {
       "id": "W3C018-dec@1208",
