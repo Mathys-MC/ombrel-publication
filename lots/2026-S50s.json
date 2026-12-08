@@ -1025,12 +1025,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton Petit Sac va respirer.",
       "vague": "promo-decembre-mois",
-      "source": "P3F003"
+      "source": "P3F003",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072631397583480"
+          },
+          "published": {
+            "id": "18651496777039233"
+          },
+          "permalink": "https://www.instagram.com/p/DgsL5-HlCZe/"
+        },
+        "facebook": {
+          "id": "122128643721486810",
+          "post_id": "1346239391904480_122128643745486810"
+        }
+      },
+      "publie_le": "2026-12-08T15:10"
     },
     {
       "id": "RW011-dec@1208",
