@@ -706,12 +706,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Ce portefeuille n'est pas pour tout le monde.",
       "vague": "promo-decembre-mois",
-      "source": "W3C066"
+      "source": "W3C066",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072577355583480"
+          },
+          "published": {
+            "id": "18227286274342143"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgrhnjkx5VI/"
+        }
+      },
+      "publie_le": "2026-12-08T09:00"
     },
     {
       "id": "RV067-promo-dec@1208",
