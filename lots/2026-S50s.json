@@ -1225,12 +1225,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "9 coloris. Tu prends lequel ?",
       "vague": "promo-decembre-mois",
-      "source": "RV132-promo"
+      "source": "RV132-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072667685583480"
+          },
+          "published": {
+            "id": "18122154883799338"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgso2K6BqAb/"
+        }
+      },
+      "publie_le": "2026-12-08T19:23"
     },
     {
       "id": "P3C017-dec@1208",
