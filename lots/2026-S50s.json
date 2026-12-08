@@ -925,12 +925,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Tu connais ce mécanisme ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C005"
+      "source": "W3C005",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072608012583480"
+          },
+          "published": {
+            "id": "18107823950381762"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgr8DxGuahu/"
+        }
+      },
+      "publie_le": "2026-12-08T12:51"
     },
     {
       "id": "RV095-promo-dec@1208",
