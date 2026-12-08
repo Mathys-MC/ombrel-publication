@@ -1362,12 +1362,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Une pression, neuf cartes.",
       "vague": "promo-decembre-mois",
-      "source": "W3C006"
+      "source": "W3C006",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072689930583480"
+          },
+          "published": {
+            "id": "18107286002368703"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgs9-OFhgCg/"
+        }
+      },
+      "publie_le": "2026-12-08T22:27"
     },
     {
       "id": "W3F004-dec@1209",
