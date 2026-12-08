@@ -1128,12 +1128,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "On remarque ça chez un homme.",
       "vague": "promo-decembre-mois",
-      "source": "RV085-promo"
+      "source": "RV085-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072651794583480"
+          },
+          "published": {
+            "id": "18502711696106687"
+          },
+          "permalink": "https://www.instagram.com/reel/DgsbmfuTIoL/"
+        }
+      },
+      "publie_le": "2026-12-08T17:27"
     },
     {
       "id": "W3F012-dec@1208",
