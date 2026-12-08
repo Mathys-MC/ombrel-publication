@@ -884,12 +884,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Moins dans les poches, plus dans la tête.",
       "vague": "promo-decembre-mois",
-      "source": "RV077-promo"
+      "source": "RV077-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072602093583480"
+          },
+          "published": {
+            "id": "18036208574687472"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgr2rJjhONj/"
+        },
+        "facebook": {
+          "video_id": "1862106925004018",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128613601486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-08T12:05"
     },
     {
       "id": "W3C005-dec@1208",
