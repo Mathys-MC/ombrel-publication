@@ -1948,12 +1948,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini !",
       "vague": "promo-decembre-mois",
-      "source": "P3F005"
+      "source": "P3F005",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072865667583480"
+          },
+          "published": {
+            "id": "18081869852456592"
+          },
+          "permalink": "https://www.instagram.com/p/DgvS96FDw8U/"
+        },
+        "facebook": {
+          "id": "122128869099486810",
+          "post_id": "1346239391904480_122128869123486810"
+        }
+      },
+      "publie_le": "2026-12-09T20:09"
     },
     {
       "id": "W3C007-dec@1209",
