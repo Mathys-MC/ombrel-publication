@@ -1614,12 +1614,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Il y a un détail qui gâche toute ta tenue.",
       "vague": "promo-decembre-mois",
-      "source": "W3C030"
+      "source": "W3C030",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072797435583480"
+          },
+          "published": {
+            "id": "18125295068077565"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgug5zWh2y7/"
+        }
+      },
+      "publie_le": "2026-12-09T12:52"
     },
     {
       "id": "RV059-promo-dec@1209",
