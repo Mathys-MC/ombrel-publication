@@ -1573,12 +1573,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Une pression. Neuf cartes.",
       "vague": "promo-decembre-mois",
-      "source": "RV103-promo"
+      "source": "RV103-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072790751583480"
+          },
+          "published": {
+            "id": "17879412873638174"
+          },
+          "permalink": "https://www.instagram.com/reel/DgubgBSoMUb/"
+        },
+        "facebook": {
+          "video_id": "1148189174761199",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128797747486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-09T12:05"
     },
     {
       "id": "W3C030-dec@1209",
