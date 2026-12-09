@@ -1914,12 +1914,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "3 signes que ton portefeuille a fait son temps.",
       "vague": "promo-decembre-mois",
-      "source": "RV068-promo"
+      "source": "RV068-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072861641583480"
+          },
+          "published": {
+            "id": "18159737533479841"
+          },
+          "permalink": "https://www.instagram.com/reel/DgvNlynOehJ/"
+        }
+      },
+      "publie_le": "2026-12-09T19:22"
     },
     {
       "id": "P3F005-dec@1209",
