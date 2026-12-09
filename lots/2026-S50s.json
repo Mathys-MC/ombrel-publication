@@ -1882,11 +1882,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Story : Regarde combien de temps il met à payer.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072858821583480"
+          },
+          "published": {
+            "id": "18122912863807516"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4048502871797472727"
+        }
+      },
+      "publie_le": "2026-12-09T19:00"
     },
     {
       "id": "RV068-promo-dec@1209",
