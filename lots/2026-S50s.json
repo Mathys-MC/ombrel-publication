@@ -1784,12 +1784,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ton sac est un vrai bazar ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F013"
+      "source": "W3F013",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072835856583480"
+          },
+          "published": {
+            "id": "17934817203422977"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgu7UH3T0cw/"
+        }
+      },
+      "publie_le": "2026-12-09T16:43"
     },
     {
       "id": "RV062-promo-dec@1209",
