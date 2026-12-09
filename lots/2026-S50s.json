@@ -1985,12 +1985,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Pourquoi autant d'hommes passent au porte-cartes ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C007"
+      "source": "W3C007",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072869381583480"
+          },
+          "published": {
+            "id": "18104631212561135"
+          },
+          "permalink": "https://www.instagram.com/reel/DgvYPDlRH_I/"
+        }
+      },
+      "publie_le": "2026-12-09T20:55"
     },
     {
       "id": "W3C020-dec@1209",
