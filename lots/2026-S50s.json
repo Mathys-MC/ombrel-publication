@@ -1850,12 +1850,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Fais ce test avant d'acheter.",
       "vague": "promo-decembre-mois",
-      "source": "W3C068"
+      "source": "W3C068",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072851090583480"
+          },
+          "published": {
+            "id": "18132325015845641"
+          },
+          "permalink": "https://www.instagram.com/reel/DgvFsYqB-Ac/"
+        }
+      },
+      "publie_le": "2026-12-09T18:13"
     },
     {
       "id": "SM-2026-12-09-2",
