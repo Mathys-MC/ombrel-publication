@@ -1647,12 +1647,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Ton dos te remercie déjà.",
       "vague": "promo-decembre-mois",
-      "source": "RV059-promo"
+      "source": "RV059-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072802553583480"
+          },
+          "published": {
+            "id": "18189257770418803"
+          },
+          "permalink": "https://www.instagram.com/reel/DgumNtbNT7_/"
+        }
+      },
+      "publie_le": "2026-12-09T13:38"
     },
     {
       "id": "W3C056-dec@1209",
