@@ -1714,12 +1714,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Super pratique",
       "vague": "promo-decembre-mois",
-      "source": "P3C011"
+      "source": "P3C011",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072819146583480"
+          },
+          "published": {
+            "id": "17920602912541863"
+          },
+          "permalink": "https://www.instagram.com/p/DguwrJgFSwL/"
+        },
+        "facebook": {
+          "id": "122128822953486810",
+          "post_id": "1346239391904480_122128822977486810"
+        }
+      },
+      "publie_le": "2026-12-09T15:09"
     },
     {
       "id": "RV053-promo-dec@1209",
