@@ -2018,12 +2018,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Ce portefeuille a un défaut.",
       "vague": "promo-decembre-mois",
-      "source": "W3C020"
+      "source": "W3C020",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072873632583480"
+          },
+          "published": {
+            "id": "18065165408578719"
+          },
+          "permalink": "https://www.instagram.com/reel/DgvdmmVJzci/"
+        }
+      },
+      "publie_le": "2026-12-09T21:42"
     },
     {
       "id": "W3F005-dec@1209",
