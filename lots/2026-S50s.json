@@ -1680,12 +1680,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La file derrière toi va te remercier.",
       "vague": "promo-decembre-mois",
-      "source": "W3C056"
+      "source": "W3C056",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072811622583480"
+          },
+          "published": {
+            "id": "18096126542229940"
+          },
+          "permalink": "https://www.instagram.com/reel/DgurcsjpPfT/"
+        }
+      },
+      "publie_le": "2026-12-09T14:24"
     },
     {
       "id": "P3C011-dec@1209",
