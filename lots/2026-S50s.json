@@ -1540,11 +1540,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Story : Les mini sacs, c'est enfin possible.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072786245583480"
+          },
+          "published": {
+            "id": "18362977741172861"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4048271005310222083"
+        }
+      },
+      "publie_le": "2026-12-09T11:19"
     },
     {
       "id": "RV103-promo-dec@1209",
