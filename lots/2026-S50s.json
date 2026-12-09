@@ -1817,12 +1817,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Tu ne sais jamais quoi lui offrir ?",
       "vague": "promo-decembre-mois",
-      "source": "RV062-promo"
+      "source": "RV062-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072843941583480"
+          },
+          "published": {
+            "id": "17969588288983688"
+          },
+          "permalink": "https://www.instagram.com/reel/DgvAb_ZiGBs/"
+        }
+      },
+      "publie_le": "2026-12-09T17:27"
     },
     {
       "id": "W3C068-dec@1209",
