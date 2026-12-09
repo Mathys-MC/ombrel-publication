@@ -1,0 +1,47 @@
+{
+  "lot": "2026-S50v",
+  "valide_par_fondateur": true,
+  "validation": "Demande du fondateur le 2026-12-10 : poster les 2 vidéos retenues (anciennes créas Meta), une le 11/12 à 18h, l'autre le 12/12 à 18h. 100 % IA (Kling, voix de synthèse) : Instagram seul, étiquette « Infos IA ».",
+  "items": [
+    {
+      "id": "CREA-excuses-publiques",
+      "date": "2026-12-11T18:00",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/CREA-excuses-publiques.mp4"
+      ],
+      "legende": "On vous doit des excuses… 🙏\n\nOui, Le Carbone se glisse dans n'importe quelle poche. Oui, il ne fait que 1,7 cm. Oui, vos cartes sortent en éventail d'une simple pression. Et non, il n'a pas de poche à pièces : c'est justement pour ça qu'il est aussi fin.\n\n🎄 Offre de Noël : 49,90 € au lieu de 79,90 € · Stock limité\n↩️ Retours possibles sous 30 jours\n👉 Lien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "On vous doit des excuses… 🙏\n\nOui, Le Carbone se glisse dans n'importe quelle poche. Oui, il ne fait que 1,7 cm. Oui, vos cartes sortent en éventail d'une simple pression. Et non, il n'a pas de poche à pièces : c'est justement pour ça qu'il est aussi fin.\n\n🎄 Offre de Noël : 49,90 € au lieu de 79,90 € · Stock limité\n↩️ Retours possibles sous 30 jours\n👉 Lien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "ia": "oui",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "creas-meta",
+      "accroche": "Excuses publiques",
+      "vague": "creas-retenues"
+    },
+    {
+      "id": "CREA-mascottes",
+      "date": "2026-12-12T18:00",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/CREA-mascottes.mp4"
+      ],
+      "legende": "Le portefeuille classique contre Le Carbone. 🥊\n\nLui déborde et fait une bosse dans la poche. Le Carbone fait 1,7 cm, sort vos cartes en éventail d'une pression et garde vos billets à plat.\n\n🎄 Offre de Noël : 49,90 € au lieu de 79,90 € · Stock limité\n↩️ Retours possibles sous 30 jours\n👉 Lien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "legende_facebook": "Le portefeuille classique contre Le Carbone. 🥊\n\nLui déborde et fait une bosse dans la poche. Le Carbone fait 1,7 cm, sort vos cartes en éventail d'une pression et garde vos billets à plat.\n\n🎄 Offre de Noël : 49,90 € au lieu de 79,90 € · Stock limité\n↩️ Retours possibles sous 30 jours\n👉 Lien en bio.\n\n#portefeuillehomme #portecartes #minimalisme #maisonombrel",
+      "ia": "oui",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "creas-meta",
+      "accroche": "Mascottes : le classique contre Le Carbone",
+      "vague": "creas-retenues"
+    }
+  ]
+}
