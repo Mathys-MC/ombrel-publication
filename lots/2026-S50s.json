@@ -1395,12 +1395,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Les mini sacs, c'est enfin possible.",
       "vague": "promo-decembre-mois",
-      "source": "W3F004"
+      "source": "W3F004",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072770225583480"
+          },
+          "published": {
+            "id": "18121697015005779"
+          },
+          "permalink": "https://www.instagram.com/reel/DguGfHUBZ8x/"
+        }
+      },
+      "publie_le": "2026-12-09T09:01"
     },
     {
       "id": "RV112-promo-dec@1209",
