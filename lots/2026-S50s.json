@@ -2740,12 +2740,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Carte. Payé. Rangé.",
       "vague": "promo-decembre-mois",
-      "source": "W3C058"
+      "source": "W3C058",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073071692583480"
+          },
+          "published": {
+            "id": "18138050704680255"
+          },
+          "permalink": "https://www.instagram.com/reel/DgyHmmAMb_t/"
+        }
+      },
+      "publie_le": "2026-12-10T22:28"
     },
     {
       "id": "W3C070-dec@1211",
