@@ -2707,12 +2707,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "range",
       "accroche": "Il tient dans une pochette de soirée.",
       "vague": "promo-decembre-mois",
-      "source": "W3F006"
+      "source": "W3F006",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073065296583480"
+          },
+          "published": {
+            "id": "17951865807070947"
+          },
+          "permalink": "https://www.instagram.com/reel/DgyCWZKvyop/"
+        }
+      },
+      "publie_le": "2026-12-10T21:42"
     },
     {
       "id": "W3C058-dec@1210",
