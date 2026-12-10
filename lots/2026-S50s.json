@@ -2403,12 +2403,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Mes poches",
       "vague": "promo-decembre-mois",
-      "source": "P3C029"
+      "source": "P3C029",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073001369583480"
+          },
+          "published": {
+            "id": "18172878679514388"
+          },
+          "permalink": "https://www.instagram.com/p/DgxVfipkYTB/"
+        },
+        "facebook": {
+          "id": "122129040651486810",
+          "post_id": "1346239391904480_122129040675486810"
+        }
+      },
+      "publie_le": "2026-12-10T15:10"
     },
     {
       "id": "RV096-promo-dec@1210",
