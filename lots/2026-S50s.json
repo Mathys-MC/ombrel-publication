@@ -2229,11 +2229,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Story : Ton dos va te dire merci.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072962732583480"
+          },
+          "published": {
+            "id": "18173641870477550"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4048996094305588963"
+        }
+      },
+      "publie_le": "2026-12-10T11:19"
     },
     {
       "id": "RW017-dec@1210",
