@@ -2303,12 +2303,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Tu le trouves trop petit ? Vérifie ça.",
       "vague": "promo-decembre-mois",
-      "source": "W3C069"
+      "source": "W3C069",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072976229583480"
+          },
+          "published": {
+            "id": "18139222612791621"
+          },
+          "permalink": "https://www.instagram.com/reel/DgxFqDMueuH/"
+        }
+      },
+      "publie_le": "2026-12-10T12:52"
     },
     {
       "id": "RV078-promo-dec@1210",
