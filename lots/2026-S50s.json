@@ -2674,12 +2674,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "La poche arrière, c'est la pire place pour un portefeuille.",
       "vague": "promo-decembre-mois",
-      "source": "W3C032"
+      "source": "W3C032",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073060181583480"
+          },
+          "published": {
+            "id": "17961510474277384"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgx9MSug9Eh/"
+        }
+      },
+      "publie_le": "2026-12-10T20:57"
     },
     {
       "id": "W3F006-dec@1210",
