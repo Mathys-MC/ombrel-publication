@@ -2603,12 +2603,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ce que ta poche ne protège pas.",
       "vague": "promo-decembre-mois",
-      "source": "RV113-promo"
+      "source": "RV113-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073044686583480"
+          },
+          "published": {
+            "id": "18123504907951892"
+          },
+          "permalink": "https://www.instagram.com/reel/DgxyYdtB_jn/"
+        }
+      },
+      "publie_le": "2026-12-10T19:22"
     },
     {
       "id": "P3C022-dec@1210",
