@@ -2571,11 +2571,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Story : Tu dépenses plus en cafés chaque mois.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073041374583480"
+          },
+          "published": {
+            "id": "17901095397682480"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4049227674977404190"
+        }
+      },
+      "publie_le": "2026-12-10T19:00"
     },
     {
       "id": "RV113-promo-dec@1210",
