@@ -2637,12 +2637,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Appel entrant : Ta poche arrière",
       "vague": "promo-decembre-mois",
-      "source": "P3C022"
+      "source": "P3C022",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073053137583480"
+          },
+          "published": {
+            "id": "18124226426046278"
+          },
+          "permalink": "https://www.instagram.com/p/Dgx3vvpH1kk/"
+        },
+        "facebook": {
+          "id": "122129085315486810",
+          "post_id": "1346239391904480_122129085339486810"
+        }
+      },
+      "publie_le": "2026-12-10T20:09"
     },
     {
       "id": "W3C032-dec@1210",
