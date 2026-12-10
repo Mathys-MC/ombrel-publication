@@ -2084,12 +2084,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Ton dos va te dire merci.",
       "vague": "promo-decembre-mois",
-      "source": "W3C031"
+      "source": "W3C031",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072946088583480"
+          },
+          "published": {
+            "id": "18067549682797944"
+          },
+          "permalink": "https://www.instagram.com/reel/DgwrRZDBx2J/"
+        }
+      },
+      "publie_le": "2026-12-10T09:01"
     },
     {
       "id": "RV080-promo-dec@1210",
