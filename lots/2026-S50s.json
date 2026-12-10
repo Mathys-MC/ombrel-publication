@@ -2160,12 +2160,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Il ose ?",
       "vague": "promo-decembre-mois",
-      "source": "P3C013"
+      "source": "P3C013",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072953621583480"
+          },
+          "published": {
+            "id": "18107485988352276"
+          },
+          "permalink": "https://www.instagram.com/p/DgwzF_qnBfy/"
+        },
+        "facebook": {
+          "id": "122128989585486810",
+          "post_id": "1346239391904480_122128989609486810"
+        }
+      },
+      "publie_le": "2026-12-10T10:09"
     },
     {
       "id": "W3C057-dec@1210",
