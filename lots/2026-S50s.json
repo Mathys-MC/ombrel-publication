@@ -2473,12 +2473,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avant d'acheter un portefeuille, regarde ça.",
       "vague": "promo-decembre-mois",
-      "source": "W3C008"
+      "source": "W3C008",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073017299583480"
+          },
+          "published": {
+            "id": "18398207722231756"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgxf9iHhNDV/"
+        }
+      },
+      "publie_le": "2026-12-10T16:41"
     },
     {
       "id": "RV161-promo-dec@1210",
