@@ -2440,12 +2440,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Tu dépenses plus en cafés chaque mois.",
       "vague": "promo-decembre-mois",
-      "source": "RV096-promo"
+      "source": "RV096-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073008806583480"
+          },
+          "published": {
+            "id": "18656259256054876"
+          },
+          "permalink": "https://www.instagram.com/reel/DgxauXEiwmk/"
+        }
+      },
+      "publie_le": "2026-12-10T15:56"
     },
     {
       "id": "W3C008-dec@1210",
