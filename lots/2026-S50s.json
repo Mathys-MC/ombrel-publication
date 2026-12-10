@@ -2506,12 +2506,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Le coloris dit tout de toi.",
       "vague": "promo-decembre-mois",
-      "source": "RV161-promo"
+      "source": "RV161-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073025612583480"
+          },
+          "published": {
+            "id": "18105689546446460"
+          },
+          "permalink": "https://www.instagram.com/reel/DgxlQUnhs3W/"
+        }
+      },
+      "publie_le": "2026-12-10T17:28"
     },
     {
       "id": "W3C021-dec@1210",
