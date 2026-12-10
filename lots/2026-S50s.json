@@ -2118,12 +2118,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Il ne fait pas tout. Et c'est voulu.",
       "vague": "promo-decembre-mois",
-      "source": "RV080-promo"
+      "source": "RV080-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072948353583480"
+          },
+          "published": {
+            "id": "18663354652057864"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgwt9J0yVjE/"
+        },
+        "facebook": {
+          "video_id": "1182566401305270",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122128982427486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-10T09:25"
     },
     {
       "id": "P3C013-dec@1210",
