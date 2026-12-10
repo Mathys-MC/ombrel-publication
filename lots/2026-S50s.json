@@ -2369,12 +2369,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Où est encore passée ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "W3F014"
+      "source": "W3F014",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18072992531583480"
+          },
+          "published": {
+            "id": "18064331675555167"
+          },
+          "permalink": "https://www.instagram.com/reel/DgxQIkHhiaI/"
+        }
+      },
+      "publie_le": "2026-12-10T14:23"
     },
     {
       "id": "P3C029-dec@1210",
