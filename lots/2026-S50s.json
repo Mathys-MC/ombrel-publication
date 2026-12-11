@@ -3156,12 +3156,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Tu le sens quand tu t'assois ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C033"
+      "source": "W3C033",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073226996583480"
+          },
+          "published": {
+            "id": "17996674332026036"
+          },
+          "permalink": "https://www.instagram.com/reel/Dg0E5YLPipG/"
+        }
+      },
+      "publie_le": "2026-12-11T16:43"
     },
     {
       "id": "RV063-promo-dec@1211",
