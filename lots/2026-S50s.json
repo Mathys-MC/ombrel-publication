@@ -2773,12 +2773,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Il n'est pas fait pour toi si…",
       "vague": "promo-decembre-mois",
-      "source": "W3C070"
+      "source": "W3C070",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073152869583480"
+          },
+          "published": {
+            "id": "18650786299039250"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzQAJ7pCjY/"
+        }
+      },
+      "publie_le": "2026-12-11T09:00"
     },
     {
       "id": "RW018-dec@1211",
