@@ -2992,12 +2992,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Le bazar au fond du sac, on connaît.",
       "vague": "promo-decembre-mois",
-      "source": "W3F015"
+      "source": "W3F015",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073184846583480"
+          },
+          "published": {
+            "id": "18117375461578848"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzqafDOgW7/"
+        }
+      },
+      "publie_le": "2026-12-11T12:51"
     },
     {
       "id": "RV060-promo-dec@1211",
