@@ -2951,12 +2951,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Satisfaisant, non ?",
       "vague": "promo-decembre-mois",
-      "source": "RV104-promo"
+      "source": "RV104-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073178315583480"
+          },
+          "published": {
+            "id": "17873133558663416"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzlKOhi0Nc/"
+        },
+        "facebook": {
+          "video_id": "1196777083294724",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122129191185486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-11T12:05"
     },
     {
       "id": "W3F015-dec@1211",
