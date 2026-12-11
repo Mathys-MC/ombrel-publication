@@ -3320,12 +3320,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Pourquoi Pas De poche monnaie ?",
       "vague": "promo-decembre-mois",
-      "source": "P3C016"
+      "source": "P3C016",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3F007-dec@1211",
@@ -3341,12 +3342,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Regarde tout ce qui rentre dedans.",
       "vague": "promo-decembre-mois",
-      "source": "W3F007"
+      "source": "W3F007",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C071-dec@1211",
@@ -3362,12 +3364,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Attention avant de commander.",
       "vague": "promo-decembre-mois",
-      "source": "W3C071"
+      "source": "W3C071",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C010-dec@1211",
@@ -3383,12 +3386,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avoue que c'est satisfaisant.",
       "vague": "promo-decembre-mois",
-      "source": "W3C010"
+      "source": "W3C010",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C023-dec@1212",
@@ -3404,12 +3408,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Il n'est pas parfait. Mais écoute.",
       "vague": "promo-decembre-mois",
-      "source": "W3C023"
+      "source": "W3C023",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV081-promo-dec@1212",
@@ -3426,12 +3431,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "On doit te dire ce qu'il ne fait pas.",
       "vague": "promo-decembre-mois",
-      "source": "RV081-promo"
+      "source": "RV081-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3C025-dec@1212",
@@ -3448,12 +3454,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Appel entrant : Ton vieux portefeuille",
       "vague": "promo-decembre-mois",
-      "source": "P3C025"
+      "source": "P3C025",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3F016-dec@1212",
@@ -3469,12 +3476,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Trois secondes pour trouver ta carte.",
       "vague": "promo-decembre-mois",
-      "source": "W3F016"
+      "source": "W3F016",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "SM-2026-12-12-1",
@@ -3489,11 +3497,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Story : Il n'est pas parfait. Mais écoute.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV100-promo-dec@1212",
@@ -3510,12 +3519,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Tout ce qu'il te faut tient en 9,5 cm.",
       "vague": "promo-decembre-mois",
-      "source": "RV100-promo"
+      "source": "RV100-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C034-dec@1212",
@@ -3531,12 +3541,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Pourquoi les hommes abandonnent leur gros portefeuille ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C034"
+      "source": "W3C034",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV133-promo-dec@1212",
@@ -3552,12 +3563,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "prix",
       "accroche": "Ce que tu paies vraiment pour un porte-cartes de marque.",
       "vague": "promo-decembre-mois",
-      "source": "RV133-promo"
+      "source": "RV133-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C060-dec@1212",
@@ -3573,12 +3585,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La carte du magasin ? Déjà sortie.",
       "vague": "promo-decembre-mois",
-      "source": "W3C060"
+      "source": "W3C060",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3F011-dec@1212",
@@ -3595,12 +3608,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Dans mon mini sac",
       "vague": "promo-decembre-mois",
-      "source": "P3F011"
+      "source": "P3F011",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV087-promo-dec@1212",
@@ -3616,12 +3630,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Il y a ceux qui fouillent. Et les autres.",
       "vague": "promo-decembre-mois",
-      "source": "RV087-promo"
+      "source": "RV087-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C072-dec@1212",
@@ -3637,12 +3652,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "On va sûrement perdre des ventes avec cette vidéo.",
       "vague": "promo-decembre-mois",
-      "source": "W3C072"
+      "source": "W3C072",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV162-promo-dec@1212",
@@ -3658,12 +3674,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Orange ou noir ? Dis-le en commentaire.",
       "vague": "promo-decembre-mois",
-      "source": "RV162-promo"
+      "source": "RV162-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3F008-dec@1212",
@@ -3679,12 +3696,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Mini, mais tout rentre.",
       "vague": "promo-decembre-mois",
-      "source": "W3F008"
+      "source": "W3F008",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "SM-2026-12-12-2",
@@ -3699,11 +3717,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "identite",
       "accroche": "Story : Il y a ceux qui fouillent. Et les autres.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV114-promo-dec@1212",
@@ -3719,12 +3738,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "rfid",
       "accroche": "Ta carte sans contact, elle est protégée ?",
       "vague": "promo-decembre-mois",
-      "source": "RV114-promo"
+      "source": "RV114-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3C030-dec@1212",
@@ -3741,12 +3761,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Avant de partir",
       "vague": "promo-decembre-mois",
-      "source": "P3C030"
+      "source": "P3C030",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C011-dec@1212",
@@ -3762,12 +3783,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "On nous demande souvent comment il marche.",
       "vague": "promo-decembre-mois",
-      "source": "W3C011"
+      "source": "W3C011",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C024-dec@1212",
@@ -3783,12 +3805,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "C'est la question qu'on nous pose tout le temps.",
       "vague": "promo-decembre-mois",
-      "source": "W3C024"
+      "source": "W3C024",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C035-dec@1212",
@@ -3804,12 +3827,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Au volant, tu le sens encore ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C035"
+      "source": "W3C035",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3F017-dec@1213",
@@ -3825,12 +3849,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Ta carte de transport, du premier coup.",
       "vague": "promo-decembre-mois",
-      "source": "W3F017"
+      "source": "W3F017",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV097-promo-dec@1213",
@@ -3847,12 +3872,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Tu le sens encore quand tu t'assois ?",
       "vague": "promo-decembre-mois",
-      "source": "RV097-promo"
+      "source": "RV097-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3C026-dec@1213",
@@ -3869,12 +3895,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "couleurs",
       "accroche": "Appel entrant : Ton style",
       "vague": "promo-decembre-mois",
-      "source": "P3C026"
+      "source": "P3C026",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C061-dec@1213",
@@ -3890,12 +3917,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fais partie de quelle équipe ?",
       "vague": "promo-decembre-mois",
-      "source": "W3C061"
+      "source": "W3C061",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "SM-2026-12-13-1",
@@ -3910,11 +3938,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Story : Ta carte de transport, du premier coup.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV082-promo-dec@1213",
@@ -3931,12 +3960,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Tu fouilles encore pour ta carte ?",
       "vague": "promo-decembre-mois",
-      "source": "RV082-promo"
+      "source": "RV082-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C073-dec@1213",
@@ -3952,12 +3982,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Les trois cas où il ne te servira à rien.",
       "vague": "promo-decembre-mois",
-      "source": "W3C073"
+      "source": "W3C073",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RW023-dec@1213",
@@ -3973,12 +4004,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "monnaie",
       "accroche": "Ton appoint, toujours sous la main.",
       "vague": "promo-decembre-mois",
-      "source": "RW023"
+      "source": "RW023",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C012-dec@1213",
@@ -3994,12 +4026,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "Tout ce qu'il te faut tient en neuf centimètres et demi.",
       "vague": "promo-decembre-mois",
-      "source": "W3C012"
+      "source": "W3C012",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3C045-dec@1213",
@@ -4016,12 +4049,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "minimal",
       "accroche": "Tout ce qu'il te faut",
       "vague": "promo-decembre-mois",
-      "source": "P3C045"
+      "source": "P3C045",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV088-promo-dec@1213",
@@ -4037,12 +4071,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Le cadeau qu'il ne s'achètera jamais lui-même.",
       "vague": "promo-decembre-mois",
-      "source": "RV088-promo"
+      "source": "RV088-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3F009-dec@1213",
@@ -4058,12 +4093,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "range",
       "accroche": "Le portefeuille des petits sacs.",
       "vague": "promo-decembre-mois",
-      "source": "W3F009"
+      "source": "W3F009",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV091-promo-dec@1213",
@@ -4079,12 +4115,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Ouvre ton portefeuille. Maintenant.",
       "vague": "promo-decembre-mois",
-      "source": "RV091-promo"
+      "source": "RV091-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C025-dec@1213",
@@ -4100,12 +4137,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "Si tu paies surtout par carte, écoute bien.",
       "vague": "promo-decembre-mois",
-      "source": "W3C025"
+      "source": "W3C025",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "SM-2026-12-13-2",
@@ -4120,11 +4158,12 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "cadeau",
       "accroche": "Story : Le cadeau qu'il ne s'achètera jamais lui-même.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "RV106-promo-dec@1213",
@@ -4140,12 +4179,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "objection",
       "accroche": "Et les billets, alors ?",
       "vague": "promo-decembre-mois",
-      "source": "RV106-promo"
+      "source": "RV106-promo",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "P3F009-dec@1213",
@@ -4162,12 +4202,13 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Appel entrant : Ton sac",
       "vague": "promo-decembre-mois",
-      "source": "P3F009"
+      "source": "P3F009",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C036-dec@1213",
@@ -4183,12 +4224,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "dos",
       "accroche": "Ton portefeuille a fait son temps.",
       "vague": "promo-decembre-mois",
-      "source": "W3C036"
+      "source": "W3C036",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C062-dec@1213",
@@ -4204,12 +4246,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Le pire moment de ta journée, c'est celui-là.",
       "vague": "promo-decembre-mois",
-      "source": "W3C062"
+      "source": "W3C062",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     },
     {
       "id": "W3C074-dec@1213",
@@ -4225,12 +4268,13 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "annule",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Tu vas le détester si…",
       "vague": "promo-decembre-mois",
-      "source": "W3C074"
+      "source": "W3C074",
+      "annule_pourquoi": "changement de mode (11/12) : on arrête les anciennes créatives/vidéos, 4 posts par jour avec de nouvelles créatives"
     }
   ]
 }
