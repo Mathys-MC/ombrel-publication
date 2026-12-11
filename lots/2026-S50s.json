@@ -2886,12 +2886,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "demo",
       "accroche": "C'est le portefeuille qu'on oublie dans sa poche.",
       "vague": "promo-decembre-mois",
-      "source": "W3C009"
+      "source": "W3C009",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073167794583480"
+          },
+          "published": {
+            "id": "18119220215147949"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzdSq6A3Mk/"
+        }
+      },
+      "publie_le": "2026-12-11T10:57"
     },
     {
       "id": "SM-2026-12-11-1",
