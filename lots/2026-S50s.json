@@ -3025,12 +3025,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "assis",
       "accroche": "Pourquoi ta poche arrière est déformée ?",
       "vague": "promo-decembre-mois",
-      "source": "RV060-promo"
+      "source": "RV060-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073192901583480"
+          },
+          "published": {
+            "id": "18133235974868304"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzvxlzKqBG/"
+        }
+      },
+      "publie_le": "2026-12-11T13:38"
     },
     {
       "id": "W3C022-dec@1211",
