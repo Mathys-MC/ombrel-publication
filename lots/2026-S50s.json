@@ -3254,11 +3254,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "Story : La file derrière toi te remerciera.",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073252460583480"
+          },
+          "published": {
+            "id": "18101264186133231"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4049952360984239470"
+        }
+      },
+      "publie_le": "2026-12-11T18:59"
     },
     {
       "id": "RV069-promo-dec@1211",
