@@ -2849,12 +2849,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "sac",
       "accroche": "Fini le bazar",
       "vague": "promo-decembre-mois",
-      "source": "P3F007"
+      "source": "P3F007",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073162382583480"
+          },
+          "published": {
+            "id": "17873532279659061"
+          },
+          "permalink": "https://www.instagram.com/p/DgzX9SYm-V7/"
+        },
+        "facebook": {
+          "id": "122129172387486810",
+          "post_id": "1346239391904480_122129172411486810"
+        }
+      },
+      "publie_le": "2026-12-11T10:10"
     },
     {
       "id": "W3C009-dec@1211",
