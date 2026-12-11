@@ -3058,12 +3058,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "oui",
       "accroche": "On a un aveu à faire.",
       "vague": "promo-decembre-mois",
-      "source": "W3C022"
+      "source": "W3C022",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073202420583480"
+          },
+          "published": {
+            "id": "18089753888324465"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgz1AIxJ7e7/"
+        }
+      },
+      "publie_le": "2026-12-11T14:24"
     },
     {
       "id": "P3C023-dec@1211",
