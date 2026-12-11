@@ -2807,12 +2807,32 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "croco",
       "theme": "cadeau",
       "accroche": "Idée cadeau pour ta sœur : trouvée.",
       "vague": "promo-decembre-mois",
-      "source": "RW018"
+      "source": "RW018",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073156649583480"
+          },
+          "published": {
+            "id": "18118998104160093"
+          },
+          "permalink": "https://www.instagram.com/reel/DgzSsczIi0d/"
+        },
+        "facebook": {
+          "video_id": "1823813495400950",
+          "finish": {
+            "success": true,
+            "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+            "post_id": "122129166789486810"
+          }
+        }
+      },
+      "publie_le": "2026-12-11T09:24"
     },
     {
       "id": "P3F007-dec@1211",
