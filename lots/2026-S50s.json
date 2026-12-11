@@ -3123,12 +3123,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "caisse",
       "accroche": "La file derrière toi te remerciera.",
       "vague": "promo-decembre-mois",
-      "source": "RV054-promo"
+      "source": "RV054-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073220342583480"
+          },
+          "published": {
+            "id": "18124882331068186"
+          },
+          "permalink": "https://www.instagram.com/reel/Dgz_i7Up15U/"
+        }
+      },
+      "publie_le": "2026-12-11T15:56"
     },
     {
       "id": "W3C033-dec@1211",
