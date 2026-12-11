@@ -3286,12 +3286,24 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "perte",
       "accroche": "Combien de temps tu vas encore le supporter ?",
       "vague": "promo-decembre-mois",
-      "source": "RV069-promo"
+      "source": "RV069-promo",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073255817583480"
+          },
+          "published": {
+            "id": "17970536625236863"
+          },
+          "permalink": "https://www.instagram.com/reel/Dg0XJ9DyF4e/"
+        }
+      },
+      "publie_le": "2026-12-11T19:22"
     },
     {
       "id": "P3C016-dec@1211",
