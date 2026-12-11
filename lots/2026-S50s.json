@@ -2918,11 +2918,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "contre",
       "accroche": "Story : Il n'est pas fait pour toi si…",
-      "vague": "promo-decembre-mois"
+      "vague": "promo-decembre-mois",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073171058583480"
+          },
+          "published": {
+            "id": "18146175244716162"
+          },
+          "permalink": "https://www.instagram.com/stories/maison.ombrel/4049720219471342720"
+        }
+      },
+      "publie_le": "2026-12-11T11:18"
     },
     {
       "id": "RV104-promo-dec@1211",
