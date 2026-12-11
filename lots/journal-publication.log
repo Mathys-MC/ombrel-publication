@@ -1204,3 +1204,4 @@
 2026-12-11T15:09:36 2026-S50s.json P3C023-dec@1211 {'instagram': 'erreur : {"message": "Media ID is not available", "type": "OAuthException", "code": 9007, "error_subcode": 2207027, "is_transient": false, "error_user_title": "Cannot Publish", "error_user_msg": "The media is ', 'facebook': 'ok'}
 2026-12-11T15:56:12 2026-S50s.json RV054-promo-dec@1211 {'instagram': 'https://www.instagram.com/reel/Dgz_i7Up15U/'}
 2026-12-11T16:43:11 2026-S50s.json W3C033-dec@1211 {'instagram': 'https://www.instagram.com/reel/Dg0E5YLPipG/'}
+2026-12-11T17:28:03 2026-S50s.json RV063-promo-dec@1211 {'instagram': 'https://www.instagram.com/reel/Dg0KCUShFj3/'}
