@@ -94,12 +94,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Une pression, et tes cartes sortent en éventail.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C01"
+      "source": "C01",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073421453583480"
+          },
+          "published": {
+            "id": "18207490471331180"
+          },
+          "permalink": "https://www.instagram.com/p/Dg2d9sNFJwf/"
+        },
+        "facebook": {
+          "id": "122129390859486810",
+          "post_id": "1346239391904480_122129390889486810"
+        }
+      },
+      "publie_le": "2026-12-12T15:00"
     },
     {
       "id": "CREA-F03@1213",
