@@ -56,12 +56,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Fin. Cartes en éventail. Billets à plat.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F02"
+      "source": "F02",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073391750583480"
+          },
+          "published": {
+            "id": "18107678849636984"
+          },
+          "permalink": "https://www.instagram.com/p/Dg2JcGOFNyA/"
+        },
+        "facebook": {
+          "id": "122129365437486810",
+          "post_id": "1346239391904480_122129365461486810"
+        }
+      },
+      "publie_le": "2026-12-12T12:01"
     },
     {
       "id": "CREA-C01@1212",
