@@ -18,12 +18,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Pourquoi changer de portefeuille ? On a fait la liste.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F01"
+      "source": "F01",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073368011583480"
+          },
+          "published": {
+            "id": "18022429976964190"
+          },
+          "permalink": "https://www.instagram.com/p/Dg10yJSEbL3/"
+        },
+        "facebook": {
+          "id": "122129338041486810",
+          "post_id": "1346239391904480_122129338065486810"
+        }
+      },
+      "publie_le": "2026-12-12T09:00"
     },
     {
       "id": "CREA-F02@1212",
