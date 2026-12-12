@@ -1,0 +1,27 @@
+{
+  "lot": "2026-S50n",
+  "valide_par_fondateur": true,
+  "validation": "Demande du fondateur le 2026-12-12 : poster la vidéo native (restaurant, Thomas), dernière version v5. 100 % IA : Instagram seul, étiquette « Infos IA ».",
+  "items": [
+    {
+      "id": "CREA-native-thomas-v5",
+      "date": "2026-12-12T18:53",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/CREA-native-thomas-v5.mp4"
+      ],
+      "legende": "Thomas, 38 ans, et son portefeuille qui ne ferme plus.\n\nUne histoire en vidéo : de la poche qui déborde au Carbone, 1,7 cm, qui se fait oublier.\n\n🎬 Vidéo réalisée avec l'IA (personnage et scènes fictifs).\n\nLe Carbone · 10 × 7 × 1,7 cm · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 € au lieu de 79,90 €\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#maisonombrel #portefeuillehomme #portefeuillefin #slimwallet #minimalisme",
+      "legende_facebook": "Thomas, 38 ans, et son portefeuille qui ne ferme plus.\n\nUne histoire en vidéo : de la poche qui déborde au Carbone, 1,7 cm, qui se fait oublier.\n\n🎬 Vidéo réalisée avec l'IA (personnage et scènes fictifs).\n\nLe Carbone · 10 × 7 × 1,7 cm · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 € au lieu de 79,90 €\nLivraison offerte en France, 6 à 14 jours ouvrés.\n\nLien en bio.\n\n#maisonombrel #portefeuillehomme #portefeuillefin #slimwallet #minimalisme",
+      "ia": "oui",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "native-thomas",
+      "accroche": "Thomas, 38 ans (native, restaurant)",
+      "vague": "creas-retenues"
+    }
+  ]
+}
