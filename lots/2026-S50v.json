@@ -49,11 +49,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-meta",
       "accroche": "Mascottes : le classique contre Le Carbone",
-      "vague": "creas-retenues"
+      "vague": "creas-retenues",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073451972583480"
+          },
+          "published": {
+            "id": "18000122379113886"
+          },
+          "permalink": "https://www.instagram.com/reel/Dg2ynCqBB-I/"
+        }
+      },
+      "publie_le": "2026-12-12T18:01"
     }
   ]
 }
