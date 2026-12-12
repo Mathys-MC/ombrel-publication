@@ -17,11 +17,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "native-thomas",
       "accroche": "Thomas, 38 ans (native, restaurant)",
-      "vague": "creas-retenues"
+      "vague": "creas-retenues",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073458014583480"
+          },
+          "published": {
+            "id": "18133100360304043"
+          },
+          "permalink": "https://www.instagram.com/reel/Dg24qLgBUs_/"
+        }
+      },
+      "publie_le": "2026-12-12T18:53"
     }
   ]
 }
