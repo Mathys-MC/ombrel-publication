@@ -246,12 +246,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Ancien moi, nouveau moi.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F05"
+      "source": "F05",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073655507583480"
+          },
+          "published": {
+            "id": "18121971461117710"
+          },
+          "permalink": "https://www.instagram.com/p/Dg5XdVnFLbR/"
+        },
+        "facebook": {
+          "id": "122129696133486810",
+          "post_id": "1346239391904480_122129696157486810"
+        }
+      },
+      "publie_le": "2026-12-13T18:01"
     }
   ]
 }
