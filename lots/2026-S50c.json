@@ -208,12 +208,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "1,7 cm d'épaisseur.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C02"
+      "source": "C02",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073624541583480"
+          },
+          "published": {
+            "id": "17889595788625482"
+          },
+          "permalink": "https://www.instagram.com/p/Dg5Cy-qEYG2/"
+        },
+        "facebook": {
+          "id": "122129630973486810",
+          "post_id": "1346239391904480_122129630997486810"
+        }
+      },
+      "publie_le": "2026-12-13T15:00"
     },
     {
       "id": "CREA-F05@1213",
