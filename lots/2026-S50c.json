@@ -170,12 +170,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Portefeuille classique contre le Carbone, version tableau blanc.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F04"
+      "source": "F04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073593248583480"
+          },
+          "published": {
+            "id": "18125133550955392"
+          },
+          "permalink": "https://www.instagram.com/p/Dg4uJmBFnD2/"
+        },
+        "facebook": {
+          "id": "122129611401486810",
+          "post_id": "1346239391904480_122129611425486810"
+        }
+      },
+      "publie_le": "2026-12-13T12:00"
     },
     {
       "id": "CREA-C02@1213",
