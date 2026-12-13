@@ -132,12 +132,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "N'achetez pas le Carbone si vous voulez une poche à pièces, si vous aimez la bosse ou si vous avez besoin de 15 cartes sur vous.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F03"
+      "source": "F03",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073570307583480"
+          },
+          "published": {
+            "id": "18121710266019673"
+          },
+          "permalink": "https://www.instagram.com/p/Dg4ZpNZlskB/"
+        },
+        "facebook": {
+          "id": "122129593197486810",
+          "post_id": "1346239391904480_122129593221486810"
+        }
+      },
+      "publie_le": "2026-12-13T09:01"
     },
     {
       "id": "CREA-F04@1213",
