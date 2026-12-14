@@ -18,12 +18,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "FLASH INFO (avec un peu d'humour) : la bosse dans la poche arrière n'a plus de raison d'être.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F06"
+      "source": "F06",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073778573583480"
+          },
+          "published": {
+            "id": "17922046611259756"
+          },
+          "permalink": "https://www.instagram.com/p/Dg6-Xk9Fd7b/"
+        },
+        "facebook": {
+          "id": "122129817075486810",
+          "post_id": "1346239391904480_122129817183486810"
+        }
+      },
+      "publie_le": "2026-12-14T09:00"
     },
     {
       "id": "CREA-C03@1214",
