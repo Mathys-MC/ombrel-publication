@@ -132,12 +132,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Tu cherches un portefeuille ultra fin qui tient en poche avant ?",
       "vague": "creas-style-meta-et-formats",
-      "source": "F08"
+      "source": "F08",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073860335583480"
+          },
+          "published": {
+            "id": "18075901100499240"
+          },
+          "permalink": "https://www.instagram.com/p/Dg78KD3Gkfm/"
+        },
+        "facebook": {
+          "id": "122129889135486810",
+          "post_id": "1346239391904480_122129889165486810"
+        }
+      },
+      "publie_le": "2026-12-14T18:00"
     },
     {
       "id": "CREA-C04@1215",
