@@ -18,11 +18,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-meta-actuelles",
       "accroche": "Lâche ton vieux portefeuille",
-      "vague": "creas-meta-actuelles"
+      "vague": "creas-meta-actuelles",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073813274583480"
+          },
+          "published": {
+            "id": "18153183460536303"
+          },
+          "permalink": "https://www.instagram.com/p/Dg7dUMNG-10/"
+        },
+        "facebook": {
+          "id": "122129849607486810",
+          "post_id": "1346239391904480_122129849637486810"
+        }
+      },
+      "publie_le": "2026-12-14T13:30"
     },
     {
       "id": "CREA-code-ombrel10",
