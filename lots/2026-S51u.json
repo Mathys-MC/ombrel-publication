@@ -17,11 +17,23 @@
         "instagram"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "ugc-train",
       "accroche": "UGC train (personnage IA)",
-      "vague": "creas-retenues"
+      "vague": "creas-retenues",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073798688583480"
+          },
+          "published": {
+            "id": "18196383862409526"
+          },
+          "permalink": "https://www.instagram.com/reel/Dg7QVt-h0KS/"
+        }
+      },
+      "publie_le": "2026-12-14T11:37"
     }
   ]
 }
