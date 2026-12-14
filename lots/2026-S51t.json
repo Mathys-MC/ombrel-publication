@@ -1,0 +1,49 @@
+{
+  "lot": "2026-S51t",
+  "valide_par_fondateur": true,
+  "validation": "Demande du fondateur le 2026-12-14 : programmer aussi ses 2 créas actuelles sur Meta, le tableau comparatif (14/12 13h30) et le code OMBREL10 (15/12 13h30). Code OMBREL10 vérifié actif jusqu'au 31/12 dans Shopify.",
+  "items": [
+    {
+      "id": "CREA-tableau-comparatif",
+      "date": "2026-12-14T13:30",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/CREA-tableau-comparatif.jpg"
+      ],
+      "legende": "Lâche ton vieux portefeuille. 👋\n\n🎄 Offre de Noël : Le Carbone est en promotion, 49,90 € au lieu de 79,90 €.\n\nContrairement à un portefeuille classique, Le Carbone ne fait pas de bosse :\n💳 Tes cartes sortent en éventail d'une simple pression\n💶 8 à 10 cartes à l'aise, billets à plat\n🛡️ Protection RFID incluse sur cette référence\n👖 1,7 cm à vide : il se glisse dans la poche avant\n❌ Pas de poche à monnaie : c'est ce qui le garde aussi fin\n\n👉 Lien en bio\n\n🚚 Livraison offerte en France (6 à 14 jours ouvrés)\n↩️ 30 jours pour le retourner\n\n#maisonombrel #portefeuillehomme #portefeuillefin #slimwallet #minimalisme",
+      "legende_facebook": "Lâche ton vieux portefeuille. 👋\n\n🎄 Offre de Noël : Le Carbone est en promotion, 49,90 € au lieu de 79,90 €.\n\nContrairement à un portefeuille classique, Le Carbone ne fait pas de bosse :\n💳 Tes cartes sortent en éventail d'une simple pression\n💶 8 à 10 cartes à l'aise, billets à plat\n🛡️ Protection RFID incluse sur cette référence\n👖 1,7 cm à vide : il se glisse dans la poche avant\n❌ Pas de poche à monnaie : c'est ce qui le garde aussi fin\n\n👉 Commande Le Carbone juste ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=creas-meta-organique&utm_content=tableau\n\n🚚 Livraison offerte en France (6 à 14 jours ouvrés)\n↩️ 30 jours pour le retourner",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "creas-meta-actuelles",
+      "accroche": "Lâche ton vieux portefeuille",
+      "vague": "creas-meta-actuelles"
+    },
+    {
+      "id": "CREA-code-ombrel10",
+      "date": "2026-12-15T13:30",
+      "type": "photo",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/images/CREA-code-ombrel10.jpg"
+      ],
+      "legende": "Une bosse dans la poche ? ❌\n\n🎄 Offre de Noël : Le Carbone est en promotion, 49,90 € au lieu de 79,90 €.\n🏷️ En plus, -10 % supplémentaires avec le code OMBREL10, à saisir au paiement (jusqu'au 31 décembre).\n\nLe Carbone se glisse discrètement dans n'importe quelle poche :\n💳 Tes cartes sortent en éventail d'une simple pression\n💶 8 à 10 cartes à l'aise, billets à plat\n🛡️ Protection RFID incluse sur cette référence\n👖 1,7 cm à vide : il se glisse dans la poche avant\n❌ Pas de poche à monnaie : c'est ce qui le garde aussi fin\n\n👉 Lien en bio\n\n🚚 Livraison offerte en France (6 à 14 jours ouvrés)\n↩️ 30 jours pour le retourner\n\n#maisonombrel #portefeuillehomme #bonplan #codepromo #portecartes",
+      "legende_facebook": "Une bosse dans la poche ? ❌\n\n🎄 Offre de Noël : Le Carbone est en promotion, 49,90 € au lieu de 79,90 €.\n🏷️ En plus, -10 % supplémentaires avec le code OMBREL10, à saisir au paiement (jusqu'au 31 décembre).\n\nLe Carbone se glisse discrètement dans n'importe quelle poche :\n💳 Tes cartes sortent en éventail d'une simple pression\n💶 8 à 10 cartes à l'aise, billets à plat\n🛡️ Protection RFID incluse sur cette référence\n👖 1,7 cm à vide : il se glisse dans la poche avant\n❌ Pas de poche à monnaie : c'est ce qui le garde aussi fin\n\n👉 Commande Le Carbone juste ici : https://maison-ombrel.com/products/portefeuille-homme-rfid-texture-carbone?utm_source=facebook&utm_medium=organic&utm_campaign=creas-meta-organique&utm_content=code-ombrel10\n\n🚚 Livraison offerte en France (6 à 14 jours ouvrés)\n↩️ 30 jours pour le retourner",
+      "ia": "non",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "creas-meta-actuelles",
+      "accroche": "-10 % avec le code OMBREL10",
+      "vague": "creas-meta-actuelles"
+    }
+  ]
+}
