@@ -94,12 +94,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "En cas de poche qui déborde, briser la vitre. 🧯",
       "vague": "creas-style-meta-et-formats",
-      "source": "F07"
+      "source": "F07",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073828736583480"
+          },
+          "published": {
+            "id": "18139577923761531"
+          },
+          "permalink": "https://www.instagram.com/p/Dg7noIpG_Py/"
+        },
+        "facebook": {
+          "id": "122129862417486810",
+          "post_id": "1346239391904480_122129862441486810"
+        }
+      },
+      "publie_le": "2026-12-14T15:01"
     },
     {
       "id": "CREA-F08@1214",
