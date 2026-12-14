@@ -1,0 +1,27 @@
+{
+  "lot": "2026-S51u",
+  "valide_par_fondateur": true,
+  "validation": "Demande du fondateur le 2026-12-14 : poster maintenant la vidéo UGC train (06-medias/creas-meta/00_A-PUBLIER/1_UGC-train_leger.mp4). 100 % IA : Instagram seul, étiquette « Infos IA ».",
+  "items": [
+    {
+      "id": "CREA-ugc-train",
+      "date": "2026-12-14T11:37",
+      "type": "reel",
+      "medias": [
+        "https://mathys-mc.github.io/ombrel-medias/reels/CREA-ugc-train.mp4"
+      ],
+      "legende": "Un train bondé. Un gros portefeuille. Une poche arrière.\n\nTu vois le problème. 👀\n\nLe Carbone, c'est 9 cartes dans ta poche avant. Une pression, elles sortent.\n\n🎬 Vidéo réalisée avec l'IA (personnage et scènes fictifs).\n\nLe Carbone · 10 × 7 × 1,7 cm · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 € au lieu de 79,90 €\nLivraison offerte en France, 6 à 14 jours ouvrés.\n↩️ 30 jours pour le retourner\n\nLien en bio.\n\n#maisonombrel #portefeuillehomme #portefeuillefin #slimwallet #minimalisme",
+      "legende_facebook": "Un train bondé. Un gros portefeuille. Une poche arrière.\n\nTu vois le problème. 👀\n\nLe Carbone, c'est 9 cartes dans ta poche avant. Une pression, elles sortent.\n\n🎬 Vidéo réalisée avec l'IA (personnage et scènes fictifs).\n\nLe Carbone · 10 × 7 × 1,7 cm · protection RFID intégrée, vérifiée sur cette référence · 9 coloris · 49,90 € au lieu de 79,90 €\nLivraison offerte en France, 6 à 14 jours ouvrés.\n↩️ 30 jours pour le retourner\n\nLien en bio.\n\n#maisonombrel #portefeuillehomme #portefeuillefin #slimwallet #minimalisme",
+      "ia": "oui",
+      "plateformes": [
+        "instagram"
+      ],
+      "trial": false,
+      "statut": "a_publier",
+      "produit": "carbone",
+      "theme": "ugc-train",
+      "accroche": "UGC train (personnage IA)",
+      "vague": "creas-retenues"
+    }
+  ]
+}
