@@ -170,12 +170,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Tes billets restent à plat.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C04"
+      "source": "C04",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073965431583480"
+          },
+          "published": {
+            "id": "17953165965358450"
+          },
+          "permalink": "https://www.instagram.com/p/Dg9jPc9Eaj1/"
+        },
+        "facebook": {
+          "id": "122129982807486810",
+          "post_id": "1346239391904480_122129982831486810"
+        }
+      },
+      "publie_le": "2026-12-15T09:01"
     },
     {
       "id": "CREA-F09@1215",
