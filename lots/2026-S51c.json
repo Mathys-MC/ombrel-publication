@@ -208,12 +208,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Le problème : une bosse dans la poche, des cartes perdues au fond.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F09"
+      "source": "F09",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18073991015583480"
+          },
+          "published": {
+            "id": "18121154072009239"
+          },
+          "permalink": "https://www.instagram.com/p/Dg931KZEcDN/"
+        },
+        "facebook": {
+          "id": "122130010329486810",
+          "post_id": "1346239391904480_122130010371486810"
+        }
+      },
+      "publie_le": "2026-12-15T12:01"
     },
     {
       "id": "CREA-F10@1215",
