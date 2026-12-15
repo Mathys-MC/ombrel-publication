@@ -246,12 +246,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Notice du Carbone. Effets secondaires possibles : poche arrière enfin plate, cartes qui sortent en éventail, billets à plat, et envie de ne plus changer de portefeuille. 😄",
       "vague": "creas-style-meta-et-formats",
-      "source": "F10"
+      "source": "F10",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074015192583480"
+          },
+          "published": {
+            "id": "18432110812155583"
+          },
+          "permalink": "https://www.instagram.com/p/Dg-MYzFIN8C/"
+        },
+        "facebook": {
+          "id": "122130035445486810",
+          "post_id": "1346239391904480_122130035469486810"
+        }
+      },
+      "publie_le": "2026-12-15T15:00"
     },
     {
       "id": "CREA-C05@1215",
