@@ -55,11 +55,27 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-meta-actuelles",
       "accroche": "-10 % avec le code OMBREL10",
-      "vague": "creas-meta-actuelles"
+      "vague": "creas-meta-actuelles",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074002277583480"
+          },
+          "published": {
+            "id": "18122527301019739"
+          },
+          "permalink": "https://www.instagram.com/p/Dg-CH07oBqo/"
+        },
+        "facebook": {
+          "id": "122130021639486810",
+          "post_id": "1346239391904480_122130021663486810"
+        }
+      },
+      "publie_le": "2026-12-15T13:31"
     }
   ]
 }
