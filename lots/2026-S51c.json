@@ -436,12 +436,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Le Carbone en croquis : 10 × 7 cm, 1,7 cm d'épaisseur.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F13"
+      "source": "F13",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074230892583480"
+          },
+          "published": {
+            "id": "17889955959511490"
+          },
+          "permalink": "https://www.instagram.com/p/DhBFwQ5kYGc/"
+        },
+        "facebook": {
+          "id": "122130245193486810",
+          "post_id": "1346239391904480_122130245217486810"
+        }
+      },
+      "publie_le": "2026-12-16T18:00"
     },
     {
       "id": "CREA-F14@1217",
