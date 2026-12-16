@@ -322,12 +322,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Pack duo : 2 Carbone pour 89 € au lieu de 99,80 €.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F11"
+      "source": "F11",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074149397583480"
+          },
+          "published": {
+            "id": "18405348334202171"
+          },
+          "permalink": "https://www.instagram.com/p/DhAH_d5G8G6/"
+        },
+        "facebook": {
+          "id": "122130162189486810",
+          "post_id": "1346239391904480_122130162213486810"
+        }
+      },
+      "publie_le": "2026-12-16T09:00"
     },
     {
       "id": "CREA-F12@1216",
