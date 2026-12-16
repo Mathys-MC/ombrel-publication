@@ -398,12 +398,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Protection RFID intégrée, vérifiée sur cette référence.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C06"
+      "source": "C06",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074197403583480"
+          },
+          "published": {
+            "id": "18059426915592616"
+          },
+          "permalink": "https://www.instagram.com/p/DhAxPYblj83/"
+        },
+        "facebook": {
+          "id": "122130208881486810",
+          "post_id": "1346239391904480_122130208905486810"
+        }
+      },
+      "publie_le": "2026-12-16T15:01"
     },
     {
       "id": "CREA-F13@1216",
