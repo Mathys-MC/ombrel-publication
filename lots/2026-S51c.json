@@ -550,12 +550,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Si on t'écrivait un e-mail pour te parler du Carbone, ce serait celui-ci.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F15"
+      "source": "F15",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074375474583480"
+          },
+          "published": {
+            "id": "18198671875358756"
+          },
+          "permalink": "https://www.instagram.com/p/DhDWAx2Efh6/"
+        },
+        "facebook": {
+          "id": "122130382335486810",
+          "post_id": "1346239391904480_122130382425486810"
+        }
+      },
+      "publie_le": "2026-12-17T15:01"
     },
     {
       "id": "CREA-F16@1217",
