@@ -474,12 +474,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Astuce 101 : range tes cartes par ordre d'usage, la plus utilisée devant.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F14"
+      "source": "F14",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074331626583480"
+          },
+          "published": {
+            "id": "18119012009155520"
+          },
+          "permalink": "https://www.instagram.com/p/DhCs1wRGxn1/"
+        },
+        "facebook": {
+          "id": "122130328353486810",
+          "post_id": "1346239391904480_122130328377486810"
+        }
+      },
+      "publie_le": "2026-12-17T09:01"
     },
     {
       "id": "CREA-C07@1217",
