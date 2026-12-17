@@ -512,12 +512,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Ce que tu gardes dans ton portefeuille… et ce qui sert vraiment.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C07"
+      "source": "C07",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074350160583480"
+          },
+          "published": {
+            "id": "17878135311601677"
+          },
+          "permalink": "https://www.instagram.com/p/DhDBZPJlR-f/"
+        },
+        "facebook": {
+          "id": "122130347559486810",
+          "post_id": "1346239391904480_122130347583486810"
+        }
+      },
+      "publie_le": "2026-12-17T12:00"
     },
     {
       "id": "CREA-F15@1217",
