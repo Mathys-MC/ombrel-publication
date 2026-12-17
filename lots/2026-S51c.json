@@ -588,12 +588,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Quand tu sors ton portefeuille et que tout s'écroule. 😅",
       "vague": "creas-style-meta-et-formats",
-      "source": "F16"
+      "source": "F16",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074402726583480"
+          },
+          "published": {
+            "id": "18114139808244664"
+          },
+          "permalink": "https://www.instagram.com/p/DhDqkrwGlRO/"
+        },
+        "facebook": {
+          "id": "122130409395486810",
+          "post_id": "1346239391904480_122130409419486810"
+        }
+      },
+      "publie_le": "2026-12-17T18:00"
     },
     {
       "id": "CREA-C08@1218",
