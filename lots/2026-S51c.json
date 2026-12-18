@@ -740,12 +740,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Offre spéciale : le Carbone à 49,90 € au lieu de 79,90 €.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C09"
+      "source": "C09",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074599691583480"
+          },
+          "published": {
+            "id": "18039690305671239"
+          },
+          "permalink": "https://www.instagram.com/p/DhGPZAekTmh/"
+        },
+        "facebook": {
+          "id": "122130578979486810",
+          "post_id": "1346239391904480_122130579003486810"
+        }
+      },
+      "publie_le": "2026-12-18T18:00"
     },
     {
       "id": "CREA-F19@1219",
