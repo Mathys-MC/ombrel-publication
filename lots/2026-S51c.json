@@ -664,12 +664,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Tier list des portefeuilles. Notre avis, bien sûr : le Carbone en S. 😄",
       "vague": "creas-style-meta-et-formats",
-      "source": "F17"
+      "source": "F17",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074539013583480"
+          },
+          "published": {
+            "id": "18123492908590633"
+          },
+          "permalink": "https://www.instagram.com/p/DhFmJXtm00W/"
+        },
+        "facebook": {
+          "id": "122130520419486810",
+          "post_id": "1346239391904480_122130520461486810"
+        }
+      },
+      "publie_le": "2026-12-18T12:00"
     },
     {
       "id": "CREA-F18@1218",
