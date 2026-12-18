@@ -702,12 +702,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Mythe : un portefeuille aussi fin ne range presque rien.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F18"
+      "source": "F18",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074569556583480"
+          },
+          "published": {
+            "id": "18021755687988545"
+          },
+          "permalink": "https://www.instagram.com/p/DhF6voeG49h/"
+        },
+        "facebook": {
+          "id": "122130547857486810",
+          "post_id": "1346239391904480_122130547881486810"
+        }
+      },
+      "publie_le": "2026-12-18T15:00"
     },
     {
       "id": "CREA-C09@1218",
