@@ -626,12 +626,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Fini la bosse dans la poche arrière.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C08"
+      "source": "C08",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074515010583480"
+          },
+          "published": {
+            "id": "18082018955446112"
+          },
+          "permalink": "https://www.instagram.com/p/DhFRoqWmwgr/"
+        },
+        "facebook": {
+          "id": "122130504585486810",
+          "post_id": "1346239391904480_122130504609486810"
+        }
+      },
+      "publie_le": "2026-12-18T09:01"
     },
     {
       "id": "CREA-F17@1218",
