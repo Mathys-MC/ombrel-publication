@@ -892,12 +892,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Nous contre les autres : épaisseur de 1,7 cm, cartes en éventail, billets à plat, face au portefeuille classique.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F21"
+      "source": "F21",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074826698583480"
+          },
+          "published": {
+            "id": "17984345187159525"
+          },
+          "permalink": "https://www.instagram.com/p/DhI0OaBEeAn/"
+        },
+        "facebook": {
+          "id": "122130771873486810",
+          "post_id": "1346239391904480_122130771897486810"
+        }
+      },
+      "publie_le": "2026-12-19T18:01"
     },
     {
       "id": "CREA-F22@1220",
