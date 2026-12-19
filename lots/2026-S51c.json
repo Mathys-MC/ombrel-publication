@@ -816,12 +816,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "⚠️ Avertissement : ce portefeuille est si fin que vous risquez d'oublier qu'il est dans votre poche.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F20"
+      "source": "F20",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074758934583480"
+          },
+          "published": {
+            "id": "17972129550208727"
+          },
+          "permalink": "https://www.instagram.com/p/DhIK8iinGW7/"
+        },
+        "facebook": {
+          "id": "122130692823486810",
+          "post_id": "1346239391904480_122130692847486810"
+        }
+      },
+      "publie_le": "2026-12-19T12:00"
     },
     {
       "id": "CREA-C10@1219",
