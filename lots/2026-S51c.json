@@ -778,12 +778,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Raye-les de ta liste : la bosse, les cartes perdues, les billets pliés, le portefeuille qui ne ferme plus.",
       "vague": "creas-style-meta-et-formats",
-      "source": "F19"
+      "source": "F19",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074733173583480"
+          },
+          "published": {
+            "id": "18103147022386234"
+          },
+          "permalink": "https://www.instagram.com/p/DhH2Z3cHMFh/"
+        },
+        "facebook": {
+          "id": "122130674643486810",
+          "post_id": "1346239391904480_122130674667486810"
+        }
+      },
+      "publie_le": "2026-12-19T09:01"
     },
     {
       "id": "CREA-F20@1219",
