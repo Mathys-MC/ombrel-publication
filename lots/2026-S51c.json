@@ -854,12 +854,28 @@
         "facebook"
       ],
       "trial": false,
-      "statut": "a_publier",
+      "statut": "publie",
       "produit": "carbone",
       "theme": "creas-decembre",
       "accroche": "Le Carbone existe en 9 coloris.",
       "vague": "creas-style-meta-et-formats",
-      "source": "C10"
+      "source": "C10",
+      "resultats": {
+        "instagram": {
+          "container": {
+            "id": "18074793860583480"
+          },
+          "published": {
+            "id": "18007847595030581"
+          },
+          "permalink": "https://www.instagram.com/p/DhIfn5PESLc/"
+        },
+        "facebook": {
+          "id": "122130719349486810",
+          "post_id": "1346239391904480_122130719373486810"
+        }
+      },
+      "publie_le": "2026-12-19T15:01"
     },
     {
       "id": "CREA-F21@1219",
